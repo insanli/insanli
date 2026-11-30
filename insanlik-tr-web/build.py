@@ -613,6 +613,21 @@ def rename_projects(EP, langs, out=None):
     return done
 
 
+# Google Analytics on every page (content/settings.yml: google_analytics = the Measurement ID "G-...")
+GA_MARK = '<!--google-analytics-->'
+
+
+def google_analytics(html, mid):
+    """Put the Google tag at the top of <head> (once). Returns the page."""
+    mid = str(mid or '').strip()
+    if not re.fullmatch(r'G-[A-Z0-9]{4,20}', mid) or GA_MARK in html or '<head' not in html:
+        return html
+    tag = (GA_MARK + f'<script async src="https://www.googletagmanager.com/gtag/js?id={mid}"></script>'
+           '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+           f"gtag('js',new Date());gtag('config','{mid}');</script>")
+    return re.sub(r'(<head[^>]*>)', lambda m: m.group(1) + tag, html, count=1)
+
+
 # Password screen for the whole site (content/settings.yml: password, password_tries, password_wait_minutes).
 # Every page asks for the password once; after the right password the browser remembers it (localStorage) and the other
 # pages open straight away. After too many wrong tries the form is closed for some minutes (in that browser).
@@ -984,6 +999,8 @@ def main():
         if not (mm and GQ):   # Gaza pages keep the commas of the file
             html = price.sub(lambda m2: m2.group(0).replace(',', '.'), html)
         html = dollar_right(html, rel.split('/')[0] if rel.split('/')[0] in langs else 'en')
+        if S.get('google_analytics'):   # visitor statistics (content/settings.yml)
+            html = google_analytics(html, S['google_analytics'])
         if S.get('password'):   # password screen on every page (content/settings.yml)
             html = site_lock(html, rel.split('/')[0] if rel.split('/')[0] in langs else S.get('default_lang', 'tr'), S['password'],
                              S.get('site_name', 'İnsanlık Eli'), S.get('password_tries', 5), S.get('password_wait_minutes', 5))

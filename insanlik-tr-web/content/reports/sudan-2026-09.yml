@@ -1,7 +1,7 @@
 category: country
 country: sudan
 period: 2026-09
-updated: '2026-10-05'
+updated: '2026-11-30'
 image: /img/countries/sudan.jpg
 pdf: ''
 sources:
@@ -13,7 +13,7 @@ order: 2
 tr:
   country_name: Sudan
   title: Sudan İnsani Durum Raporu
-  period_label: Ocak – Ağustos 2026
+  period_label: Ocak – Kasım 2026
   sources: []
   summary: Sudan’da 15 Nisan 2023’ten bu yana devam eden savaş ve isyancı milislerin sivillere yönelik yaygın ihlalleri, ülkeyi son derece ağır ve çok boyutlu bir insani krize sürüklemiştir.
   sections:
@@ -39,13 +39,16 @@ tr:
       id: s1-3
     - p: Sudan’da 15 Nisan 2023’ten bu yana devam eden savaş ve isyancı milislerin sivillere yönelik yaygın ihlalleri, ülkeyi son derece ağır ve çok boyutlu bir insani krize sürüklemiştir. Birleşmiş Milletlere göre bu süreç, insani krizler tarihinde eşi benzeri görülmemiş sayıda insanın zorla yerinden edilmesine yol açmıştır.
     - p: Kriz nedeniyle, daha önce kendi geçimini sağlayabilen 25 milyondan fazla insan insani yardıma muhtaç hâle gelmiştir. Yaklaşık 12,5 milyon kişi ise evlerini terk etmek veya başka ülkelere sığınmak zorunda kalmıştır. Bunların yaklaşık 8,3 milyonu, ülke içinde daha güvenli eyalet ve bölgelere sığınan yerinden edilmiş kişilerden oluşmaktadır. Bu grubun yaklaşık 4,3 milyonu Büyük Darfur ve Büyük Kordofan bölgelerinden yerinden edilen kişilerdir. Ayrıca yaklaşık 4,2 milyon kişi komşu ülkelere veya diğer ülkelere sığınmıştır.
+    - p: BM Mülteciler Yüksek Komiserliği’nin (BMMYK) 9 Kasım 2026 tarihli verilerine göre, Nisan 2023’te başlayan çatışmalar nedeniyle halen zorla yerinden edilmiş durumda olan kişilerin sayısı 11,4 milyondur. Bunların 6,4 milyonu ülke içinde yerinden edilmiş kişilerden, 4,7 milyonu ise komşu ülkelerdeki mülteci, sığınmacı ve geri dönenlerden oluşmaktadır. Komşu ülkeler arasında en fazla yeni girişin kaydedildiği ülkeler yaklaşık 1,5 milyon kişiyle Mısır ve yaklaşık 1,39 milyon kişiyle Güney Sudan’dır. Çad’da yaklaşık 985 bin, Libya’da ise yaklaşık 570 bin Sudanlı mülteci bulunmaktadır.
     - p: Ülkenin bazı bölgelerinde güvenlik koşullarının iyileşmesiyle birlikte, Ağustos 2026 itibarıyla yaklaşık 5,8 milyon yerinden edilmiş kişi ve mülteci Sudan’a geri dönmüştür. İsyancı milisler, ülke genelindeki altyapının yaklaşık yüzde 55’ini sistematik biçimde tahrip etmiştir. Hastaneler, okullar, içme suyu kaynakları, enerji tesisleri ve kanalizasyon şebekeleri başta olmak üzere, temel hizmetlerin sunulduğu çok sayıda tesis yakılmış veya kullanılamaz hâle getirilmiştir.
+    - p: BMMYK’nın 15 Kasım 2026 itibarıyla yayımladığı verilere göre, 2024’ten bu yana yurt dışından Sudan’a geri dönen Sudanlıların sayısı yaklaşık 1,4 milyona ulaşmıştır. Sınır geçişlerinin büyük bölümü Mısır’dan (yaklaşık 957 bin), Güney Sudan’dan (yaklaşık 225 bin) ve Çad’dan (yaklaşık 124 bin) gerçekleşmiştir. Geri dönenlerin %70’i kendi bölgelerine, %60’ı ise Hartum Eyaleti’ne dönmeyi amaçlamaktadır; ancak %42’den fazlası henüz hedefledikleri yere ulaşamamıştır. Hartum’a dönmeyi amaçlayanların %95’i maddi desteği, %64’ü gıdayı, %43’ü ise sağlık hizmetlerini öncelikli ihtiyaç olarak belirtmiştir.
     - h: B. Sudan’da Savaşın Siviller Üzerindeki Ağır Bilançosu
       toc: B. Sudan’da Savaşın Siviller Üzerindeki Ağır Bilançosu
       level: 2
       id: s1-4
     - p: Uluslararası toplumun sivilleri isyancı milislerin saldırılarından korumakta yetersiz kalması, Sudan’daki insani krizin daha da derinleşmesine yol açmıştır. Sahadan elde edilen nesnel verilere dayanan raporlara göre Sudan, isyancı milislerin saldırıları nedeniyle hakları ihlal edilen ve çeşitli suçlara maruz kalan sivillerin sayısı bakımından dünyada öne çıkan ülkelerden biri hâline gelmiştir.
     - p: Bilinen bazı ülkeler tarafından desteklenen isyancı milislerin saldırıları sonucunda yaklaşık 13,8 milyon kişi, yani Sudan nüfusunun %32’si, uluslararası insancıl hukuk kapsamında suç teşkil eden eylemlere maruz kalmıştır. Büyük Darfur ve Büyük Kordofan bölgelerindeki eyaletler ile Mavi Nil Bölgesi’nin bazı kesimlerinde yaşayan her beş kişiden üçü, uluslararası insan hakları hukukuna göre suç sayılan en az bir eylemin mağduru olmuştur.
+    - p: Sudan’da faaliyet gösteren uluslararası sivil toplum kuruluşlarının (Sudan INGO Forumu) 24 Kasım 2026 tarihli açıklamasında aktarılan BM İnsan Hakları Ofisi verilerine göre, Ocak–Ekim 2026 döneminde en az 2.230 sivil hayatını kaybetmiş, bunların 1.630’dan fazlası insansız hava aracı (İHA) saldırılarında öldürülmüştür; gerçek sayının daha yüksek olması muhtemeldir. İHA saldırıları, sivillerin hayatta kalması için gerekli altyapıya da zarar vermekte ve hayati önemdeki yardımları aksatmaktadır. 19 Kasım’da Güney Darfur’un Nyala kentinde, insani yardım tesislerine yakın sivil bir yerleşim yeri olan El-Mezad mahallesinin birden fazla saldırıyla vurulduğu bildirilmiştir. 22 Kasım’da ise Hartum’daki İHA saldırıları, bir yerleşim bölgesindeki BM tesisinde personel içerideyken hasara yol açmıştır. Forum, bunun yıl içinde İHA saldırılarına ilişkin yayımladığı yedinci uyarı olduğunu belirtmiştir.
     - p: Raporda toplam 16 tür ihlal ve suçtan söz edilmektedir. Bunlar arasında sivillerin zorla yerinden edilmesi, bir savaş yöntemi olarak aç bırakılması, keyfî biçimde gözaltına alınması ve infaz edilmesi, canlı kalkan olarak kullanılması, mallarının yağmalanması, cinsel köleleştirme, savaş silahı olarak tecavüz ve diğer ağır ihlaller yer almaktadır. Aşağıdaki tablolar, savaşın siviller üzerindeki insani bilançosunu ayrıntılı biçimde ortaya koymaktadır.
   - title: Sivillere Yönelik İhlaller ve Etkilenen Bölgeler
     toc: Sivillere yönelik ihlaller ve etkilenen bölgeler
@@ -131,6 +134,65 @@ tr:
           - 2.900.000
         num_cols:
         - 2
+    - h: Mavi Nil Eyaleti’nde Yerinden Edilme ve İnsani Durum (Kasım 2026 İtibarıyla)
+      toc: Mavi Nil Eyaleti’nde Yerinden Edilme ve İnsani Durum (Kasım 2026 İtibarıyla)
+      level: 1
+      id: s2-3
+    - p: Uluslararası Göç Örgütü’nün (IOM) Yerinden Edilme İzleme Matrisi (DTM) tarafından 29 Kasım 2026’da yayımlanan verilere göre, Ocak 2026’da başlayan çatışmaların tırmanması ve artan güvensizlik nedeniyle Mavi Nil Eyaleti’nde 25 Kasım 2026 itibarıyla yaklaşık 257.020 kişi (52.141 hane) yerinden edilmiştir. Yeni yerinden edilenlerin sayısı son altı haftada iki katından fazla artmıştır; bu sayı 15 Ekim 2026’da 119.782 idi. Yerinden edilenlerin %97’si (250.027 kişi) Mavi Nil Eyaleti içinde kalırken yaklaşık 6.993 kişi Beyaz Nil, Sennar, El-Cezire ve Gedarif eyaletlerine sığınmıştır. Yerinden edilenlerin büyük bölümü Geysan (119.242), Bav (73.453), Vad el-Mahi (29.530) ve El-Kurmuk (29.455) bölgelerinden gelmektedir.
+    - p: DTM verilerine göre 28 Ekim 2026 itibarıyla Mavi Nil Eyaleti’nde toplam 443.494 yerinden edilmiş kişi bulunmaktadır. Öte yandan Temmuz 2025’ten bu yana eyalete 244.607 kişi geri dönmüş olup bunların 180.919’u yurt dışından, 63.688’i ise ülke içindeki yerinden edilme yerlerinden dönmüştür.
+    - p: 'Yeni yerinden edilenlerin bulundukları bölgelere göre dağılımı aşağıdaki tabloda yer almaktadır (11 Ocak – 25 Kasım 2026):'
+    - table:
+        head:
+        - Bulundukları Bölge
+        - Kişi Sayısı
+        - Hane Sayısı
+        - Oran
+        rows:
+        - - Er-Ruseyris
+          - '83.670'
+          - '16.734'
+          - '%33'
+        - - Bav
+          - '53.077'
+          - '10.612'
+          - '%21'
+        - - Ed-Demazin
+          - '52.715'
+          - '10.579'
+          - '%21'
+        - - Vad el-Mahi
+          - '29.960'
+          - '6.701'
+          - '%12'
+        - - Geysan
+          - '28.370'
+          - '5.674'
+          - '%11'
+        - - El-Kurmuk
+          - '1.250'
+          - '250'
+          - '%1’den az'
+        - - Et-Tadamun
+          - '985'
+          - '197'
+          - '%1’den az'
+        - - Diğer eyaletler (Beyaz Nil, Sennar, El-Cezire, Gedarif)
+          - '6.993'
+          - '1.394'
+          - '%3'
+        num_cols:
+        - 1
+        - 2
+        - 3
+        foot:
+        - Toplam
+        - '257.020'
+        - '52.141'
+        - '%100'
+    - p: 23 Kasım 2026 itibarıyla Mavi Nil’deki yerinden edilmiş hanelerin %36’sı kayıt dışı toplanma alanlarında, %32’si ev sahibi ailelerin yanında, %30’u okullarda ve diğer kamu binalarında, %2’si ise kiralık konutlarda kalmaktadır. 15 Ekim’de kayıt dışı toplanma alanlarında kalanların oranı %56 idi.
+    - p: Danimarka Mülteci Konseyi’nin (DRC) 31 Ekim 2026 tarihli uyarı raporuna göre, 4–9 Ekim 2026 tarihleri arasında komşu Vad el-Mahi bölgesinde yaşanan şiddet olayları, 773 haneyi (4.638 kişi) Er-Ruseyris bölgesindeki El-Azaza yerinden edilmiş kişiler kampına sığınmak zorunda bırakmıştır. DRC’nin İnsani Yardım Komisyonu (HAC) ile birlikte 26 Ekim’de kampa yaptığı ziyarette temel ev eşyası setlerinin, temiz suyun, hijyen olanaklarının ve koruma hizmetlerinin ciddi biçimde yetersiz olduğu tespit edilmiştir. Kampın su ihtiyacı tamamen, 10.000 litrelik iki su tankını dolduran tankerlerle karşılanmaktadır. Kampta yalnızca 2 tuvalet (4 bölme) kullanılabilir durumda olup 6 tuvaletin yapımı sürmektedir; toplumsal cinsiyete dayalı şiddete yönelik koruma ve yönlendirme hizmeti ise bulunmamaktadır. Raporda koruma, barınma ve temel ev eşyası, su-sanitasyon-hijyen ve nakit yardımı acil ihtiyaçlar olarak belirtilmiştir.
+    - p: Sudan’da İnsani Eylem için Kadın Danışma Grubu’nun (WAG) 23 Kasım 2026 tarihli açıklamasına göre, Mavi Nil Barış ve Kalkınma Kadın Ağı, 28 kız çocuğunun Amara Dalu bölgesinden kaçırılarak Vad el-Mahi bölgesindeki Belguvi’ye götürüldüğünü bildirmiştir. Açıklamada, İnsani Yardım Komisyonu’nun son yerinden edilme dalgasında eyaletin bölgelerinden yerinden edilenlerin sayısını yaklaşık 27.400 olarak tahmin ettiği, El-Kurmuk ve Geysan’dan kaçan binlerce kişinin ise ormanlarda gıda, ilaç ve barınaktan yoksun yaşadığı belirtilmiştir. BM Nüfus Fonu (UNFPA), kalabalık, aydınlatma eksikliği ve yetersiz hizmetler nedeniyle kamplarda taciz, cinsel şiddet ve istismar risklerinin arttığı uyarısında bulunmuştur. Açıklamaya göre 2026 yılında Sudan’da 17,1 milyon kadın ve kız çocuğu insani yardıma ihtiyaç duymaktadır; bunların 1,1 milyonu hamile kadınlardır. Sudan’da yerinden edilen her dört kişiden üçü kadın ve çocuktur.
+    - p: DTM’nin Temmuz–Ağustos 2026’da gerçekleştirdiği çok sektörlü ihtiyaç değerlendirmesine göre, Mavi Nil’deki yerinden edilmiş hanelerin yaklaşık %60’ında son üç ayda en az bir kişi sağlık hizmetine ihtiyaç duymuştur. Sağlık hizmetine erişimin önündeki başlıca engeller tedavi masraflarının karşılanamaması (%49), gerekli ilaç veya tedavinin bulunmaması (%44), ulaşım masrafları (%37) ve nitelikli sağlık personeli eksikliğidir (%26). Hanelerin %95’i temel gıda ve gıda dışı ürünlerin fiyatlarının son 30 günde arttığını, dörtte biri ise sınırda veya yetersiz düzeyde gıda tükettiğini bildirmiştir. Son dört haftada hanelerin %41’i bir-iki gün, %22’si ise 3 ila 10 gün yeterli içme suyuna erişememiştir. Hanelerin %38’i insani yardıma erişimde engellerle karşılaştığını belirtmiş; en sık belirtilen engel bilgi eksikliği (%64) olmuştur.
   - title: İnsani Krizden Etkilenen Gruplar ve Coğrafi Dağılım
     toc: İnsani krizden etkilenen gruplar ve coğrafi dağılım
     blocks:
@@ -482,6 +544,12 @@ tr:
       - 1400
       - 940
       alt: Sektörlere göre insani ihtiyaç oranları
+    - h: Batı Darfur’da Dang Humması Salgını (Kasım 2026)
+      toc: Batı Darfur’da Dang Humması Salgını (Kasım 2026)
+      level: 1
+      id: s5-6
+    - p: 'Première Urgence Internationale (PUI) tarafından 8 Kasım 2026’da yayımlanan uyarı raporuna göre, Batı Darfur Eyaleti Sağlık Bakanlığı El-Cenine bölgesinin iki kesiminde dang humması salgını yaşandığını kabul etmiştir. Hızlı tanı testiyle pozitif çıkan üç vaka kaydedilmiştir: 20 Ekim’de Ardamata’da bir vaka ve 27 Ekim’de Ümmü Duveyn ile bağlantılı, biri ölümle sonuçlanan iki vaka. 27 Ekim’den bu yana El-Cenine Eğitim Hastanesi’ne gelen üç şüpheli vakanın incelenmesi sürmektedir. Etkilenen iki bölgede risk altındaki nüfusun yaklaşık 15.000 kişi (14.250 ev sahibi topluluk üyesi ve 750 yerinden edilmiş kişi) olduğu tahmin edilmektedir.'
+    - p: 'Sağlık Bakanlığı, hızlı müdahale ekibi aracılığıyla ev ev denetim, sağlık bilgilendirmesi, aktif vaka taraması ve vektörle mücadele kampanyası yapmayı planlamaktadır. Raporda en önemli karşılanmamış ihtiyaç olarak vektörle mücadele malzemeleri gösterilmiştir: Bakanlığın ULV ilaçlama makineleri ve eğitimli personeli bulunmakla birlikte, kampanyanın başlayabilmesi için böcek ilacı ve yakıt gerekmektedir.'
   - title: İnsani Yardımların Ulaştırılması ve Erişim Kolaylıkları
     toc: İnsani yardımların ulaştırılması ve erişim kolaylıkları
     blocks:
@@ -573,7 +641,7 @@ tr:
 en:
   country_name: Sudan
   title: Sudan Humanitarian Situation Report
-  period_label: January – August 2026
+  period_label: January – November 2026
   sources: []
   summary: Since 15 April 2023, the ongoing war and the widespread violations committed by rebel militias against civilians have plunged Sudan into an extremely severe and multidimensional humanitarian crisis.
   sections:
@@ -598,13 +666,16 @@ en:
       id: s1-3
     - p: Since 15 April 2023, the ongoing war and the widespread violations committed by rebel militias against civilians have plunged Sudan into an extremely severe and multidimensional humanitarian crisis. According to the United Nations, this has led to the forced displacement of an unprecedented number of people in the history of humanitarian crises.
     - p: As a result of the crisis, more than 25 million people who were previously able to support themselves have come to depend on humanitarian aid. Around 12.5 million people have been forced to leave their homes or seek refuge in other countries. Of these, around 8.3 million are internally displaced persons who have taken refuge in safer states and regions within the country. Around 4.3 million of this group were displaced from the Greater Darfur and Greater Kordofan regions. In addition, around 4.2 million people have sought refuge in neighbouring or other countries.
+    - p: According to UNHCR data dated 9 November 2026, 11.4 million people are currently forcibly displaced because of the conflict that broke out in April 2023. Of these, 6.4 million are internally displaced, while 4.7 million are refugees, asylum seekers and returnees in neighbouring countries. Among the neighbouring countries, the largest numbers of new arrivals have been recorded in Egypt (around 1.5 million people) and South Sudan (around 1.39 million people). Chad hosts around 985,000 Sudanese refugees and Libya around 570,000.
     - p: With the improvement of security conditions in some parts of the country, around 5.8 million displaced persons and refugees had returned to Sudan as of August 2026. The rebel militias have systematically destroyed around 55 per cent of the country’s infrastructure. Many facilities providing basic services, above all hospitals, schools, drinking-water sources, power plants and sewage networks, have been burned or rendered unusable.
+    - p: According to UNHCR data as of 15 November 2026, around 1.4 million Sudanese have returned to Sudan from abroad since 2024. Most of the border crossings were from Egypt (around 957,000), South Sudan (around 225,000) and Chad (around 124,000). Seventy per cent of returnees intend to go back to their area of origin and 60 per cent intend to return to Khartoum State; however, more than 42 per cent have not yet reached their intended location. Among those intending to return to Khartoum, 95 per cent cited financial support, 64 per cent food and 43 per cent health services as priority needs.
     - h: B. The Heavy Toll of the War on Civilians in Sudan
       toc: B. The Heavy Toll of the War on Civilians in Sudan
       level: 2
       id: s1-4
     - p: The international community’s failure to protect civilians from rebel militia attacks has further deepened the humanitarian crisis in Sudan. According to reports based on objective data from the field, Sudan has become one of the leading countries in the world in terms of the number of civilians whose rights have been violated and who have been subjected to various crimes as a result of rebel militia attacks.
     - p: As a result of attacks by rebel militias backed by certain known countries, around 13.8 million people – 32% of Sudan’s population – have been subjected to acts that constitute crimes under international humanitarian law. Three out of every five people living in the states of Greater Darfur and Greater Kordofan and in parts of the Blue Nile region have been victims of at least one act considered a crime under international human rights law.
+    - p: According to UN Human Rights Office figures cited by the Sudan INGO Forum in its statement of 24 November 2026, at least 2,230 civilians were killed between January and October 2026, more than 1,630 of them in drone strikes, and the real toll is likely to be higher. Drone attacks are also damaging infrastructure that civilians depend on to survive and are disrupting life-saving aid. On 19 November, several strikes were reported in the Al Mazad district of Nyala, South Darfur, a civilian area near humanitarian premises. On 22 November, drone strikes in Khartoum damaged a UN facility in a residential area while staff were inside. The Forum noted that this was its seventh alert on drone strikes this year.
     - p: The report documents a total of 16 types of violations and crimes. These include the forced displacement of civilians, starvation as a method of warfare, arbitrary detention and execution, use as human shields, looting of property, sexual slavery, rape as a weapon of war and other grave violations. The tables below set out in detail the human toll of the war on civilians.
     toc: Humanitarian situation in Sudan
   - title: Violations against Civilians and Affected Areas
@@ -690,6 +761,65 @@ en:
           - 2,900,000
         num_cols:
         - 2
+    - h: Displacement and the Humanitarian Situation in Blue Nile State (as of November 2026)
+      toc: Displacement and the Humanitarian Situation in Blue Nile State (as of November 2026)
+      level: 1
+      id: s2-3
+    - p: According to data published by the International Organization for Migration’s Displacement Tracking Matrix (IOM DTM) on 29 November 2026, an estimated 257,020 people (52,141 households) had been displaced in Blue Nile State as of 25 November 2026 by the escalation in conflict and heightened insecurity that began in January 2026. The number of newly displaced people more than doubled in six weeks, up from 119,782 on 15 October 2026. Ninety-seven per cent of them (250,027 people) remain within Blue Nile State, while around 6,993 people fled to White Nile, Sennar, Aj Jazirah and Gedaref states. Most were displaced from Geisan (119,242), Baw (73,453), Wad Al Mahi (29,530) and Al Kurmuk (29,455) localities.
+    - p: According to DTM, Blue Nile State hosted a total of 443,494 internally displaced persons as of 28 October 2026. At the same time, 244,607 people have returned to the state since July 2025, of whom 180,919 came back from abroad and 63,688 from internal displacement.
+    - p: 'The table below shows the distribution of the newly displaced by locality of displacement (11 January – 25 November 2026):'
+    - table:
+        head:
+        - Locality of Displacement
+        - Individuals
+        - Households
+        - Share
+        rows:
+        - - Ar Rusayris
+          - 83,670
+          - 16,734
+          - 33%
+        - - Baw
+          - 53,077
+          - 10,612
+          - 21%
+        - - Ed Damazine
+          - 52,715
+          - 10,579
+          - 21%
+        - - Wad Al Mahi
+          - 29,960
+          - 6,701
+          - 12%
+        - - Geisan
+          - 28,370
+          - 5,674
+          - 11%
+        - - Al Kurmuk
+          - 1,250
+          - '250'
+          - less than 1%
+        - - At Tadamon
+          - '985'
+          - '197'
+          - less than 1%
+        - - Other states (White Nile, Sennar, Aj Jazirah, Gedaref)
+          - 6,993
+          - 1,394
+          - 3%
+        num_cols:
+        - 1
+        - 2
+        - 3
+        foot:
+        - Total
+        - 257,020
+        - 52,141
+        - 100%
+    - p: As of 23 November 2026, 36 per cent of displaced households in Blue Nile were staying at informal gathering sites, 32 per cent with host families, 30 per cent in schools and other public buildings and 2 per cent in rented accommodation. On 15 October, the share staying at informal gathering sites had been 56 per cent.
+    - p: According to an alert report issued by the Danish Refugee Council (DRC) on 31 October 2026, violence in the neighbouring Wad Al Mahi locality between 4 and 9 October 2026 forced 773 households (4,638 people) to flee to the Al-Azaza camp for displaced persons in Ar Rusayris locality. A site visit carried out by DRC with the Humanitarian Aid Commission (HAC) on 26 October found severe shortages of non-food item kits, clean water, hygiene facilities and protection services. The camp relies entirely on water trucking to fill two 10,000-litre bladders. Only 2 latrines (4 stances) are functional while 6 are under construction, and there are no protection or gender-based violence services or referral pathways. The report identified protection, shelter and non-food items, water, sanitation and hygiene, and cash assistance as urgent needs.
+    - p: According to a statement issued on 23 November 2026 by the Women’s Advisory Group for Humanitarian Action in Sudan (WAG), the Blue Nile Women’s Network for Peace and Development reported that 28 girls had been abducted from the Amara Dalu area and taken to the Balguwi area in Wad Al Mahi locality. The statement noted that the Humanitarian Aid Commission estimated the number of people displaced from the state’s localities in the latest wave of displacement at around 27,400, and that thousands of people who fled Al Kurmuk and Geisan were living in forests without food, medicine or shelter. The United Nations Population Fund (UNFPA) has warned of rising risks of harassment, sexual violence and exploitation in the camps because of overcrowding, a lack of lighting and weak services. According to the statement, 17.1 million women and girls in Sudan need humanitarian assistance in 2026, including 1.1 million pregnant women, and three out of every four displaced persons in Sudan are women and children.
+    - p: According to the multi-sector needs assessment conducted by DTM in July–August 2026, in around 60 per cent of displaced households in Blue Nile at least one member had needed health care in the previous three months. The main barriers to care were being unable to afford treatment (49%), unavailability of the required medicine or treatment (44%), transport costs (37%) and a lack of qualified health staff (26%). Ninety-five per cent of households reported that prices of essential food and non-food items had risen in the previous 30 days, and a quarter reported borderline or poor food consumption. In the past four weeks, 41 per cent of households lacked sufficient drinking water for one to two days and 22 per cent for three to ten days. Thirty-eight per cent of households reported barriers to accessing humanitarian assistance, most often a lack of information (64%).
     toc: Violations against civilians and affected areas
   - title: Groups Affected by the Humanitarian Crisis and Geographical Distribution
     blocks:
@@ -1039,6 +1169,12 @@ en:
       - 1400
       - 940
       alt: Percentages of humanitarian needs by sector
+    - h: Dengue Fever Outbreak in West Darfur (November 2026)
+      toc: Dengue Fever Outbreak in West Darfur (November 2026)
+      level: 1
+      id: s5-6
+    - p: 'According to an alert report issued by Première Urgence Internationale (PUI) on 8 November 2026, the West Darfur State Ministry of Health has recognised an outbreak of dengue fever in two areas of El Geneina locality. Three cases tested positive with rapid diagnostic tests: one in Ardamata on 20 October and two linked to Um Duwain on 27 October, one of whom died. Three further suspected cases received at Geneina Teaching Hospital since 27 October are awaiting investigation. The population at risk in the two areas is estimated at around 15,000 people (14,250 members of the host community and 750 displaced persons).'
+    - p: 'Through its rapid response team, the Ministry of Health plans house-to-house inspections, health promotion, active case finding and a vector-control campaign. The report identified vector-control supplies as the main unmet need: the ministry has ULV spraying machines and trained operators, but insecticides and fuel are needed before the campaign can begin.'
     toc: Humanitarian aid needs and priorities by sector
   - title: Delivery of Humanitarian Aid and Access Facilitation
     blocks:
@@ -1131,7 +1267,7 @@ en:
 ar:
   country_name: السودان
   title: تقرير الوضع الإنساني في السودان
-  period_label: يناير – أغسطس 2026
+  period_label: يناير – نوفمبر 2026
   sources: []
   summary: أدت الحرب المستمرة في السودان منذ 15 أبريل 2023 والانتهاكات الواسعة التي ترتكبها الميليشيات المتمردة بحق المدنيين إلى إغراق البلاد في أزمة إنسانية بالغة الشدة ومتعددة الأبعاد.
   sections:
@@ -1156,13 +1292,16 @@ ar:
       id: s1-3
     - p: أدت الحرب المستمرة في السودان منذ 15 أبريل 2023 والانتهاكات الواسعة التي ترتكبها الميليشيات المتمردة بحق المدنيين إلى إغراق البلاد في أزمة إنسانية بالغة الشدة ومتعددة الأبعاد. ووفقًا للأمم المتحدة، أدى ذلك إلى تهجير قسري لأعداد من الناس لم يسبق لها مثيل في تاريخ الأزمات الإنسانية.
     - p: وبسبب الأزمة، أصبح أكثر من 25 مليون شخص كانوا قادرين في السابق على إعالة أنفسهم بحاجة إلى المساعدات الإنسانية. واضطر نحو 12.5 مليون شخص إلى مغادرة منازلهم أو اللجوء إلى دول أخرى، منهم نحو 8.3 مليون نازح داخليًا لجؤوا إلى ولايات ومناطق أكثر أمانًا داخل البلاد، ونحو 4.3 مليون من هؤلاء نزحوا من إقليمي دارفور الكبرى وكردفان الكبرى. إضافة إلى ذلك، لجأ نحو 4.2 مليون شخص إلى دول الجوار أو دول أخرى.
+    - p: ووفقًا لبيانات المفوضية السامية للأمم المتحدة لشؤون اللاجئين بتاريخ 9 نوفمبر 2026، يبلغ عدد النازحين قسرًا حاليًا بسبب النزاع الذي اندلع في أبريل 2023 نحو 11.4 مليون شخص، منهم 6.4 مليون نازح داخليًا، و4.7 مليون من اللاجئين وطالبي اللجوء والعائدين في دول الجوار. وسُجّل أكبر عدد من الوافدين الجدد في مصر (نحو 1.5 مليون شخص) وجنوب السودان (نحو 1.39 مليون شخص)، فيما تستضيف تشاد نحو 985 ألف لاجئ سوداني، وليبيا نحو 570 ألفًا.
     - p: ومع تحسن الأوضاع الأمنية في بعض مناطق البلاد، عاد نحو 5.8 مليون نازح ولاجئ إلى السودان حتى أغسطس 2026. وقد دمّرت الميليشيات المتمردة بشكل ممنهج نحو 55 في المئة من البنية التحتية في البلاد، وأُحرقت أو أصبحت غير صالحة للاستخدام منشآت عديدة تقدّم الخدمات الأساسية، وفي مقدمتها المستشفيات والمدارس ومصادر مياه الشرب ومنشآت الطاقة وشبكات الصرف الصحي.
+    - p: ووفقًا لبيانات المفوضية حتى 15 نوفمبر 2026، بلغ عدد السودانيين العائدين إلى السودان من الخارج منذ عام 2024 نحو 1.4 مليون شخص، وجاءت معظم حركات العبور من مصر (نحو 957 ألفًا) وجنوب السودان (نحو 225 ألفًا) وتشاد (نحو 124 ألفًا). ويعتزم 70% من العائدين الرجوع إلى مناطقهم الأصلية، و60% منهم إلى ولاية الخرطوم، غير أن أكثر من 42% لم يصلوا بعد إلى الوجهة التي يقصدونها. وأفاد 95% من الراغبين في العودة إلى الخرطوم بأن الدعم المالي يمثل أولوية لهم، يليه الغذاء (64%) ثم الخدمات الصحية (43%).
     - h: ب. الكلفة البشرية الباهظة للحرب على المدنيين في السودان
       toc: ب. الكلفة البشرية الباهظة للحرب على المدنيين في السودان
       level: 2
       id: s1-4
     - p: أدى عجز المجتمع الدولي عن حماية المدنيين من هجمات الميليشيات المتمردة إلى تعميق الأزمة الإنسانية في السودان. ووفقًا لتقارير تستند إلى بيانات موضوعية من الميدان، أصبح السودان من أبرز دول العالم من حيث عدد المدنيين الذين انتُهكت حقوقهم وتعرضوا لجرائم مختلفة بسبب هجمات الميليشيات المتمردة.
     - p: ونتيجة لهجمات الميليشيات المتمردة المدعومة من دول معروفة، تعرّض نحو 13.8 مليون شخص، أي 32% من سكان السودان، لأفعال تُعد جرائم بموجب القانون الدولي الإنساني. وكان ثلاثة من كل خمسة أشخاص يعيشون في ولايات إقليمي دارفور الكبرى وكردفان الكبرى وفي أجزاء من إقليم النيل الأزرق ضحايا لفعل واحد على الأقل يُعد جريمة بموجب القانون الدولي لحقوق الإنسان.
+    - p: ووفقًا لبيانات مكتب الأمم المتحدة لحقوق الإنسان التي أوردها منتدى المنظمات غير الحكومية الدولية في السودان في بيانه الصادر في 24 نوفمبر 2026، قُتل ما لا يقل عن 2,230 مدنيًا بين يناير وأكتوبر 2026، أكثر من 1,630 منهم في هجمات بالطائرات المسيّرة، ويُرجَّح أن تكون الحصيلة الفعلية أعلى. كما تُلحق هذه الهجمات الضرر بالبنية التحتية التي يعتمد عليها المدنيون للبقاء على قيد الحياة، وتعطّل المساعدات المنقذة للحياة. وفي 19 نوفمبر أفادت التقارير بتعرّض حي المزاد في مدينة نيالا بولاية جنوب دارفور، وهو منطقة مدنية قريبة من مقار إنسانية، لعدة ضربات، وفي 22 نوفمبر ألحقت ضربات بطائرات مسيّرة في الخرطوم أضرارًا بمقر تابع للأمم المتحدة في حي سكني أثناء وجود الموظفين بداخله. وأشار المنتدى إلى أن هذا هو تنبيهه السابع بشأن هجمات الطائرات المسيّرة خلال هذا العام.
     - p: ويشير التقرير إلى ما مجموعه 16 نوعًا من الانتهاكات والجرائم، من بينها التهجير القسري للمدنيين، والتجويع كأسلوب من أساليب الحرب، والاحتجاز التعسفي والإعدام، واستخدامهم دروعًا بشرية، ونهب ممتلكاتهم، والاستعباد الجنسي، والاغتصاب كسلاح حرب، وغيرها من الانتهاكات الجسيمة. وتعرض الجداول أدناه بالتفصيل الحصيلة الإنسانية للحرب على المدنيين.
     toc: الوضع الإنساني في السودان
   - title: الانتهاكات ضد المدنيين والمناطق المتضررة
@@ -1248,6 +1387,65 @@ ar:
           - 2,900,000
         num_cols:
         - 2
+    - h: النزوح والوضع الإنساني في ولاية النيل الأزرق (حتى نوفمبر 2026)
+      toc: النزوح والوضع الإنساني في ولاية النيل الأزرق (حتى نوفمبر 2026)
+      level: 1
+      id: s2-3
+    - p: وفقًا لبيانات مصفوفة تتبع النزوح التابعة للمنظمة الدولية للهجرة الصادرة في 29 نوفمبر 2026، نزح نحو 257,020 شخصًا (52,141 أسرة) في ولاية النيل الأزرق حتى 25 نوفمبر 2026 بسبب تصاعد النزاع وتزايد انعدام الأمن منذ يناير 2026. وقد تضاعف عدد النازحين الجدد أكثر من مرتين خلال الأسابيع الستة الماضية، بعد أن كان 119,782 شخصًا في 15 أكتوبر 2026. ولا يزال 97% من النازحين (250,027 شخصًا) داخل ولاية النيل الأزرق، فيما نزح نحو 6,993 شخصًا إلى ولايات النيل الأبيض وسنار والجزيرة والقضارف. وقد نزح معظمهم من محليات قيسان (119,242) وباو (73,453) وود الماحي (29,530) والكرمك (29,455).
+    - p: ووفقًا لبيانات المصفوفة، بلغ إجمالي عدد النازحين في ولاية النيل الأزرق 443,494 شخصًا حتى 28 أكتوبر 2026. وفي المقابل، عاد إلى الولاية منذ يوليو 2025 نحو 244,607 أشخاص، منهم 180,919 عادوا من الخارج و63,688 عادوا من مناطق النزوح الداخلي.
+    - p: 'ويبيّن الجدول أدناه توزيع النازحين الجدد حسب المحليات التي نزحوا إليها (11 يناير – 25 نوفمبر 2026):'
+    - table:
+        head:
+        - المحلية
+        - عدد الأفراد
+        - عدد الأسر
+        - النسبة
+        rows:
+        - - الروصيرص
+          - 83,670
+          - 16,734
+          - 33%
+        - - باو
+          - 53,077
+          - 10,612
+          - 21%
+        - - الدمازين
+          - 52,715
+          - 10,579
+          - 21%
+        - - ود الماحي
+          - 29,960
+          - 6,701
+          - 12%
+        - - قيسان
+          - 28,370
+          - 5,674
+          - 11%
+        - - الكرمك
+          - 1,250
+          - '250'
+          - أقل من 1%
+        - - التضامن
+          - '985'
+          - '197'
+          - أقل من 1%
+        - - ولايات أخرى (النيل الأبيض، سنار، الجزيرة، القضارف)
+          - 6,993
+          - 1,394
+          - 3%
+        num_cols:
+        - 1
+        - 2
+        - 3
+        foot:
+        - الإجمالي
+        - 257,020
+        - 52,141
+        - 100%
+    - p: وحتى 23 نوفمبر 2026، كانت 36% من الأسر النازحة في النيل الأزرق تقيم في مواقع تجمّع غير رسمية، و32% لدى الأسر المضيفة، و30% في المدارس والمباني العامة الأخرى، و2% في مساكن مستأجرة. وكانت نسبة المقيمين في مواقع التجمّع غير الرسمية 56% في 15 أكتوبر.
+    - p: ووفقًا لتقرير الإنذار الصادر عن المجلس الدنماركي للاجئين في 31 أكتوبر 2026، أجبرت أعمال العنف التي شهدتها محلية ود الماحي المجاورة بين 4 و9 أكتوبر 2026 نحو 773 أسرة (4,638 شخصًا) على الفرار إلى معسكر العزازة للنازحين في محلية الروصيرص. وكشفت زيارة ميدانية أجراها المجلس بالتنسيق مع مفوضية العون الإنساني في 26 أكتوبر عن نقص حاد في حقائب المواد غير الغذائية ومياه الشرب النظيفة ومرافق النظافة وخدمات الحماية. ويعتمد المعسكر بالكامل على نقل المياه بالصهاريج لملء خزانين مرنين سعة كل منهما 10,000 لتر، ولا يعمل فيه سوى مرحاضين (4 حجرات) بينما لا تزال 6 مراحيض قيد الإنشاء، كما لا تتوفر فيه خدمات الحماية من العنف القائم على النوع الاجتماعي ولا مسارات الإحالة. وحدّد التقرير الاحتياجات العاجلة في الحماية، والإيواء والمواد غير الغذائية، والمياه والصرف الصحي والنظافة، والمساعدات النقدية.
+    - p: ووفقًا لبيان المجموعة الاستشارية النسوية للعمل الإنساني في السودان (واق) الصادر في 23 نوفمبر 2026، أفادت شبكة نساء النيل الأزرق للسلام والتنمية باختطاف 28 فتاة من منطقة عمارة دلو واقتيادهن إلى منطقة بلقوي في محلية ود الماحي. وأشار البيان إلى أن مفوضية العون الإنساني قدّرت عدد النازحين من محليات الولاية خلال موجة النزوح الأخيرة بنحو 27,400 شخص، وأن آلاف النازحين الفارين من الكرمك وقيسان يعيشون في الغابات بلا غذاء ولا دواء ولا مأوى. وحذّر صندوق الأمم المتحدة للسكان من تزايد مخاطر التحرش والعنف الجنسي والاستغلال في معسكرات النزوح بسبب الاكتظاظ وانعدام الإنارة وضعف الخدمات. ووفقًا للبيان، تحتاج 17.1 مليون امرأة وفتاة في السودان إلى المساعدات الإنسانية في عام 2026، من بينهن 1.1 مليون امرأة حامل، كما أن ثلاثة من كل أربعة نازحين في السودان هم من النساء والأطفال.
+    - p: ووفقًا للتقييم متعدد القطاعات للاحتياجات الذي أجرته المصفوفة في يوليو وأغسطس 2026، احتاج فرد واحد على الأقل في نحو 60% من الأسر النازحة في النيل الأزرق إلى خدمات صحية خلال الأشهر الثلاثة السابقة. وتمثّلت أبرز عوائق الحصول على الرعاية الصحية في عدم القدرة على تحمّل تكاليف العلاج (49%)، وعدم توفر الدواء أو العلاج المطلوب (44%)، وتكاليف المواصلات (37%)، ونقص الكوادر الصحية المؤهلة (26%). وأفادت 95% من الأسر بارتفاع أسعار السلع الغذائية وغير الغذائية الأساسية خلال الثلاثين يومًا السابقة، وأفاد ربعها بأن استهلاكها الغذائي حدّي أو ضعيف. وخلال الأسابيع الأربعة الماضية لم تحصل 41% من الأسر على مياه شرب كافية لمدة يوم أو يومين، و22% لمدة تتراوح بين 3 و10 أيام. كما أفادت 38% من الأسر بمواجهة عوائق في الحصول على المساعدات الإنسانية، وكان نقص المعلومات أكثرها شيوعًا (64%).
     toc: الانتهاكات ضد المدنيين والمناطق المتضررة
   - title: الفئات المتأثرة بالأزمة الإنسانية والتوزيع الجغرافي
     blocks:
@@ -1597,6 +1795,12 @@ ar:
       - 1400
       - 940
       alt: نسب الاحتياجات الإنسانية حسب القطاعات
+    - h: تفشي حمى الضنك في غرب دارفور (نوفمبر 2026)
+      toc: تفشي حمى الضنك في غرب دارفور (نوفمبر 2026)
+      level: 1
+      id: s5-6
+    - p: 'وفقًا لتقرير الإنذار الصادر عن منظمة Première Urgence Internationale في 8 نوفمبر 2026، أقرّت وزارة الصحة بولاية غرب دارفور بتفشي حمى الضنك في منطقتين من محلية الجنينة. وسُجّلت ثلاث حالات إيجابية بالاختبار التشخيصي السريع: حالة في أردمتا في 20 أكتوبر، وحالتان مرتبطتان بأم دوين في 27 أكتوبر توفيت إحداهما. ولا يزال التحقق جاريًا من ثلاث حالات مشتبه بها أخرى وصلت إلى مستشفى الجنينة التعليمي منذ 27 أكتوبر. ويُقدَّر عدد السكان المعرّضين للخطر في المنطقتين بنحو 15,000 شخص (14,250 من المجتمع المضيف و750 نازحًا).'
+    - p: وتخطط وزارة الصحة، من خلال فريق الاستجابة السريعة، لإجراء تفتيش من منزل إلى منزل، وتوعية صحية، وبحث نشط عن الحالات، وحملة لمكافحة نواقل المرض. وأشار التقرير إلى أن مستلزمات مكافحة النواقل تمثّل أبرز الفجوات غير المغطاة؛ إذ تمتلك الوزارة آلات الرش الضبابي (ULV) وكوادر مدرّبة، لكنها تحتاج إلى المبيدات الحشرية والوقود قبل بدء الحملة.
     toc: احتياجات المساعدات الإنسانية وأولوياتها حسب القطاعات
   - title: إيصال المساعدات الإنسانية وتسهيلات الوصول
     blocks:

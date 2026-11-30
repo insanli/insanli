@@ -16,6 +16,8 @@ password: "insanlıkeli.42"
 password_tries: 5
 # ... for this many minutes
 password_wait_minutes: 5
+# Google Analytics (visitors, page views, countries): the Measurement ID of the website ("G-..."); empty = off
+google_analytics: "G-DR18KSZTPQ"
 landing_image: /img/hero.jpg
 reports_image: /img/countries/sudan.jpg
 projects_image: /img/countries/gaza.jpg
