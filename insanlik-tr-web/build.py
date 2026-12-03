@@ -613,6 +613,22 @@ def rename_projects(EP, langs, out=None):
     return done
 
 
+def card_titles(html, lang, EP):
+    """Short names on the project CARDS only (content/extra-projects.yml, card_titles:). Only the <h3> inside
+    <a class="pcard" href=".../projects/CODE/"> changes; the project's own page keeps its full name. Returns (html, n)."""
+    from html import escape
+    n = 0
+    for c in EP.get('card_titles') or []:
+        new = c.get(lang)
+        if not new:
+            continue
+        pat = re.compile(r'(<a class="pcard"[^>]*\bhref="[^"]*/projects/%s/"[^>]*>(?:(?!</a>).)*?<h3 class="bar-title">)(?:(?!</h3>).)*(</h3>)'
+                         % re.escape(c['code']), re.S)
+        html, k = pat.subn(lambda m: m.group(1) + escape(str(new), quote=False) + m.group(2), html)
+        n += k
+    return html, n
+
+
 # Google Analytics on every page (content/settings.yml: google_analytics = the Measurement ID "G-...")
 GA_MARK = '<!--google-analytics-->'
 
@@ -996,6 +1012,11 @@ def main():
         if qd and QD:   # Acil Müdahaleler: update date + validity date of the prices
             html, k = qf_validity(html, qd.group(1), QD)
             print(f'DATES {rel}: ' + ('added' if k else 'no prices on this page'))
+        cl = rel.split('/')[0]
+        if cl in langs and EP.get('card_titles') and 'class="pcard"' in html:   # short names on the project cards only
+            html, k = card_titles(html, cl, EP)
+            if k:
+                print(f'CARD TITLES {rel}: {k} shortened')
         if not (mm and GQ):   # Gaza pages keep the commas of the file
             html = price.sub(lambda m2: m2.group(0).replace(',', '.'), html)
         html = dollar_right(html, rel.split('/')[0] if rel.split('/')[0] in langs else 'en')

@@ -171,3 +171,39 @@ rename:
   tr: Acil Cerrahi Uzman Tıbbi Müdahale
   en: Emergency Surgical and Specialized Medical Intervention
   ar: التدخل الطبي الجراحي الطارئ والمتخصص
+
+# Short names on the project CARDS only (Projeler list, Gazze page, other project pages).
+# The project's own page keeps its full name (title, heading).
+card_titles:
+- code: GAZ-P014
+  tr: Hayır Mutfağının Kurulması
+  en: Establishment of a Charity Kitchen
+  ar: مشروع إنشاء مطبخ خيري لخدمة الأسر النازحة
+- code: GAZ-P020
+  tr: Kırılgan Aileler İçin Acil Gıda Müdahalesi
+  en: Emergency Food Response for Vulnerable Families
+  ar: استجابة غذائية طارئة للأسر الهشة
+- code: GAZ-P003
+  tr: (Yetim) Çocuklar İçin Eğitim Anaokulunun Desteklenmesi
+  en: Support of an Educational Kindergarten for (Orphaned) Children
+  ar: دعم روضة تعليمية للأطفال (الأيتام)
+- code: GAZ-P005
+  tr: Çocuklar İçin Eğitimin Yeniden Başlatılması
+  en: Restoring Education for Children
+  ar: استعادة التعليم للأطفال
+- code: GAZ-P016
+  tr: Çocuklar İçin Psikososyal ve Eğlence Desteği
+  en: Psychosocial and Recreational Support for Children
+  ar: دعم نفسي واجتماعي وترفيهي للأطفال
+- code: GAZ-P012
+  tr: Cami Merkezinde Çocuklar İçin Güvenli Kur’an Eğitimine Erişim
+  en: Safe Quran Education Access – Mosque Center
+  ar: وصول آمن لتعليم القرآن – مركز المسجد
+- code: GAZ-P017
+  tr: Mescit İnşası ve Donatımı
+  en: Construction and Equipment of a Prayer Hall
+  ar: إنشاء وتجهيز مصلى
+- code: GAZ-P023
+  tr: Gençler İçin Evlilik Desteği
+  en: Marriage Support for Young People
+  ar: دعم الزواج للشباب
