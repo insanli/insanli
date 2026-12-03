@@ -91,7 +91,7 @@
         {% elif b.lab %}<p class="rlab">{{ b.lab }}</p>
         {% elif b.src %}<p class="rsrc">{{ b.src }}</p>
         {% elif b.chart %}{% set ch = b.chart %}{% set nt = ch.ticks|length - 1 %}
-        <figure class="rbars" style="--n:{{ ch['items']|length }}">
+        <figure class="rbars{% if ch['items']|length > 11 %} rbars-many{% endif %}" style="--n:{{ ch['items']|length }}">
           <figcaption>{{ ch.title }}</figcaption>
           <div class="rbars-plot">
             <div class="rbars-axis" aria-hidden="true">{% for tk in ch.ticks %}<span style="--y:{{ (loop.index0 * 100 / nt)|round(3) }}%">{{ tk }}</span>{% endfor %}</div>

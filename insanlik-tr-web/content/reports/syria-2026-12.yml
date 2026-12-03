@@ -1,0 +1,1430 @@
+# Syria — Humanitarian Situation Report (October – November 2026), built from the UNHCR, WFP, WHO/UNICEF/MoH,
+# Health Sector, Logistics Cluster and HI reports of Oct–Dec 2026. It replaces syria-2026-09.yml (short overview);
+# that report's texts and figures are kept inside this one. Texts for each language are under tr / en / ar.
+category: country
+country: syria
+period: 2026-12
+updated: '2026-12-03'
+image: /img/countries/syria.jpg
+pdf: ''
+sources: []
+order: 5
+tr:
+  country_name: Suriye
+  title: Suriye İnsani Durum Raporu
+  period_label: Ekim 2026 – Ocak 2027
+  sources:
+  - UNHCR
+  - WFP
+  - DSÖ
+  - UNICEF
+  - Suriye Sağlık Bakanlığı
+  - Lojistik Kümesi
+  - Humanity & Inclusion (HI)
+  summary: Bu rapor, Ekim 2026 – Ocak 2027 dönemini kapsamakta ve en güncel verilere dayanarak Suriye'deki insani durumu; nüfus hareketleri, gıda güvenliği, sağlık, koruma ve insani erişim başlıkları altında ele almaktadır.
+  figures:
+  - value: 15.6M
+    label: İnsani yardıma ihtiyaç duyan kişiler
+  - value: 7.2M
+    label: Akut gıda güvensizliği yaşayan kişiler
+  - value: 5.54M
+    label: Ülke içinde yerinden edilmiş kişiler
+  - value: 3.9M
+    label: Aralık 2024'ten bu yana geri dönen mülteci ve yerinden edilmiş kişiler
+  toc_deep: true
+  toc_plain: true
+  toc_only: true
+  static_header: true
+  compact: true
+  fold_tables: true
+  fold_label: Tablonun tamamını göster
+  sections:
+  - title: Rapor Özeti
+    blocks:
+    - p: Bu rapor, Ekim 2026 – Ocak 2027 dönemini kapsamakta ve Suriye'deki insani durumu en güncel verilere dayanarak ele almaktadır. Raporda BM Mülteciler Yüksek Komiserliği (UNHCR), Dünya Gıda Programı (WFP), Dünya Sağlık Örgütü (DSÖ), UNICEF ve Suriye Sağlık Bakanlığı, Sağlık Sektörü koordinasyon mekanizması, Lojistik Kümesi ve Humanity & Inclusion (HI) tarafından yayımlanan güncel raporlar esas alınmıştır.
+    - p: 2026 yılında Suriye'de tahminen 15,6 milyon kişi insani yardıma ihtiyaç duymakta, 7,2 milyon kişi akut gıda güvensizliğiyle karşı karşıya bulunmaktadır. Ülke içinde yerinden edilmiş kişi sayısı yaklaşık 5,54 milyondur. Aralık 2024'ten bu yana 1,84 milyondan fazla mülteci yurt dışından ülkeye, 2,1 milyondan fazla yerinden edilmiş kişi ise evlerine dönmüştür. Geri dönüşler artarken hasarlı konutlar, sınırlı hizmetler, belge eksiklikleri ve ekonomik zorluklar, geri dönenleri kabul eden toplulukları etkilemeye devam etmektedir.
+    - p: 'Raporlama döneminin en önemli gelişmelerinden biri, Deyrizor''da dolaşımdaki aşı kaynaklı tip 1 poliovirüs (cVDPV1) salgınının doğrulanması ve hükümetin 12 Kasım 2026''da salgını ulusal halk sağlığı acil durumu ilan etmesidir. Öte yandan finansman açıkları sürmektedir: UNHCR''nin 2026 yılı için talep ettiği 323,9 milyon dolarlık bütçenin yalnızca %47''si karşılanmış, WFP''nin acil gıda yardımı ise planlanan kapasitesinin yaklaşık yarısıyla yürütülmektedir.'
+    - lab: Suriye'deki insani duruma ilişkin temel göstergeler
+    - table:
+        head:
+        - Gösterge
+        - Değer
+        - Kaynak ve Tarih
+        rows:
+        - - İnsani yardıma ihtiyaç duyan kişiler
+          - 15,6 milyon
+          - UNHCR (Ekim 2026); HI (Aralık 2026)
+        - - Akut gıda güvensizliği yaşayan kişiler
+          - 7,2 milyon
+          - WFP (Kasım 2026)
+        - - Ülke içinde yerinden edilmiş kişiler
+          - 5.542.227
+          - OCHA (Ağustos 2025); UNHCR (26 Kasım 2026)
+        - - Yerinden edilmiş kişi alanı (kamp ve yerleşim yeri) sayısı
+          - '1.045'
+          - CCCM Kümesi (Ekim 2026)
+        - - Bu alanlarda yaşayan yerinden edilmiş kişiler
+          - '700.076'
+          - CCCM Kümesi (Ekim 2026)
+        - - Yurt dışından dönen mülteciler (Aralık 2024'ten bu yana)
+          - 1.838.018
+          - UNHCR (Ekim 2026)
+        - - Evlerine dönen yerinden edilmiş kişiler (Aralık 2024'ten bu yana)
+          - 2.108.843
+          - UNHCR (26 Kasım 2026)
+        - - Deyrizor'da doğrulanan cVDPV1 (çocuk felci) vakaları
+          - '3'
+          - Sağlık Bakanlığı, DSÖ, UNICEF (22 Kasım 2026)
+        - - Patlayıcı kalıntılarından kaynaklanan kayıplar (8 Aralık 2024'ten bu yana)
+          - 946 ölü, 1.779 yaralı
+          - HI; Mayın Eylemi Sorumluluk Alanı (27 Kasım 2026)
+        fold: false
+    in_toc: false
+  - title: 1. Suriye'deki İnsani Durum ve Nüfus Hareketleri
+    blocks:
+    - h: 1.1. Genel Durum
+      level: 1
+      id: s2-1
+    - p: Suriye, yıllarca süren çatışmalar, ekonomik bozulma, altyapı hasarı ve tekrarlayan şokların ardından son derece kırılgan kalmaya devam etmektedir. Geri dönüşler artmış olsa da milyonlarca kişi hâlâ ülke içinde yerinden edilmiş durumdadır ve birçok kişi konutların, geçim kaynaklarının ve temel hizmetlerin ağır hasar gördüğü topluluklara dönmektedir. Gıda güvensizliği, güvenli suya sınırlı erişim, yoksulluk ve sağlık ile koruma hizmetleri üzerindeki baskı ciddi insani ihtiyaçları sürdürmektedir.
+    - p: WFP'nin Kasım 2026 tarihli ülke özetine göre Suriye; güvenlik, yeniden yapılanma ve ekonomik faaliyetler alanında kayda değer ilerleme kaydetmiş, bankacılık sektöründe toparlanma ve elektrik arzında iyileşme işaretleri görülmeye başlamıştır. Bununla birlikte ekonomik toparlanma yavaş, kırılgan ve dengesiz seyretmektedir. Dünya Bankası'nın 100 milyon dolarlık Finans Sektörü Modernizasyon Projesi ve ilave 500 milyon dolarlık toparlanma destek paketi ile Avrupa Birliği'nin 175 milyon avroluk planlanan destek paketi, ülkenin toparlanma potansiyeline duyulan güvenin arttığını göstermektedir. Ekim ayında hükümet ve Dünya Bankası, hasarlı mülkiyet kayıtlarının yeniden oluşturulması ve konut, arazi ve mülkiyet haklarının güçlendirilmesi ile tarımsal üretimi ve gıda güvenliğini destekleyen 175 milyon dolarlık bir tarım projesi üzerindeki çalışmaları ilerletmiştir. Uzun vadeli toparlanma ve yeniden yapılanmaya finansman sağlamak amacıyla Suriye Toparlanma ve Yeniden Yapılanma Vakıf Fonu (START) kurulmuştur.
+    - p: Ekonomik koşullar hanelerin alım gücünü zayıflatmaya devam etmektedir. Ekim 2026'da ulusal Asgari Harcama Sepeti (MEB) bir önceki aya göre %2,1, geçen yılın aynı ayına göre ise %23,6 artmıştır. Asgari ücret, bir ailenin temel gıda ihtiyaçlarının yalnızca %44'ünü (Eylül'de %45) ve asgari harcama sepetinin tamamının yalnızca %28'ini karşılayabilmektedir.
+    - p: Yerel çevresel şoklar da savunmasız toplulukları etkilemeyi sürdürmektedir. Ekim ayında Rakka, Haseke ve Deyrizor illerinde yaşanan seller toplulukları, tarım arazilerini ve ulaşım yollarını etkilemiştir. WFP, Acil Durum ve Afet Yönetimi Bakanlığı ve Suriye Arap Kızılayı (SARC) ile koordinasyon içinde selden etkilenen 9.000'den fazla kişiye yaklaşık 2.000 hazır gıda paketi dağıtmıştır.
+    - h: 1.2. Ülke İçinde Yerinden Edilme
+      level: 1
+      id: s2-2
+    - p: UNHCR'nin 26 Kasım 2026 tarihli panosuna göre Suriye'de tahminen 5,54 milyon kişi (5.542.227) hâlâ yerinden edilmiş durumdadır. Yerinden edilmiş kişilerin yaklaşık %76'sı resmî yerinden edilmiş kişi alanlarının dışında, %24'ü ise bu alanlarda yaşamaktadır. CCCM Kümesi verilerine göre Ekim 2026 itibarıyla ülkede 1.045 yerinden edilmiş kişi alanı bulunmakta ve bu alanlarda 700.076 kişi yaşamaktadır; alanlarda yaşayanların %77'si kadın ve çocuklardır. Kasım 2026 itibarıyla 1.320.200 yerinden edilmiş kişi kamplardan ayrılmıştır.
+    - p: OCHA'nın Ağustos 2025 verilerine göre yerinden edilmiş kişilerin %21'i İdlib'de, %21'i Şam Kırsalı'nda, %21'i Halep'te ve %11'i Şam'da bulunmaktadır. Bu illeri Haseke (%6), Rakka (%4), Lazkiye (%4), Humus (%3), Süveyda (%3), Hama (%2), Tartus (%2), Dera (%1) ve Deyrizor (%1) izlemektedir.
+    - p: Hükümetin "Çadır Yok, Kamp Yok" vizyonu doğrultusunda UNHCR, Ekim ayında İdlib, Halep, Haseke ve Deyrizor illerindeki kamp ve kayıt dışı yerleşim yerlerinden 3.745 hanenin (22.451 kişi) gönüllü, bilgilendirilmiş ve onurlu biçimde kendi bölgelerine dönüşünü organize konvoylarla kolaylaştırmıştır. Sağlık Sektörü de kuzey ve doğu koordinasyon merkezleriyle birlikte yerinden edilmiş kişi kamplarının aşamalı olarak kapatılmasına ve geçiş sürecine yönelik sektörler arası plan taslağı üzerinde çalışmaktadır.
+    - h: 1.3. Mültecilerin ve Yerinden Edilmiş Kişilerin Geri Dönüşü
+      level: 1
+      id: s2-3
+    - p: Suriye'de büyük ölçekli geri dönüşler sürmektedir. UNHCR verilerine göre Aralık 2024'ten Ekim 2026'ya kadar 1.838.018 mülteci sığınma ülkelerinden Suriye'ye geri dönmüştür. Evlerine dönen yerinden edilmiş kişilerin sayısı ise 26 Kasım 2026 itibarıyla 2.108.843'e ulaşmıştır; bunların 1.513.449'u Ocak–Ağustos 2025 döneminde OCHA tarafından, 595.394'ü ise Kasım 2026'ya kadar UNHCR tarafından kaydedilmiştir.
+    - p: Geri dönen yerinden edilmiş kişilerin dörtte birinden fazlası Halep'e (532.530) dönmüştür. Halep'i İdlib (473.514), Hama (394.485), Deyrizor (245.767) ve Humus (189.675) izlemektedir. Bu beş il, toplam geri dönüşlerin yaklaşık %87'sini oluşturmaktadır.
+    - chart:
+        title: İllere Göre Evlerine Dönen Yerinden Edilmiş Kişi Sayısı (Aralık 2024 – 26 Kasım 2026)
+        max: 600000
+        ticks:
+        - '0'
+        - '100.000'
+        - '200.000'
+        - '300.000'
+        - '400.000'
+        - '500.000'
+        - '600.000'
+        items:
+        - - Halep
+          - 532530
+          - '532.530'
+        - - İdlib
+          - 473514
+          - '473.514'
+        - - Hama
+          - 394485
+          - '394.485'
+        - - Deyrizor
+          - 245767
+          - '245.767'
+        - - Humus
+          - 189675
+          - '189.675'
+        - - Şam Kırsalı
+          - 82951
+          - '82.951'
+        - - Şam
+          - 53375
+          - '53.375'
+        - - Haseke
+          - 31207
+          - '31.207'
+        - - Dera
+          - 28177
+          - '28.177'
+        - - Rakka
+          - 27002
+          - '27.002'
+        - - Lazkiye
+          - 20918
+          - '20.918'
+        - - Süveyda
+          - 15375
+          - '15.375'
+        - - Tartus
+          - 12249
+          - '12.249'
+        - - Kuneytra
+          - 1618
+          - '1.618'
+    - p: UNHCR verilerine göre 2 Mart–31 Ekim 2026 döneminde Lübnan'dan Suriye'ye 1.589.830 giriş kaydedilmiş olup bunların 1.216.273'ü Suriyelilere aittir. Bu rakamlar kesin kalıcı geri dönüşleri değil sınır hareketlerini göstermektedir; giriş yapan Suriyelilerden 240.967'si ülkede kalıcı olarak kalma niyetinde olduğunu bildirmiştir. Lübnan'dan organize geri dönüş konvoyları 7, 21 ve 28 Ekim'de Cdeydet Yabus sınır kapısı üzerinden sürmüş ve 202 Suriyeli mülteci ülkeye dönmüştür; Temmuz 2025'ten bu yana Lübnan'dan 23 organize konvoy düzenlenmiştir. Ekim ayında Ürdün'den Nasib sınır kapısı üzerinden gelen altı organize konvoyla 456 kişi geri dönmüştür.
+    - p: Resmî sınır kapılarındaki Geri Dönüş Destek Noktaları aracılığıyla Ekim ayında 936 geri dönen aile (4.071 kişi) bilgilerini kaydettirmiş; böylece Haziran 2025'ten bu yana kaydolanların sayısı 39.576 aileye (162.770 kişi) ulaşmıştır. Büyük ölçekli geri dönüşler, dönüş bölgelerindeki konut, temel hizmetler ve geçim imkânları üzerindeki baskıyı artırmaktadır.
+  - title: 2. Güvenlik Riskleri ve Patlayıcı Kirliliği
+    blocks:
+    - h: 2.1. Patlayıcı Kalıntılarından Kaynaklanan Ölüm ve Yaralanmalar
+      level: 1
+      id: s3-1
+    - p: Patlayıcı kalıntıları Suriye'de ölüm, yaralanma ve engelliliğin başlıca nedenlerinden biri olmaya devam etmekte; geçim kaynaklarını ve güvenli ve sürdürülebilir geri dönüşü tehdit etmektedir. Mayın Eylemi Sorumluluk Alanı'nın 27 Kasım 2026 tarihli verilerine göre 8 Aralık 2024'ten bu yana patlayıcı kalıntıları 946 kişinin ölümüne, 1.779 kişinin yaralanmasına yol açmıştır. Bu kayıpların 1.000'den fazlası çocuklardır.
+    - p: Yaralananlar için sonuçlar ilk yaralanmanın çok ötesine geçmektedir. Fizik tedavi, yardımcı cihazlar ve psikososyal destek yıllarca gerekebilmekte; uzuv kaybeden çocuklar büyüdükçe yeni protezlere ihtiyaç duymaktadır. Yaralanan kişi hanenin geçimini sağlayan kişi olduğunda aile, yeni bakım sorumluluklarını üstlendiği sırada gelirini de kaybetmektedir.
+    - h: 2.2. Güvenlik Olayları ve Operasyonel Riskler
+      level: 1
+      id: s3-2
+    - p: Ülkenin bazı bölgelerinde koşullar değişkenliğini korumaktadır. 29 Ekim'de Süveyda'da yaşanan çatışmalar sırasında yakındaki BM tesisleri etkilenmiş ve bir BM ofis başkanı hafif yaralanmıştır. Bu olay, ülkenin bazı bölgelerinde süren istikrarsızlığı ve operasyonel riskleri ortaya koymaktadır. WFP de güney Suriye'deki yerel güvenlik olaylarının insani erişim, personel hareketliliği ve yardımların ulaştırılması üzerinde etkileri olabileceğine dikkat çekmektedir.
+  - title: 3. İnsani Krizden Etkilenen Gruplar
+    blocks:
+    - h: 3.1. Yerinden Edilmiş Kişiler ve Kamplarda Yaşayanlar
+      level: 1
+      id: s4-1
+    - p: Kamplarda ve yerinden edilmiş kişi alanlarında yaşayan 700.076 kişinin %77'sini kadın ve çocuklar oluşturmaktadır. Kamplardan dönüşler sürmekle birlikte yerinden edilmiş kişilerin büyük çoğunluğu (%76) resmî alanların dışında yaşamaktadır. UNHCR, kamplardan dönen yerinden edilmiş kişilere dönüşün ilk aşamasında ulaşım, koruma desteği, mevcut topluluk hizmetleri hakkında bilgi ve temel yardım malzemeleri sağlamaktadır.
+    - h: 3.2. Geri Dönenler
+      level: 1
+      id: s4-2
+    - p: WFP'ye göre geri dönenler hasarlı konutlar, sınırlı geçim imkânları, aksayan tarımsal üretim ve aşırı yük altındaki kamu hizmetleriyle karşı karşıyadır. UNHCR da hasarlı konutların, hizmetlere sınırlı erişimin, belge engellerinin ve ekonomik zorlukların geri dönenleri kabul eden toplulukları etkilemeye ve sürdürülebilir yeniden entegrasyonu kısıtlamaya devam ettiğini vurgulamaktadır. Dönüş bölgelerinde topluluk merkezleri aracılığıyla yürütülen dönüş sonrası izleme ve destek çalışmalarına yönelik artan talep, mevcut hizmetler ve kaynaklar üzerindeki baskıyı artırmaktadır.
+    - h: 3.3. Engelli Bireyler
+      level: 1
+      id: s4-3
+    - p: HI'ye göre 2026 yılında insani yardıma ihtiyaç duyan 15,6 milyon kişi arasında koruma yardımına ihtiyaç duyan yaklaşık 2,36 milyon ve sağlık yardımına ihtiyaç duyan 2,17 milyon engelli birey bulunmaktadır. Toparlanma ve yeniden yapılanma çabalarına rağmen engelli bireyler sağlık, eğitim, istihdam ve temel hizmetlere erişimde ciddi güçlüklerle karşılaşmaya devam etmektedir; bu güçlükler yerinden edilme, ekonomik sıkıntılar ve yaygın patlayıcı kirliliğiyle daha da ağırlaşmaktadır. Hâlâ yerinden edilmiş durumda olan ya da bölgelerine dönen engelli bireyler için erişilebilir konut, temel hizmetler, bilgi ve geçim imkânları büyük önem taşımaktadır.
+    - p: 2026 yılı, Engelli Hakları Sözleşmesi'nin (CRPD) kabulünün yirminci yılıdır. BM sözleşmeyi 13 Aralık 2006'da kabul etmiş, Suriye ise 2009'da onaylamıştır.
+    - h: 3.4. Çocuklar ile Hamile ve Emziren Kadınlar
+      level: 1
+      id: s4-4
+    - p: Çatışma, yerinden edilme, aksayan aşılama ve nüfus hareketleri bağışıklık boşlukları oluşturmuştur. Deyrizor'daki çocuk felci salgınında ilk vakalar, Meyadin bölgesinde yaşayan 6–13 aylık üç aşısız çocukta görülmüştür (bkz. 5.2). Beslenme alanında WFP, Ekim ayında iki yaş altı 20.507 çocukta akut yetersiz beslenmeyi önlemek için 30,76 ton önleyici besin takviyesi; 12.378 çocuk ile 8.252 hamile ve emziren kadın ve kız çocuğu olmak üzere 20.630 kişide akut yetersiz beslenmenin tedavisi için 61,89 ton ürün sağlamıştır. Ayrıca 27.556 hamile ve emziren kadın ve kız çocuğu, yaklaşık 772.000 $ tutarındaki nakit transferleriyle beslenme desteği almıştır.
+    - h: 3.5. Suriye'deki Mülteci ve Sığınmacılar
+      level: 1
+      id: s4-5
+    - p: Ekim 2026 sonu itibarıyla Suriye'de UNHCR'ye kayıtlı 13.969 mülteci ve sığınmacı bulunmaktadır. Bunlar ağırlıklı olarak Şam, Haseke, Halep, Humus, Tartus ve Lazkiye'deki kentsel alanlarda yaşayan Iraklılardır. UNHCR Ekim ayında 951 mültecinin kimlik kartını yenilemiş (yıl başından bu yana 5.272) ve 6–17 yaş arasındaki 737 mülteci öğrenciye koşulsuz eğitim yardımı dağıtmıştır. Ocak ayından bu yana 25 mülteci Suriye vatandaşlığı almış; özel sponsorluk kapsamında altı kişiden oluşan iki mülteci aile UNHCR desteğiyle Kanada'ya gitmiştir.
+  - title: 4. Suriye'de İnsani Yardım Çalışmaları
+    blocks:
+    - h: 4.1. UNHCR'nin Koruma, Geri Dönüş ve Yeniden Entegrasyon Çalışmaları
+      level: 1
+      id: s5-1
+    - p: UNHCR, Suriye'nin Ulusal Toparlanma Öncelikleri ve hükümetin "Çadır Yok, Kamp Yok" vizyonu doğrultusunda geri dönüş ve yeniden entegrasyon çalışmalarını desteklerken savunmasız gruplara koruma ve insani yardım sağlamayı sürdürmektedir. Kuruluş; bakanlıklar, diğer BM kuruluşları ve ulusal ve uluslararası sivil toplum kuruluşları dâhil 25 ortak aracılığıyla Suriye'nin 14 ilinin tamamında mültecileri, yerinden edilmiş kişileri, geri dönenleri ve ev sahibi toplulukları desteklemektedir. Ekim sonu itibarıyla UNHCR, 1.008 gönüllü topluluk görevlisinden oluşan bir ağın desteğiyle ülke genelinde 56 topluluk merkezini ve 72 mobil birimi desteklemiştir.
+    - p: Yıl başından bu yana UNHCR ve hukuki yardım ortakları 14 ilin tamamında 327.000'den fazla hukuki hizmet sunmuştur. Bu destek, yaklaşık 12.000 doğum belgesinin ve 12.300'den fazla konut, arazi ve mülkiyet belgesinin düzenlenmesini kolaylaştırmıştır. Mayıs 2025'te mültecilerin geri dönüş kararlarını bilgiye dayalı olarak verebilmeleri için başlatılan "Syria is Home" platformu yaklaşık 176.000 ziyaret almıştır.
+    - lab: UNHCR'nin Suriye'deki başlıca yardımları (2026)
+    - table:
+        head:
+        - Yardım Türü
+        - Dönem
+        - Yararlananlar / Çıktı
+        rows:
+        - - Geri dönüş ve yeniden entegrasyon nakit yardımı (geri dönen mülteciler)
+          - Ocak–Ekim 2026
+          - 34.416 hane (121.756 kişi)
+        - - Geri dönüş ve yeniden entegrasyon nakit yardımı (programın başlangıcından bu yana)
+          - 2025–Ekim 2026
+          - 71.237 hane (240.640 kişi)
+        - - Dönüşte nakit yardımı (geri dönen yerinden edilmiş kişiler)
+          - Ocak–Ekim 2026
+          - 11.342 hane (60.278 kişi)
+        - - Temel yardım malzemesi setleri
+          - Ekim 2026
+          - 17.571 aile (92.500 kişi)
+        - - Temel yardım malzemesi setleri
+          - Ocak–Ekim 2026
+          - 97.904 aile (495.582 kişi)
+        - - Hasarlı konutların onarımı (dokuz il)
+          - Ocak–Ekim 2026
+          - 1.182 konut (5.910'dan fazla kişi)
+        - - Barınma nakit yardımı
+          - Ocak–Ekim 2026
+          - 2.716 hane
+        - - Hasarlı konut değerlendirmesi
+          - —
+          - 7.100 değerlendirme
+        - - Geçim kaynağı nakit yardımı
+          - Ocak–Ekim 2026
+          - 1.396 hane
+        - - Hukuki hizmetler
+          - Ocak–Ekim 2026
+          - 327.000'den fazla hizmet
+        - - Sınır kapılarında ulaşım desteği
+          - Ekim 2026
+          - 3.125 kişi (2025'ten bu yana 57.600'den fazla)
+        - - Kamplardan organize konvoylarla dönüş
+          - Ekim 2026
+          - 3.745 hane (22.451 kişi)
+    - p: Barınma alanında Ocak–Ekim 2026 döneminde dokuz ilde 1.182 hasarlı konut onarılmış ve 5.910'dan fazla kişi bundan yararlanmıştır. Dönüş bölgelerinde yeterli konuta erişimi iyileştirmek için 2.716 haneye barınma nakit yardımı sağlanmış; kamplardan taşınan haneler önceliklendirilerek 7.100 hasarlı konut değerlendirmesi yapılmıştır. Geçim kaynakları alanında Ekim ayında Halep, Humus ve Hama'da girişimcilik ve finansal yönetim eğitimi alan 40 kişiye alet, ekipman ve makine sağlanmış; Halep ve Humus'ta altı geçim kaynağı altyapısı ve meslek eğitimi tesisinin rehabilitasyonu sürmektedir.
+    - h: 4.2. WFP'nin Gıda, Beslenme ve Dayanıklılık Çalışmaları
+      level: 1
+      id: s5-2
+    - p: 'WFP, ciddi finansman açıklarına rağmen Ekim ayında hedefli gıda ve nakit yardımlarını sürdürmüş; 624.283 kişiye gıda yardımı ulaştırmış, 302.499 kişiye ise 4,6 milyon $ tutarında nakit transferi yapmıştır. Ekim ayında 3.433 ton gıda sevk edilmiştir. Bununla birlikte kaynak kısıtları müdahalenin ölçeğini sınırlamaktadır: Acil gıda yardımı planlanan kapasitesinin yaklaşık yarısıyla yürütülmekte, 14 ilden yedisini kapsamakta ve 1,3 milyon kişilik hedefe karşılık 650.000 kişiye ulaşmaktadır.'
+    - p: Beslenme ve sosyal koruma alanında WFP, Sağlık Bakanlığı'nın ülke genelindeki Anne-Çocuk Haftası kampanyasına mali, teknik ve operasyonel destek sağlamaktadır; kampanyanın beş yaş altı çocuklar ile hamile ve emziren kadın ve kız çocuklarından oluşan 1,1 milyondan fazla kişiye ulaşması beklenmektedir. WFP ayrıca Şam Kırsalı'ndaki dört sağlık sektörü deposunu rehabilite etmekte, Ulusal Çok Sektörlü Beslenme Stratejisi'nin (2027–2030) doğrulanmasına katkı sağlamakta ve UNICEF ve ILO ile birlikte dokuz bakanlığın personeline yönelik "TRANSFORM" sosyal koruma eğitim programını yürütmektedir. Suriye'nin beslenmeye duyarlı ilk programı olan T-ANMU kapsamında Ekim ayında Halep, Tartus ve Deyrizor'daki sosyal işler ve sağlık müdürlüklerinin personeline eğitim verilmiştir.
+    - p: Dayanıklılık ve geçim kaynakları alanında WFP, 2025'ten bu yana fırınlar, silolar, değirmenler, sulama şebekeleri ve tarımsal altyapıda 75 dayanıklılık ve toparlanma projesini tamamlamış, 22 yeni girişim başlatmıştır. Hama'daki Afamya Pompa İstasyonu ile Deyrizor'da Fırat Nehri boyunca on bir pompa istasyonunun rehabilitasyonu 44.000 hektardan fazla tarım arazisinin sulamaya erişimini iyileştirmektedir. Nil Çiçeği Projesi kapsamında Asi ve Fırat nehirlerinin 22 kilometrelik bölümünde su bitkileri temizlenmekte; Lazkiye'de orman yangınlarının ardından iyileştirme çalışmaları yürütülmektedir.
+    - lab: WFP'nin Ekim 2026'daki başlıca yardımları
+    - table:
+        head:
+        - Yardım
+        - Miktar
+        - Yararlananlar
+        rows:
+        - - Gıda yardımı
+          - 3.433 ton
+          - 624.283 kişi
+        - - Nakit transferi
+          - 4,6 milyon $
+          - 302.499 kişi
+        - - Yetersiz beslenmeyi önleyici besin takviyesi
+          - 30,76 ton
+          - 20.507 iki yaş altı çocuk
+        - - Akut yetersiz beslenme tedavisi
+          - 61,89 ton
+          - 20.630 kişi (12.378 çocuk, 8.252 hamile ve emziren kadın ve kız çocuğu)
+        - - Beslenme amaçlı nakit transferi
+          - Yaklaşık 772.000 $
+          - 27.556 hamile ve emziren kadın ve kız çocuğu
+        - - Selden etkilenenlere hazır gıda paketi
+          - Yaklaşık 2.000 paket
+          - 9.000'den fazla kişi
+        fold: false
+    - h: 4.3. Humanity & Inclusion'ın Rehabilitasyon ve Mayın Eylemi Çalışmaları
+      level: 1
+      id: s5-3
+    - p: HI, Suriye genelinde engelli bireyler, aileleri, topluluklar ve ortaklarla birlikte temel hizmetlere erişimi desteklemekte, kapsayıcılığı teşvik etmekte ve patlayıcı kirliliğinin oluşturduğu riskleri azaltmaya çalışmaktadır. Kuruluşun Ocak–Kasım 2026 dönemindeki başlıca çıktıları aşağıdaki tabloda yer almaktadır. Patlayıcı riskleri farkındalık eğitimleri Deyrizor, Hama, Rakka, İdlib ve Halep'te düzenlenmiştir.
+    - lab: HI Suriye çıktıları (Ocak–Kasım 2026)
+    - table:
+        head:
+        - Faaliyet
+        - Çıktı
+        rows:
+        - - Fizik tedavi seansı
+          - '29.180'
+        - - Psikososyal destek seansı
+          - '11.059'
+        - - Sağlanan yardımcı cihaz
+          - '6.406'
+        - - Temizlenen veya kullanıma açılan arazi
+          - 444.088 m²
+        - - Güvenli biçimde ele alınan patlayıcı madde
+          - '2.810'
+        - - Patlayıcı riskleri farkındalık eğitimi
+          - 4.706 oturum (57.343 kişi)
+        num_cols:
+        - 1
+        fold: false
+    - h: 4.4. Sağlık Sektörü Koordinasyonu
+      level: 1
+      id: s5-4
+    - p: Sağlık Sektörü, 16–30 Kasım 2026 döneminde Sağlık Bakanlığı ile günlük iletişimini sürdürmüş, 24 Kasım'daki ulusal sağlık sektörü koordinasyon toplantısına katkı sağlamış ve Deyrizor'daki çocuk felci salgınına ortak müdahale konusunda sektörü düzenli olarak bilgilendirmiştir. Sektör ayrıca tüm koordinasyon merkezlerinde çocuk felci müdahalesine katılan ortakların haritalamasını beş müdahale ayağı üzerinden birleştirmiş, 2026 Sağlık Sektörü Yıllık Raporu'nun hazırlığına başlamış ve DSÖ ile birlikte finansman eksikliğinin sektöre etkisine ilişkin bir değerlendirme yürütmektedir.
+    - p: Bölgesel düzeyde Orta Merkez (Humus, Hama, Lazkiye, Tartus), Humus ve Hama sağlık müdürlüklerinin bağışıklama sorumlularıyla mevcut durumu, açıkları ve ihtiyaçları değerlendirmiştir. Doğu Merkezi (Haseke, Rakka, Deyrizor), dönüş bölgelerinde öncelikli sağlık tesislerinin faaliyete geçirilmesini takip etmiş ve Resulayn'da bildirilen akut ishal vakalarını DSÖ ve UNICEF ile koordinasyon içinde izlemiştir. Kuzey Merkezi (Halep, İdlib) ise çocuk felci müdahalesine destek veren ortakların haritalamasını güncellemiş, Halep ve İdlib'deki sağlık personeline yönelik HeRAMS eğitimlerini desteklemiş ve kış hazırlığı önceliklerini sektörler arası toplantılarda ele almıştır.
+  - title: 5. İnsani İhtiyaçlar ve Öncelikler
+    blocks:
+    - p: Öncelikli ihtiyaçlar arasında gıda yardımı, güvenli su ve sanitasyon, temel sağlık hizmetleri, barınakların rehabilitasyonu, koruma, eğitim ve geçim kaynakları desteği bulunmaktadır. Yerinden edilmiş ve geri dönen aileler, hem acil ihtiyaçlarını karşılayacak hem de dönüş bölgelerindeki temel hizmetleri yeniden tesis edecek desteğe ihtiyaç duymaktadır.
+    - h: 5.1. Gıda Güvenliği ve Geçim Kaynakları
+      level: 1
+      id: s6-1
+    - p: 'Kaydedilen ilerlemelere rağmen insani ihtiyaçlar yüksek düzeyini korumaktadır: 7,2 milyon kişi akut gıda güvensizliğiyle karşı karşıyadır ve birçok geri dönen hasarlı konutlar, sınırlı geçim imkânları ve aşırı yük altındaki temel hizmetlerle mücadele etmektedir. Fiyat artışları hanelerin alım gücünü zayıflatmakta, asgari ücret temel gıda ihtiyaçlarının yalnızca %44''ünü karşılamaktadır. Sürdürülebilir yeniden entegrasyon için geçim kaynakları, sosyal koruma, altyapı rehabilitasyonu ve topluluk hizmetlerine yönelik yatırımların sürdürülmesi gerekmektedir.'
+    - h: 5.2. Deyrizor'da Çocuk Felci (cVDPV1) Salgını
+      level: 1
+      id: s6-2
+    - p: Ekim 2026'da Deyrizor ilinde akut gevşek felç (AFP) görülen çocuklara ilişkin ilk raporların alınmasının ardından Sağlık Bakanlığı, ortaklarıyla koordinasyon içinde hızlı bir müdahale başlatmıştır. Genetik dizileme, tespit edilen virüsün daha önceki tip 1 aşı kaynaklı poliovirüslerle bağlantısı olmayan yeni bir ortaya çıkış olduğunu doğrulamıştır. Vakaların birbiriyle bağlantılı olması topluluk içi bulaşa işaret etmektedir. Bölgede Şubat 2026'da atık suda, bu salgınla ilgisi olmayan bir VDPV1 tespiti bildirilmişti.
+    - lab: Deyrizor'daki cVDPV1 salgınına müdahalenin zaman çizelgesi
+    - table:
+        head:
+        - Tarih
+        - Gelişme
+        rows:
+        - - 12 Ekim 2026
+          - Deyrizor ilinin Meyadin bölgesinde yaşayan 6–13 aylık üç aşısız çocukta akut gevşek felç görüldüğüne ilişkin ilk raporlar alındı.
+        - - 18 Ekim 2026
+          - Deyrizor'da ilk hızlı müdahale kampanyası düzenlendi; World Vision finansmanıyla, DSÖ ve UNICEF ile koordinasyon içinde 34.720 çocuğa iki değerlikli oral polio aşısı (bOPV) uygulandı.
+        - - 5 Kasım 2026
+          - Çocuklardan alınan dışkı örnekleri, DSÖ desteğiyle Mısır'daki VACSERA polio laboratuvarına gönderildi.
+        - - 8 Kasım 2026
+          - İki vakanın doğrulanması, salgının teyidinden itibaren 24 saat içinde Uluslararası Sağlık Tüzüğü (IHR) kapsamında bildirildi.
+        - - 9 Kasım 2026
+          - Kamuoyu, iki çocukta cVDPV1 tespit edildiğine ilişkin basın açıklamasıyla bilgilendirildi.
+        - - 10 Kasım 2026
+          - cVDPV1 salgını, ABD Hastalık Kontrol ve Önleme Merkezleri (CDC) laboratuvarı tarafından doğrulandı.
+        - - 12 Kasım 2026
+          - Suriye hükümeti cVDPV1 salgınını ulusal halk sağlığı acil durumu ilan etti; Deyrizor'da üçüncü cVDPV1 vakası doğrulandı.
+        - - 13 Kasım 2026
+          - cVDPV1 salgını Uluslararası Sağlık Tüzüğü kapsamında bildirildi.
+        - - 15 Kasım 2026
+          - Deyrizor'da ikinci acil aşı kampanyası düzenlendi; Uluslararası Kurtarma Komitesi (IRC) finansmanıyla, DSÖ ve UNICEF ile koordinasyon içinde 54.382 çocuğa bOPV uygulandı.
+        fold: false
+    - p: İkinci kampanyada aşılanan çocuk sayısı 49.000 kişilik hedefin %111'ine ulaşmıştır; yüksek kapsama oranı nüfus hareketleriyle açıklanmaktadır. Bir sonraki kampanyanın, çocukların beslenme değerlendirmesi, içme suyunda klor düzeyi kontrolleri ve klor dağıtımıyla birlikte 30 Kasım 2026'da Deyrizor'un altı ilçesinde yapılması planlanmış olup Aralık 2026'da kapsam genişletilecektir. Aralık 2026 ve Ocak 2027 turları için 7,87–8,99 milyon doz aşı gerektiği tahmin edilmektedir; gerekli bOPV aşılarının tamamı Küresel Çocuk Felcini Eradikasyon Girişimi (GPEI) tarafından sağlanacaktır.
+    - p: 2026 yılında toplam 73 akut gevşek felç vakası bildirilmiştir. İndeks vakanın bildirildiği 18 Ekim 2026'dan bu yana bildirilen 24 vakanın altısı son bir haftada, aralarında Şam Kırsalı, Dera, Hama ve Humus'un da bulunduğu bölgelerden bildirilmiştir. Özellikle yerinden edilmiş, hareketli ve hizmetlere erişimi sınırlı nüfuslardaki dengesiz aşılama kapsamı ve bağışıklık boşlukları nedeniyle virüsün Suriye içinde ve Irak dâhil komşu ülkelere yayılma riski endişe kaynağı olmaya devam etmektedir. Suriye; Irak, Ürdün ve Lübnan'ı salgın hakkında bilgilendirmiş, Irak ile gözetim, risk yönetimi ve olası eş zamanlı aşılama faaliyetleri için düzenli toplantılar planlanmıştır. 18 Kasım itibarıyla Sağlık Bakanlığı'ndan 90 toplum sağlığı çalışanı ve 145 sivil toplum gönüllüsü olmak üzere 235 saha personeli hane ziyaretleri ve topluluk bilgilendirmesi için görevlendirilmiştir.
+    - h: 5.3. Su, Sanitasyon ve Hijyen
+      level: 1
+      id: s6-3
+    - p: Güvenli içme suyuna erişimin genişletilmesi kritik bir öncelik olmaya devam etmektedir. Bu raporun Ekim 2026 tarihli önceki sürümüne göre Suriye'de 10 milyondan fazla kişi güvenli suya erişimden yoksundur. Deyrizor'da işlevsel bir atık su arıtma sisteminin bulunmaması süregelen bir halk sağlığı riski oluşturmakta ve kapsamlı bir sanitasyon ana planına duyulan ihtiyacı ortaya koymaktadır. Sağlık Bakanlığı, DSÖ, UNICEF ve Yerel Yönetim Bakanlığı; sanitasyon ve el yıkama teşviki, içme suyu testleri, atık su gözetimi ve saha ekiplerinin kapasitesinin güçlendirilmesi gibi müdahaleleri koordine etmektedir. UNICEF, kanalizasyon sızıntılarını ve taşmalarını tespit etmek ve acil onarımları kolaylaştırmak amacıyla Ziban'daki sanitasyon tesislerine yönelik hızlı değerlendirmeyi tamamlamıştır.
+    - h: 5.4. Barınma, Belgeler ve Temel Hizmetler
+      level: 1
+      id: s6-4
+    - p: Büyük ölçekli geri dönüşler, dönüş bölgelerindeki konut, temel hizmetler ve geçim imkânları üzerindeki baskıyı artırmaktadır. Geri dönenlerin hayatlarını yeniden kurabilmeleri ve toplulukların geri dönüşleri karşılama kapasitesinin güçlendirilmesi için koruma, nüfus ve kimlik belgeleri, barınma, topluluk hizmetleri ve kendi kendine yeterliliğe yönelik yatırımların sürdürülmesi büyük önem taşımaktadır. Mayıs ayından bu yana hukuki yardım ve belge hizmetlerine yönelik talebin artması da bu ihtiyacı yansıtmaktadır.
+    - h: 5.5. Engelli Bireylerin ve Patlayıcı Kalıntılarından Etkilenenlerin İhtiyaçları
+      level: 1
+      id: s6-5
+    - p: Patlayıcı kalıntılarından etkilenenler için kapsamlı mağdur yardımına sürekli yatırım yapılması, Suriye'deki insani müdahalenin ve toparlanmanın ayrılmaz bir parçası olmalıdır. Engelli bireyler için fizik tedavi, yardımcı cihazlar, psikososyal destek, erişilebilir konut, temel hizmetler, bilgi ve geçim imkânları öncelikli ihtiyaçlar arasındadır. Sağlık Sektörü de Sağlık Bakanlığı tesislerindeki fizik tedavi, protez ve rehabilitasyon hizmetlerinin haritalanmasına katkı sağlamaktadır.
+  - title: 6. İnsani Yardımların Ulaştırılması ve Erişim
+    blocks:
+    - h: 6.1. Sınır Kapıları ve Geri Dönüş Destek Noktaları
+      level: 1
+      id: s7-1
+    - p: 'Geri Dönüş Destek Noktaları hâlihazırda şu sınır kapılarında faaliyet göstermektedir: Nasib (Suriye–Ürdün); Cdeydet Yabus, Arida ve Cevsiye (Suriye–Lübnan); Kesap, Bab el-Hava, Selame, Cerablus, Er-Rai ve Tel Abyad (Suriye–Türkiye); Ebu Kemal (Suriye–Irak). UNHCR ve ortakları sınır kapılarında ulaşım, hukuki danışmanlık ve yönlendirme gibi acil koruma ve temel yardım hizmetleri sunmaktadır. Ekim ayında Cevsiye ve Cisr Kamar (Humus–Lübnan), Bab el-Hava (İdlib–Türkiye) ve Selame (Halep–Türkiye) sınır kapılarında 3.125 savunmasız Suriyeliye ulaşım desteği sağlanmış; 2025''ten bu yana bu destekten yararlananların sayısı 57.600''ü aşmıştır.'
+    - p: Ekim ayında Cdeydet Yabus (Şam Kırsalı–Lübnan) sınır kapısında güneş enerjisi sistemlerinin kurulumu sürmüş; rehabilitasyon çalışmalarının tamamlanmasının ardından Debbusiye sınır kapısı Kasım ayında açılmaya hazırlanmıştır. UNHCR, UNICEF ile birlikte resmî sınır kapılarındaki Geri Dönüş Destek Noktalarında görev yapan 41 kamu personeline Şam ve İdlib'de iki günlük eğitim vermiştir. Sivil Havacılık Otoritesi'ne göre Şam Uluslararası Havalimanı'ndan 20'den fazla uluslararası noktaya bağlantı bulunmaktadır; bu durum ticaret ve ulaşım bağlantılarını desteklemektedir.
+    - h: 6.2. İnsani Yardım Ortaklarının Depolama Kapasitesi
+      level: 1
+      id: s7-2
+    - p: Lojistik Kümesi'nin 23 Kasım 2026 tarihli haritasına göre insani yardım ortaklarının Suriye genelinde 25 noktada toplam yaklaşık 129.658 m² depolama kapasitesi bulunmaktadır. En büyük kapasite 48.440 m² ile Duma'dadır; bunu Cebel Seman (16.850 m²), Humus (14.795 m²), Haseke (11.620 m²) ve Kamışlı (8.950 m²) izlemektedir.
+    - lab: Noktalara göre insani yardım ortaklarının depolama kapasitesi (23 Kasım 2026)
+    - table:
+        head:
+        - Nokta
+        - Depolama Alanı (m²)
+        - Toplam İçindeki Payı
+        rows:
+        - - Duma
+          - '48.440'
+          - '%37,4'
+        - - Cebel Seman
+          - '16.850'
+          - '%13,0'
+        - - Humus
+          - '14.795'
+          - '%11,4'
+        - - Haseke
+          - '11.620'
+          - '%9,0'
+        - - Kamışlı
+          - '8.950'
+          - '%6,9'
+        - - Deyrizor
+          - '4.795'
+          - '%3,7'
+        - - Tartus
+          - '4.609'
+          - '%3,6'
+        - - İdlib
+          - '3.950'
+          - '%3,0'
+        - - Harim
+          - '2.963'
+          - '%2,3'
+        - - Rakka
+          - '2.662'
+          - '%2,1'
+        - - Süveyda
+          - '1.796'
+          - '%1,4'
+        - - Kisve
+          - '1.270'
+          - '%1,0'
+        - - Dera
+          - '1.013'
+          - '%0,8'
+        - - Sevra
+          - '900'
+          - '%0,7'
+        - - Kuneytra
+          - '890'
+          - '%0,7'
+        - - Hama
+          - '820'
+          - '%0,6'
+        - - Dareyya
+          - '740'
+          - '%0,6'
+        - - Lazkiye
+          - '710'
+          - '%0,5'
+        - - Tel
+          - '675'
+          - '%0,5'
+        - - Şam
+          - '400'
+          - '%0,3'
+        - - Nebk
+          - '280'
+          - '%0,2'
+        - - Yabrud
+          - '250'
+          - '%0,2'
+        - - Menbiç
+          - '140'
+          - '%0,1'
+        - - Kuteyfe
+          - '120'
+          - '%0,1''den az'
+        - - Katana
+          - '20'
+          - '%0,1''den az'
+        foot:
+        - Toplam
+        - '129.658'
+        - '%100'
+        num_cols:
+        - 1
+        - 2
+  - title: 7. İnsani Yardım Çalışmalarında Karşılaşılan Zorluklar
+    blocks:
+    - p: 'Raporda esas alınan kaynaklar, Suriye''deki insani yardım çalışmalarının karşı karşıya olduğu başlıca zorlukları şöyle ortaya koymaktadır:'
+    - ol:
+      - 'Finansman açıkları: UNHCR''nin 2026 yılı için talep ettiği 323,9 milyon dolarlık bütçenin 31 Ekim 2026 itibarıyla yalnızca %47''si karşılanmıştır. WFP''nin 2026 ülke portföyü ihtiyacı 473,63 milyon dolar olup bunun 286,68 milyon doları karşılanmıştır; Kasım 2026–Nisan 2027 dönemi için net finansman ihtiyacı 140,62 milyon dolardır.'
+      - 'Acil gıda yardımının daralması: Kaynak kısıtları nedeniyle WFP''nin acil gıda yardımı planlanan kapasitesinin yaklaşık yarısıyla yürütülmekte ve 14 ilden yalnızca yedisini kapsamaktadır.'
+      - 'Finansman kesintilerinin sağlık hizmetlerine etkisi: Sağlık Sektörü, finansman eksikliğinin sektöre etkisini ve 2027''de sektör koordinasyon ekibinin kapasitesi üzerindeki sonuçlarını değerlendirmektedir.'
+      - 'Güvenlik riskleri: Süveyda''daki çatışmalar ve güney Suriye''deki yerel güvenlik olayları insani erişimi, personel hareketliliğini ve yardımların ulaştırılmasını olumsuz etkileyebilmektedir.'
+      - 'Doğal afetler: Rakka, Haseke ve Deyrizor''daki seller toplulukları, tarım arazilerini ve ulaşım yollarını etkilemiştir.'
+      - 'Geri dönüşlerin hizmetler üzerindeki baskısı: Büyük ölçekli geri dönüşler konut, temel hizmetler ve geçim imkânları üzerinde baskı oluşturmakta; dönüş sonrası destek hizmetlerine yönelik talep mevcut kaynakları zorlamaktadır.'
+      - 'Patlayıcı kirliliği: Patlayıcı kalıntıları can kayıplarına yol açmaya, geçim kaynaklarını ve güvenli ve sürdürülebilir geri dönüşü tehdit etmeye devam etmektedir.'
+      - 'Salgın hastalıklara müdahaledeki güçlükler: Güncel olmayan nüfus tahminleri ve yoğun yerinden edilme aşılama mikroplanlamasını zorlaştırmakta; dengesiz aşılama kapsamı ve bağışıklık boşlukları çocuk felcinin yayılma riskini artırmaktadır.'
+      - 'Altyapı eksiklikleri: Deyrizor''da işlevsel bir atık su arıtma sisteminin bulunmaması süregelen bir halk sağlığı riski oluşturmaktadır.'
+  - title: 8. Suriye'deki İnsani Durumun İyileştirilmesine Yönelik Öneriler
+    blocks:
+    - p: 'Müdahale öncelikleri; hayat kurtarıcı yardımın sürdürülmesi, güvenli ve onurlu geri dönüşlerin desteklenmesi, temel hizmetlerin ve su sistemlerinin rehabilitasyonu, gıda güvenliği ve geçim kaynaklarının güçlendirilmesi ve geri dönenler ile yerinden edilmiş aileleri kabul eden topluluklarda koruma ve sağlık desteğinin genişletilmesidir. Bu çerçevede kaynak raporlarda öne çıkan öneriler şunlardır:'
+    - ol:
+      - Geri dönenlerin hayatlarını yeniden kurabilmeleri için koruma, nüfus ve kimlik belgeleri, barınma, topluluk hizmetleri ve kendi kendine yeterlilik alanlarındaki yatırımların sürdürülmesi.
+      - Sürdürülebilir yeniden entegrasyon için geçim kaynakları, sosyal koruma, altyapı rehabilitasyonu ve topluluk hizmetlerine yönelik yatırımların sürdürülmesi; ulusal sistemlere, hükümet kapasitesine ve yeniden yapılanmaya koordineli uluslararası destek sağlanması.
+      - Çocuk felci aşı kampanyalarında hane hane aşılama stratejisinin titizlikle uygulanması, hedef nüfus tahminlerinin doğrulanması, destekleyici denetim ve tazeleme eğitimlerinin güçlendirilmesi ve veri kalitesinin artırılması için parmak işaretlemenin sistematik olarak kullanılması.
+      - Giriş noktalarında ve etkilenen topluluklarda bilgilendirme materyallerinin yaygınlaştırılmasıyla risk iletişimi ve topluluk katılımının yoğunlaştırılması.
+      - Özellikle Deyrizor'da güvenli içme suyuna erişimin genişletilmesi ve kapsamlı bir sanitasyon ana planının hazırlanması.
+      - Patlayıcı kalıntılarından etkilenenler için kapsamlı mağdur yardımına sürekli yatırım yapılması; engelli bireylerin ve onları temsil eden kuruluşların toparlanma sürecine anlamlı katılımının sağlanması.
+  - title: 9. Sonuç
+    blocks:
+    - p: Suriye, güvenlik, ekonomi ve yeniden yapılanma alanlarında kaydedilen ilerlemelere ve milyonlarca kişinin evine dönmesine rağmen derin bir insani krizle karşı karşıya kalmaya devam etmektedir. 15,6 milyon kişi insani yardıma ihtiyaç duymakta, 5,54 milyon kişi hâlâ yerinden edilmiş durumda bulunmakta ve 7,2 milyon kişi akut gıda güvensizliği yaşamaktadır.
+    - p: Deyrizor'daki çocuk felci salgını, patlayıcı kalıntılarının yol açtığı kayıplar, seller ve fiyat artışları kırılganlıkların sürdüğünü göstermektedir. Finansman açıkları ise hayat kurtarıcı yardımların ölçeğini sınırlamaktadır.
+    - p: Bu nedenle hayat kurtarıcı yardımın sürdürülmesi, güvenli, gönüllü ve onurlu geri dönüşlerin desteklenmesi ve dönüş bölgelerinde temel hizmetlerin, geçim kaynaklarının ve koruma hizmetlerinin güçlendirilmesi büyük önem taşımaktadır.
+    in_toc: false
+en:
+  country_name: Syria
+  title: Syria Humanitarian Situation Report
+  period_label: October 2026 – January 2027
+  sources:
+  - UNHCR
+  - WFP
+  - WHO
+  - UNICEF
+  - Syrian Ministry of Health
+  - Logistics Cluster
+  - Humanity & Inclusion (HI)
+  summary: 'Covering October 2026 – January 2027 and based on the latest available data, this report examines the humanitarian situation in Syria: population movements, food security, health, protection and humanitarian access.'
+  figures:
+  - value: 15.6M
+    label: People requiring humanitarian assistance
+  - value: 7.2M
+    label: People facing acute food insecurity
+  - value: 5.54M
+    label: Internally displaced people
+  - value: 3.9M
+    label: Refugees and IDPs who have returned since December 2024
+  toc_deep: true
+  toc_plain: true
+  toc_only: true
+  static_header: true
+  compact: true
+  fold_tables: true
+  fold_label: Show the full table
+  sections:
+  - title: Report Summary
+    blocks:
+    - p: This report covers the period October 2026 – January 2027 and examines the humanitarian situation in Syria on the basis of the latest available data. It draws on recent reports published by the United Nations High Commissioner for Refugees (UNHCR), the World Food Programme (WFP), the World Health Organization (WHO), UNICEF and the Syrian Ministry of Health, the Health Sector coordination mechanism, the Logistics Cluster and Humanity & Inclusion (HI).
+    - p: In 2026, an estimated 15.6 million people in Syria require humanitarian assistance, and 7.2 million people face acute food insecurity. Around 5.54 million people are internally displaced. Since December 2024, more than 1.84 million refugees have returned to Syria from abroad and more than 2.1 million internally displaced persons (IDPs) have returned home. As returns increase, damaged housing, limited services, missing documentation and economic hardship continue to affect the communities receiving returnees.
+    - p: 'One of the most important developments of the reporting period was the confirmation of an outbreak of circulating vaccine-derived poliovirus type 1 (cVDPV1) in Deir-ez-Zor, which the Government declared a national public health emergency on 12 November 2026. Funding gaps persist: only 47 per cent of the $323.9 million requested by UNHCR for 2026 has been received, and WFP''s emergency food assistance is operating at roughly half of its planned capacity.'
+    - lab: Key indicators of the humanitarian situation in Syria
+    - table:
+        head:
+        - Indicator
+        - Value
+        - Source and date
+        rows:
+        - - People requiring humanitarian assistance
+          - 15.6 million
+          - UNHCR (October 2026); HI (December 2026)
+        - - People facing acute food insecurity
+          - 7.2 million
+          - WFP (November 2026)
+        - - Internally displaced people
+          - 5,542,227
+          - OCHA (August 2025); UNHCR (26 November 2026)
+        - - IDP sites (camps and settlements)
+          - 1,045
+          - CCCM Cluster (October 2026)
+        - - IDPs living in these sites
+          - 700,076
+          - CCCM Cluster (October 2026)
+        - - Refugees returned from abroad (since December 2024)
+          - 1,838,018
+          - UNHCR (October 2026)
+        - - IDPs returned home (since December 2024)
+          - 2,108,843
+          - UNHCR (26 November 2026)
+        - - Confirmed cVDPV1 (polio) cases in Deir-ez-Zor
+          - '3'
+          - Ministry of Health, WHO, UNICEF (22 November 2026)
+        - - Explosive ordnance casualties (since 8 December 2024)
+          - 946 killed, 1,779 injured
+          - HI; Mine Action Area of Responsibility (27 November 2026)
+        fold: false
+    in_toc: false
+  - title: 1. The Humanitarian Situation and Population Movements in Syria
+    blocks:
+    - h: 1.1. Overall Situation
+      level: 1
+      id: s2-1
+    - p: Syria remains extremely fragile after years of conflict, economic deterioration, infrastructure damage and repeated shocks. Although returns have increased, millions of people remain internally displaced and many return to communities where housing, livelihoods and basic services have been severely damaged. Food insecurity, limited access to safe water, poverty and pressure on health and protection services continue to drive substantial humanitarian needs.
+    - p: According to WFP's country brief of November 2026, Syria has made notable gains in security, reconstruction and economic activity, with signs of a re-emerging banking sector and improving power supply. Economic recovery, however, remains slow, fragile and uneven. The World Bank's $100 million Financial Sector Modernization Project and a further $500 million recovery support package, together with the European Union's planned €175 million support package, point to growing confidence in the country's recovery potential. In October, the Government and the World Bank advanced work on restoring damaged property records and strengthening housing, land and property rights, and on a $175 million agricultural project supporting production and food security. The Syria Recovery and Reconstruction Trust Fund (START) has been established to mobilize financing for longer-term recovery and reconstruction.
+    - p: Economic conditions continue to erode household purchasing power. In October 2026, the national Minimum Expenditure Basket (MEB) rose by 2.1 per cent compared with the previous month and by 23.6 per cent compared with October last year. The minimum wage covered only 44 per cent of a family's basic food needs (45 per cent in September) and just 28 per cent of the full MEB.
+    - p: Localized environmental shocks also continue to affect vulnerable communities. In October, flooding in Ar-Raqqa, Al-Hasakeh and Deir-ez-Zor governorates affected communities, agricultural land and transport routes. In coordination with the Ministry of Emergency and Disaster Management and the Syrian Arab Red Crescent (SARC), WFP distributed nearly 2,000 ready-to-eat food rations to more than 9,000 flood-affected people.
+    - h: 1.2. Internal Displacement
+      level: 1
+      id: s2-2
+    - p: According to UNHCR's dashboard of 26 November 2026, an estimated 5.54 million people (5,542,227) remain displaced in Syria. About 76 per cent of IDPs live outside formal IDP sites and 24 per cent live in such sites. According to the CCCM Cluster, there were 1,045 IDP sites in the country as of October 2026, hosting 700,076 people; 77 per cent of those living in the sites are women and children. As of November 2026, 1,320,200 IDPs had departed from camps.
+    - p: According to OCHA data from August 2025, 21 per cent of IDPs are in Idleb, 21 per cent in Rural Damascus, 21 per cent in Aleppo and 11 per cent in Damascus, followed by Al-Hasakeh (6%), Ar-Raqqa (4%), Lattakia (4%), Homs (3%), As-Sweida (3%), Hama (2%), Tartous (2%), Dar'a (1%) and Deir-ez-Zor (1%).
+    - p: In line with the Government's "No Tents, No Camps" vision, in October UNHCR facilitated the voluntary, informed and dignified return of 3,745 households (22,451 people) from camps and informal settlements in Idleb, Aleppo, Al-Hasakeh and Deir-ez-Zor governorates to their areas through organized convoys. Together with the North and East hubs, the Health Sector is also working on an inter-sector draft plan for the phase-out and transition of IDP camps.
+    - h: 1.3. Returns of Refugees and IDPs
+      level: 1
+      id: s2-3
+    - p: Large-scale returns continue across Syria. According to UNHCR, 1,838,018 refugees returned to Syria from countries of asylum between December 2024 and October 2026. The number of IDPs who have returned home reached 2,108,843 as of 26 November 2026; of these, 1,513,449 were recorded by OCHA in January–August 2025 and 595,394 by UNHCR up to November 2026.
+    - p: More than a quarter of IDP returnees went back to Aleppo (532,530), followed by Idleb (473,514), Hama (394,485), Deir-ez-Zor (245,767) and Homs (189,675). These five governorates account for about 87 per cent of all IDP returns.
+    - chart:
+        title: IDP Returnees by Governorate (December 2024 – 26 November 2026)
+        max: 600000
+        ticks:
+        - '0'
+        - 100,000
+        - 200,000
+        - 300,000
+        - 400,000
+        - 500,000
+        - 600,000
+        items:
+        - - Aleppo
+          - 532530
+          - 532,530
+        - - Idleb
+          - 473514
+          - 473,514
+        - - Hama
+          - 394485
+          - 394,485
+        - - Deir-ez-Zor
+          - 245767
+          - 245,767
+        - - Homs
+          - 189675
+          - 189,675
+        - - Rural Damascus
+          - 82951
+          - 82,951
+        - - Damascus
+          - 53375
+          - 53,375
+        - - Al-Hasakeh
+          - 31207
+          - 31,207
+        - - Dar'a
+          - 28177
+          - 28,177
+        - - Ar-Raqqa
+          - 27002
+          - 27,002
+        - - Lattakia
+          - 20918
+          - 20,918
+        - - As-Sweida
+          - 15375
+          - 15,375
+        - - Tartous
+          - 12249
+          - 12,249
+        - - Quneitra
+          - 1618
+          - 1,618
+    - p: According to UNHCR, 1,589,830 entries into Syria from Lebanon were recorded between 2 March and 31 October 2026, including 1,216,273 by Syrians. These are border movements, not a count of confirmed permanent returns; 240,967 of the Syrian entrants reported an intention to remain permanently. Organized return convoys from Lebanon continued on 7, 21 and 28 October through the Jdaidet Yabous border crossing, bringing back 202 Syrian refugees; 23 organized convoys have been facilitated from Lebanon since July 2025. In October, six organized convoys from Jordan brought 456 returnees through the Nassib border crossing.
+    - p: Through the Return Support Windows at official border crossings, 936 returnee families (4,071 people) registered their information in October, bringing the total since June 2025 to 39,576 families (162,770 people). Large-scale returns are adding pressure on housing, basic services and livelihood opportunities in areas of return.
+  - title: 2. Security Risks and Explosive Ordnance Contamination
+    blocks:
+    - h: 2.1. Deaths and Injuries from Explosive Ordnance
+      level: 1
+      id: s3-1
+    - p: Explosive ordnance remains a major cause of death, injury and disability in Syria and a threat to livelihoods and to safe and sustainable return. According to Mine Action Area of Responsibility data of 27 November 2026, explosive ordnance has killed 946 people and injured 1,779 others since 8 December 2024. More than 1,000 of these casualties were children.
+    - p: For those injured, the consequences go far beyond the initial injury. Rehabilitation, assistive devices and psychosocial support may be needed for years, and children who lose limbs need new prostheses as they grow. When the injured person is a household's main earner, the family loses income at the very moment it takes on new caring responsibilities.
+    - h: 2.2. Security Incidents and Operational Risks
+      level: 1
+      id: s3-2
+    - p: Conditions remain volatile in parts of the country. During clashes in As-Sweida on 29 October, nearby UN premises were affected and a UN Head of Office sustained a minor injury, underlining the continuing volatility and operational risks in parts of the country. WFP also notes that localized security incidents in southern Syria may affect humanitarian access, staff movement and the delivery of assistance.
+  - title: 3. Groups Affected by the Humanitarian Crisis
+    blocks:
+    - h: 3.1. IDPs and People Living in Camps
+      level: 1
+      id: s4-1
+    - p: Women and children make up 77 per cent of the 700,076 people living in camps and IDP sites. While returns from camps continue, most IDPs (76 per cent) live outside formal sites. UNHCR provides IDPs returning from camps with transportation, protection support, information on available community services and core relief items during the initial phase of return.
+    - h: 3.2. Returnees
+      level: 1
+      id: s4-2
+    - p: According to WFP, returnees face damaged homes, limited livelihood opportunities, disrupted agricultural production and overstretched public services. UNHCR also stresses that damaged housing, limited access to services, documentation barriers and economic hardship continue to affect communities receiving returnees and to constrain sustainable reintegration. Growing demand for post-return monitoring and support through community centres in areas of return is increasing pressure on existing services and resources.
+    - h: 3.3. Persons with Disabilities
+      level: 1
+      id: s4-3
+    - p: According to HI, the 15.6 million people requiring humanitarian assistance in 2026 include approximately 2.36 million persons with disabilities in need of protection assistance and 2.17 million in need of health assistance. Despite recovery and reconstruction efforts, persons with disabilities continue to face significant challenges in accessing healthcare, education, employment and essential services, compounded by displacement, economic hardship and widespread explosive ordnance contamination. For persons with disabilities who remain displaced or are returning to their areas of origin, accessible housing, essential services, information and livelihood opportunities are particularly important.
+    - p: 2026 marks the twentieth anniversary of the Convention on the Rights of Persons with Disabilities (CRPD). The UN adopted the Convention on 13 December 2006, and Syria ratified it in 2009.
+    - h: 3.4. Children and Pregnant and Breastfeeding Women
+      level: 1
+      id: s4-4
+    - p: Conflict, displacement, interrupted immunization and population movement have created immunity gaps. In the polio outbreak in Deir-ez-Zor, the first cases were reported in three unvaccinated children aged 6–13 months living in the Al-Mayadin area (see 5.2). On nutrition, in October WFP delivered 30.76 mt of preventive nutritional supplements to prevent acute malnutrition among 20,507 children under two, and 61.89 mt to treat acute malnutrition for 20,630 people, including 12,378 children and 8,252 pregnant and breastfeeding women and girls. In addition, 27,556 pregnant and breastfeeding women and girls received nutrition support through cash-based transfers of nearly $772,000.
+    - h: 3.5. Refugees and Asylum-Seekers in Syria
+      level: 1
+      id: s4-5
+    - p: As of the end of October 2026, 13,969 refugees and asylum-seekers were registered with UNHCR in Syria, primarily Iraqis living in urban areas of Damascus, Al-Hasakeh, Aleppo, Homs, Tartous and Lattakia. In October, UNHCR renewed identification cards for 951 refugees (5,272 since the beginning of the year) and distributed unconditional education grants to 737 refugee students aged 6–17. Since January, 25 refugees have acquired Syrian nationality, and under private sponsorship two refugee families comprising six people departed to Canada with UNHCR support.
+  - title: 4. Humanitarian Response in Syria
+    blocks:
+    - h: 4.1. UNHCR's Protection, Return and Reintegration Work
+      level: 1
+      id: s5-1
+    - p: In line with Syria's National Recovery Priorities and the Government's "No Tents, No Camps" vision, UNHCR supports return and reintegration efforts while continuing to provide protection and humanitarian assistance to vulnerable people. Through 25 partners, including ministries, other UN agencies and international and national NGOs, it supports refugees, IDPs, returnees and host communities across all 14 governorates. By the end of October, UNHCR supported 56 community centres and 72 mobile units across the country, assisted by a network of 1,008 community outreach volunteers.
+    - p: Since the beginning of the year, UNHCR and its legal partners have provided more than 327,000 legal services across all 14 governorates. This assistance facilitated the issuance of nearly 12,000 birth certificates and more than 12,300 housing, land and property documents. The "Syria is Home" platform, launched in May 2025 to help refugees make informed decisions about return, has recorded around 176,000 visits.
+    - lab: UNHCR's main assistance in Syria (2026)
+    - table:
+        head:
+        - Type of assistance
+        - Period
+        - Beneficiaries / output
+        rows:
+        - - Return and reintegration cash assistance (refugee returnees)
+          - January–October 2026
+          - 34,416 households (121,756 people)
+        - - Return and reintegration cash assistance (since the programme was launched)
+          - 2025–October 2026
+          - 71,237 households (240,640 people)
+        - - Cash assistance upon return (IDP returnees)
+          - January–October 2026
+          - 11,342 households (60,278 people)
+        - - Core relief item kits
+          - October 2026
+          - 17,571 families (92,500 people)
+        - - Core relief item kits
+          - January–October 2026
+          - 97,904 families (495,582 people)
+        - - Repair of damaged houses (nine governorates)
+          - January–October 2026
+          - 1,182 houses (more than 5,910 people)
+        - - Shelter cash assistance
+          - January–October 2026
+          - 2,716 households
+        - - Assessments of damaged houses
+          - —
+          - 7,100 assessments
+        - - Livelihoods cash assistance
+          - January–October 2026
+          - 1,396 households
+        - - Legal services
+          - January–October 2026
+          - More than 327,000 services
+        - - Transportation support at border crossings
+          - October 2026
+          - 3,125 people (more than 57,600 since 2025)
+        - - Return from camps through organized convoys
+          - October 2026
+          - 3,745 households (22,451 people)
+    - p: On shelter, 1,182 damaged houses were repaired across nine governorates in January–October 2026, benefiting more than 5,910 people. Shelter cash assistance was provided to 2,716 households to improve access to adequate housing in areas of return, and 7,100 assessments of damaged houses were carried out, prioritizing households relocated from camps. On livelihoods, in October 40 people in Aleppo, Homs and Hama who had completed entrepreneurship and financial-management training received tools, equipment and machinery, and the rehabilitation of six livelihoods infrastructure and vocational training facilities continues in Aleppo and Homs.
+    - h: 4.2. WFP's Food, Nutrition and Resilience Work
+      level: 1
+      id: s5-2
+    - p: 'Despite significant funding shortfalls, WFP sustained targeted food and cash assistance in October, reaching 624,283 people with food assistance and 302,499 people through $4.6 million in cash-based transfers. In October, 3,433 mt of food was dispatched. Resource constraints nevertheless limit the scale of the response: emergency food assistance is operating at roughly half its planned capacity, covering seven of the 14 governorates and reaching 650,000 people against a target of 1.3 million.'
+    - p: On nutrition and social protection, WFP is providing financial, technical and operational support for the Ministry of Health's nationwide Child-Mother Week campaign, which is expected to reach more than 1.1 million children under five and pregnant and breastfeeding women and girls. WFP is also rehabilitating four health-sector warehouses in Rural Damascus, contributing to the validation of the National Multisectoral Nutrition Strategy (2027–2030) and, with UNICEF and ILO, delivering the "TRANSFORM" social protection training programme to staff from nine ministries. Under T-ANMU, Syria's first nutrition-sensitive programme, staff of the social affairs and health departments in Aleppo, Tartous and Deir-ez-Zor were trained in October.
+    - p: On resilience and livelihoods, since 2025 WFP has completed 75 resilience and recovery projects and launched 22 more across bakeries, silos, mills, irrigation networks and agricultural infrastructure. The rehabilitation of the Afamia Pumping Station in Hama and eleven pumping stations along the Euphrates River in Deir-ez-Zor is improving irrigation access for more than 44,000 hectares of farmland. Under the Nile Flower Project, aquatic weeds are being removed along 22 km of the Orontes and Euphrates rivers, and wildfire recovery work is under way in Lattakia.
+    - lab: WFP's main assistance in October 2026
+    - table:
+        head:
+        - Assistance
+        - Quantity
+        - Beneficiaries
+        rows:
+        - - Food assistance
+          - 3,433 mt
+          - 624,283 people
+        - - Cash-based transfers
+          - $4.6 million
+          - 302,499 people
+        - - Preventive nutritional supplements
+          - 30.76 mt
+          - 20,507 children under two
+        - - Treatment of acute malnutrition
+          - 61.89 mt
+          - 20,630 people (12,378 children, 8,252 pregnant and breastfeeding women and girls)
+        - - Nutrition cash-based transfers
+          - Nearly $772,000
+          - 27,556 pregnant and breastfeeding women and girls
+        - - Ready-to-eat rations for flood-affected people
+          - Nearly 2,000 rations
+          - More than 9,000 people
+        fold: false
+    - h: 4.3. Humanity & Inclusion's Rehabilitation and Mine Action Work
+      level: 1
+      id: s5-3
+    - p: HI works alongside persons with disabilities, their families, communities and partners across Syria to support access to essential services, promote inclusion and reduce the risks posed by explosive ordnance contamination. Its main outputs for January–November 2026 are shown in the table below. Explosive ordnance risk education sessions were held in Deir-ez-Zor, Hama, Ar-Raqqa, Idleb and Aleppo.
+    - lab: HI Syria outputs (January–November 2026)
+    - table:
+        head:
+        - Activity
+        - Output
+        rows:
+        - - Physical rehabilitation sessions
+          - 29,180
+        - - Psychosocial support sessions
+          - 11,059
+        - - Assistive devices provided
+          - 6,406
+        - - Land cleared or released
+          - 444,088 m²
+        - - Explosive items safely managed
+          - 2,810
+        - - Explosive ordnance risk education
+          - 4,706 sessions (57,343 people)
+        num_cols:
+        - 1
+        fold: false
+    - h: 4.4. Health Sector Coordination
+      level: 1
+      id: s5-4
+    - p: Between 16 and 30 November 2026, the Health Sector remained in daily communication with the Ministry of Health, contributed to the national health sector coordination meeting on 24 November and regularly updated the sector on the joint response to the polio outbreak in Deir-ez-Zor. The sector also consolidated the operational mapping of health partners in the polio response across all hubs under the five response pillars, began producing the 2026 Health Sector Annual Report and, with WHO, is assessing the impact of underfunding on the sector.
+    - p: At sub-national level, the Central Hub (Homs, Hama, Lattakia, Tartous) reviewed the current situation, gaps and needs with immunization officers of the Homs and Hama health directorates. The East Hub (Al-Hasakeh, Ar-Raqqa, Deir-ez-Zor) followed up on the activation of prioritized health facilities in return areas and on acute diarrhoea cases reported in Ras Al-Ain, in coordination with WHO and UNICEF. The North Hub (Aleppo, Idleb) updated the mapping of partners supporting the polio response, supported HeRAMS training for health personnel in Aleppo and Idleb and discussed winterization priorities in inter-sector meetings.
+  - title: 5. Humanitarian Needs and Priorities
+    blocks:
+    - p: Priority needs include food assistance, safe water and sanitation, essential healthcare, shelter rehabilitation, protection, education and livelihood support. Displaced and returning families require assistance that addresses both immediate needs and the restoration of basic services in areas of return.
+    - h: 5.1. Food Security and Livelihoods
+      level: 1
+      id: s6-1
+    - p: 'Despite progress, humanitarian needs remain high: 7.2 million people face acute food insecurity, and many returnees are struggling with damaged homes, limited livelihood opportunities and overstretched basic services. Rising prices are eroding household purchasing power, with the minimum wage covering only 44 per cent of basic food needs. Sustainable reintegration will require continued investment in livelihoods, social protection, infrastructure rehabilitation and community services.'
+    - h: 5.2. Polio (cVDPV1) Outbreak in Deir-ez-Zor
+      level: 1
+      id: s6-2
+    - p: After initial reports of children with acute flaccid paralysis (AFP) were received in Deir-ez-Zor Governorate in October 2026, the Ministry of Health mounted a swift response in coordination with partners. Genetic sequencing confirmed the detections as a new emergence, not linked to any previous vaccine-derived poliovirus type 1. The cases are linked to each other, indicating community transmission. An unrelated VDPV1 detection had been reported in wastewater in the area in February 2026.
+    - lab: Timeline of the response to the cVDPV1 outbreak in Deir-ez-Zor
+    - table:
+        head:
+        - Date
+        - Development
+        rows:
+        - - 12 October 2026
+          - Initial reports were received of acute flaccid paralysis in three unvaccinated children aged 6–13 months living in the Al-Mayadin area of Deir-ez-Zor Governorate.
+        - - 18 October 2026
+          - The first rapid response campaign was conducted in Deir-ez-Zor, reaching 34,720 children with bivalent oral polio vaccine (bOPV), with funding from World Vision and in coordination with WHO and UNICEF.
+        - - 5 November 2026
+          - Stool samples collected from the children were sent for testing to the VACSERA polio laboratory in Egypt with WHO support.
+        - - 8 November 2026
+          - The confirmation of two cases was reported under the International Health Regulations (IHR) within 24 hours of confirmation of the outbreak.
+        - - 9 November 2026
+          - A press release informed the public of cVDPV1 in two children.
+        - - 10 November 2026
+          - The cVDPV1 outbreak was confirmed by the laboratory of the US Centers for Disease Control and Prevention (CDC).
+        - - 12 November 2026
+          - The Government of Syria declared the cVDPV1 outbreak a national public health emergency; a third case was confirmed in Deir-ez-Zor.
+        - - 13 November 2026
+          - The cVDPV1 outbreak was reported under the International Health Regulations.
+        - - 15 November 2026
+          - A second emergency vaccination campaign was conducted in Deir-ez-Zor, vaccinating 54,382 children with bOPV, with funding from the International Rescue Committee (IRC) and in coordination with WHO and UNICEF.
+        fold: false
+    - p: The number of children vaccinated in the second campaign reached 111 per cent of the target of 49,000; the high coverage is attributed to population movement. The next campaign was planned for 30 November 2026 in six districts of Deir-ez-Zor, integrating child nutrition assessments, checks of chlorine levels in drinking water and chlorine distribution, with an expanded scope to follow in December 2026. Vaccine requirements for the December 2026 and January 2027 rounds are estimated at 7.87–8.99 million doses, and all the required bOPV will be supplied by the Global Polio Eradication Initiative (GPEI).
+    - p: A cumulative total of 73 AFP cases has been reported in 2026. Of the 24 AFP cases reported since the index case was reported on 18 October 2026, six were reported in the last week, including from Rural Damascus, Dar'a, Hama and Homs. The risk of further spread within Syria and to neighbouring countries, including Iraq, remains a concern because of uneven vaccination coverage and immunity gaps, particularly among displaced, mobile and underserved populations. Syria has notified Iraq, Jordan and Lebanon of the outbreak, and regular meetings with Iraq are planned to align surveillance, risk management and possible synchronized vaccination activities. As of 18 November, 235 frontline personnel, including 90 community health workers from the Ministry of Health and 145 NGO volunteers, had been mobilized for household outreach and community engagement.
+    - h: 5.3. Water, Sanitation and Hygiene
+      level: 1
+      id: s6-3
+    - p: Expanding access to safe drinking water remains a critical priority. According to the previous edition of this report (October 2026), more than 10 million people in Syria lack access to safe water. In Deir-ez-Zor, the absence of a functional wastewater treatment system poses an ongoing public health risk and underscores the need for a comprehensive sanitation master plan. The Ministry of Health, WHO, UNICEF and the Ministry of Local Administration are coordinating interventions including sanitation and handwashing promotion, drinking-water testing, wastewater surveillance and capacity building for field teams. UNICEF has completed a rapid assessment of the sanitation facilities in Thiban to identify sewage leakages and overflows and to facilitate emergency repairs.
+    - h: 5.4. Shelter, Documentation and Basic Services
+      level: 1
+      id: s6-4
+    - p: Large-scale returns are adding pressure on housing, basic services and livelihood opportunities in areas of return. Continued investment in protection, civil documentation, shelter, community services and self-reliance remains critical to enable returnees to rebuild their lives and to strengthen communities' capacity to absorb returns. The growing demand for legal and civil documentation services since May also reflects this need.
+    - h: 5.5. Needs of Persons with Disabilities and Explosive Ordnance Survivors
+      level: 1
+      id: s6-5
+    - p: Sustained investment in comprehensive victim assistance must be an integral part of Syria's humanitarian response and recovery. Priority needs of persons with disabilities include physical rehabilitation, assistive devices, psychosocial support, accessible housing, essential services, information and livelihood opportunities. The Health Sector is also contributing to the mapping of physiotherapy, prosthetics and rehabilitation services in Ministry of Health facilities.
+  - title: 6. Delivery of Humanitarian Assistance and Access
+    blocks:
+    - h: 6.1. Border Crossings and Return Support Windows
+      level: 1
+      id: s7-1
+    - p: 'Return Support Windows are currently operating at the following border crossings: Nassib (Syria–Jordan); Jdaidet Yabous, Arida and Joussieh (Syria–Lebanon); Kassab, Bab Al-Hawa, Al-Salama, Jarablus, Al-Ra''ee and Tal Abyad (Syria–Türkiye); and Alboukamal (Syria–Iraq). UNHCR and partners provide immediate protection and basic assistance at the crossings, including transportation, legal counselling and referrals. In October, 3,125 vulnerable Syrians received transportation support at the Joussieh and Jisr Qamar (Homs–Lebanon), Bab Al-Hawa (Idleb–Türkiye) and Al-Salama (Aleppo–Türkiye) crossings, bringing the total since 2025 to more than 57,600 people.'
+    - p: In October, solarization works continued at the Jdaidet Yabous crossing (Rural Damascus–Lebanon), and following the completion of rehabilitation works the Dabbousieh crossing was prepared for its planned opening in November. With UNICEF, UNHCR delivered a two-day training course in Damascus and Idleb for 41 government staff working at the Return Support Windows at official border crossings. According to the Syrian Civil Aviation Authority, Damascus International Airport now offers connections to more than 20 international destinations, supporting trade and transport links.
+    - h: 6.2. Partner Storage Capacity
+      level: 1
+      id: s7-2
+    - p: According to the Logistics Cluster map of 23 November 2026, humanitarian partners have a total storage capacity of around 129,658 m² at 25 locations across Syria. The largest capacity is in Duma (48,440 m²), followed by Jebel Saman (16,850 m²), Homs (14,795 m²), Al-Hasakeh (11,620 m²) and Qamishli (8,950 m²).
+    - lab: Partner storage capacity by location (23 November 2026)
+    - table:
+        head:
+        - Location
+        - Storage area (m²)
+        - Share of total
+        rows:
+        - - Duma
+          - 48,440
+          - 37.4%
+        - - Jebel Saman
+          - 16,850
+          - 13.0%
+        - - Homs
+          - 14,795
+          - 11.4%
+        - - Al-Hasakeh
+          - 11,620
+          - 9.0%
+        - - Qamishli
+          - 8,950
+          - 6.9%
+        - - Deir-ez-Zor
+          - 4,795
+          - 3.7%
+        - - Tartous
+          - 4,609
+          - 3.6%
+        - - Idleb
+          - 3,950
+          - 3.0%
+        - - Harim
+          - 2,963
+          - 2.3%
+        - - Ar-Raqqa
+          - 2,662
+          - 2.1%
+        - - As-Sweida
+          - 1,796
+          - 1.4%
+        - - Al Kisweh
+          - 1,270
+          - 1.0%
+        - - Dar'a
+          - 1,013
+          - 0.8%
+        - - Ath-Thawrah
+          - '900'
+          - 0.7%
+        - - Quneitra
+          - '890'
+          - 0.7%
+        - - Hama
+          - '820'
+          - 0.6%
+        - - Darayya
+          - '740'
+          - 0.6%
+        - - Lattakia
+          - '710'
+          - 0.5%
+        - - At Tall
+          - '675'
+          - 0.5%
+        - - Damascus
+          - '400'
+          - 0.3%
+        - - An Nabk
+          - '280'
+          - 0.2%
+        - - Yabroud
+          - '250'
+          - 0.2%
+        - - Menbij
+          - '140'
+          - 0.1%
+        - - Al Qutayfah
+          - '120'
+          - less than 0.1%
+        - - Qatana
+          - '20'
+          - less than 0.1%
+        foot:
+        - Total
+        - 129,658
+        - 100%
+        num_cols:
+        - 1
+        - 2
+  - title: 7. Challenges Facing Humanitarian Work
+    blocks:
+    - p: 'The sources used in this report point to the following main challenges facing humanitarian work in Syria:'
+    - ol:
+      - 'Funding gaps: As of 31 October 2026, only 47 per cent of the $323.9 million requested by UNHCR for 2026 had been received. WFP''s 2026 country portfolio needs amount to $473.63 million, of which $286.68 million has been funded; its net funding requirement for November 2026–April 2027 is $140.62 million.'
+      - 'Shrinking emergency food assistance: Because of resource constraints, WFP''s emergency food assistance is operating at roughly half its planned capacity and covers only seven of the 14 governorates.'
+      - 'Effect of funding cuts on health services: The Health Sector is assessing the impact of underfunding on the sector and its consequences for the capacity of the sector coordination team in 2027.'
+      - 'Security risks: Clashes in As-Sweida and localized security incidents in southern Syria can affect humanitarian access, staff movement and the delivery of assistance.'
+      - 'Natural hazards: Flooding in Ar-Raqqa, Al-Hasakeh and Deir-ez-Zor affected communities, agricultural land and transport routes.'
+      - 'Pressure of returns on services: Large-scale returns are straining housing, basic services and livelihood opportunities, and demand for post-return support is stretching existing resources.'
+      - 'Explosive ordnance contamination: Explosive ordnance continues to cause casualties and to threaten livelihoods and safe and sustainable return.'
+      - 'Difficulties in responding to disease outbreaks: Outdated population estimates and substantial displacement complicate vaccination microplanning, and uneven vaccination coverage and immunity gaps increase the risk of polio spreading.'
+      - 'Infrastructure gaps: The absence of a functional wastewater treatment system in Deir-ez-Zor poses an ongoing public health risk.'
+  - title: 8. Recommendations for Improving the Humanitarian Situation in Syria
+    blocks:
+    - p: 'Response priorities include sustaining lifesaving assistance while supporting safe and dignified returns, rehabilitating essential services and water systems, strengthening food security and livelihoods, and expanding protection and health support in communities receiving returnees and displaced families. Within this framework, the source reports highlight the following recommendations:'
+    - ol:
+      - Continue investing in protection, civil documentation, shelter, community services and self-reliance so that returnees can rebuild their lives.
+      - Sustain investment in livelihoods, social protection, infrastructure rehabilitation and community services for sustainable reintegration, and provide coordinated international support to national systems, government capacity and reconstruction.
+      - In polio vaccination campaigns, strictly implement the house-to-house strategy, validate target population estimates, reinforce supportive supervision and refresher training, and systematically use finger marking to improve data quality.
+      - Intensify risk communication and community engagement by disseminating information materials at points of entry and in affected communities.
+      - Expand access to safe drinking water, particularly in Deir-ez-Zor, and develop a comprehensive sanitation master plan.
+      - Sustain investment in comprehensive victim assistance for explosive ordnance survivors, and ensure the meaningful participation of persons with disabilities and their representative organizations in recovery.
+  - title: 9. Conclusion
+    blocks:
+    - p: Despite progress in security, the economy and reconstruction, and the return of millions of people to their homes, Syria continues to face a deep humanitarian crisis. 15.6 million people require humanitarian assistance, 5.54 million remain displaced and 7.2 million face acute food insecurity.
+    - p: The polio outbreak in Deir-ez-Zor, casualties from explosive ordnance, flooding and rising prices show that vulnerabilities persist, while funding gaps limit the scale of lifesaving assistance.
+    - p: Sustaining lifesaving assistance, supporting safe, voluntary and dignified returns, and strengthening basic services, livelihoods and protection in areas of return therefore remain essential.
+    in_toc: false
+ar:
+  country_name: سوريا
+  title: تقرير الوضع الإنساني في سوريا
+  period_label: أكتوبر 2026 – يناير 2027
+  sources:
+  - المفوضية السامية للأمم المتحدة لشؤون اللاجئين
+  - برنامج الأغذية العالمي
+  - منظمة الصحة العالمية
+  - اليونيسف
+  - وزارة الصحة السورية
+  - المجموعة اللوجستية
+  - منظمة الإنسانية والإدماج (HI)
+  summary: يغطي هذا التقرير الفترة من أكتوبر 2026 إلى يناير 2027، ويتناول الوضع الإنساني في سوريا استنادًا إلى أحدث البيانات المتاحة، من حيث حركة السكان والأمن الغذائي والصحة والحماية والوصول الإنساني.
+  figures:
+  - value: 15.6M
+    label: أشخاص بحاجة إلى مساعدات إنسانية
+  - value: 7.2M
+    label: أشخاص يواجهون انعدام الأمن الغذائي الحاد
+  - value: 5.54M
+    label: نازحون داخليًا
+  - value: 3.9M
+    label: لاجئون ونازحون عادوا منذ ديسمبر 2024
+  toc_deep: true
+  toc_plain: true
+  toc_only: true
+  static_header: true
+  compact: true
+  fold_tables: true
+  fold_label: عرض الجدول كاملًا
+  sections:
+  - title: ملخص التقرير
+    blocks:
+    - p: يغطي هذا التقرير الفترة من أكتوبر 2026 إلى يناير 2027، ويتناول الوضع الإنساني في سوريا استنادًا إلى أحدث البيانات المتاحة، ويعتمد على التقارير الحديثة الصادرة عن المفوضية السامية للأمم المتحدة لشؤون اللاجئين، وبرنامج الأغذية العالمي، ومنظمة الصحة العالمية، واليونيسف، ووزارة الصحة السورية، وآلية تنسيق القطاع الصحي، والمجموعة اللوجستية، ومنظمة الإنسانية والإدماج (HI).
+    - p: يُقدَّر أن 15.6 مليون شخص في سوريا يحتاجون إلى المساعدات الإنسانية في عام 2026، فيما يواجه 7.2 مليون شخص انعدام الأمن الغذائي الحاد، ويبلغ عدد النازحين داخليًا نحو 5.54 مليون شخص. ومنذ ديسمبر 2024، عاد أكثر من 1.84 مليون لاجئ إلى البلاد من الخارج، وعاد أكثر من 2.1 مليون نازح داخلي إلى ديارهم. ومع تزايد العودة، لا تزال المساكن المتضررة ومحدودية الخدمات ونقص الوثائق والصعوبات الاقتصادية تؤثر في المجتمعات التي تستقبل العائدين.
+    - p: ومن أبرز تطورات الفترة المشمولة بالتقرير تأكيد تفشي فيروس شلل الأطفال الدائر المشتق من اللقاح من النمط 1 (cVDPV1) في دير الزور، وإعلان الحكومة في 12 نوفمبر 2026 هذا التفشي حالة طوارئ وطنية للصحة العامة. وفي المقابل لا تزال فجوات التمويل قائمة؛ إذ لم يُموَّل سوى 47% من مبلغ 323.9 مليون دولار الذي طلبته المفوضية لعام 2026، فيما تعمل المساعدات الغذائية الطارئة لبرنامج الأغذية العالمي بنحو نصف طاقتها المخططة.
+    - lab: المؤشرات الرئيسية للوضع الإنساني في سوريا
+    - table:
+        head:
+        - المؤشر
+        - القيمة
+        - المصدر والتاريخ
+        rows:
+        - - أشخاص بحاجة إلى مساعدات إنسانية
+          - 15.6 مليون
+          - المفوضية (أكتوبر 2026)؛ HI (ديسمبر 2026)
+        - - أشخاص يواجهون انعدام الأمن الغذائي الحاد
+          - 7.2 مليون
+          - برنامج الأغذية العالمي (نوفمبر 2026)
+        - - النازحون داخليًا
+          - 5,542,227
+          - أوتشا (أغسطس 2025)؛ المفوضية (26 نوفمبر 2026)
+        - - مواقع النازحين (مخيمات وتجمعات)
+          - 1,045
+          - مجموعة تنسيق وإدارة المخيمات (أكتوبر 2026)
+        - - النازحون المقيمون في هذه المواقع
+          - 700,076
+          - مجموعة تنسيق وإدارة المخيمات (أكتوبر 2026)
+        - - اللاجئون العائدون من الخارج (منذ ديسمبر 2024)
+          - 1,838,018
+          - المفوضية (أكتوبر 2026)
+        - - النازحون العائدون إلى ديارهم (منذ ديسمبر 2024)
+          - 2,108,843
+          - المفوضية (26 نوفمبر 2026)
+        - - حالات شلل الأطفال (cVDPV1) المؤكدة في دير الزور
+          - '3'
+          - وزارة الصحة، منظمة الصحة العالمية، اليونيسف (22 نوفمبر 2026)
+        - - ضحايا الذخائر المتفجرة (منذ 8 ديسمبر 2024)
+          - 946 قتيلًا و1,779 مصابًا
+          - HI؛ مجال مسؤولية الأعمال المتعلقة بالألغام (27 نوفمبر 2026)
+        fold: false
+    in_toc: false
+  - title: 1. الوضع الإنساني وحركة السكان في سوريا
+    blocks:
+    - h: 1.1. الوضع العام
+      level: 1
+      id: s2-1
+    - p: لا تزال سوريا تعاني من هشاشة شديدة بعد سنوات من النزاع والتدهور الاقتصادي والأضرار الواسعة في البنية التحتية والصدمات المتكررة. وعلى الرغم من ازدياد حركة العودة، لا يزال ملايين الأشخاص نازحين داخليًا، ويعود كثيرون إلى مجتمعات تضررت فيها المساكن وسبل العيش والخدمات الأساسية بصورة كبيرة. ويواصل انعدام الأمن الغذائي ومحدودية الوصول إلى المياه الآمنة والفقر والضغط على خدمات الصحة والحماية دفع الاحتياجات الإنسانية إلى مستويات مرتفعة.
+    - p: ووفقًا للموجز القُطري لبرنامج الأغذية العالمي الصادر في نوفمبر 2026، حققت سوريا مكاسب ملحوظة في مجالات الأمن وإعادة الإعمار والنشاط الاقتصادي، مع ظهور مؤشرات على تعافي القطاع المصرفي وتحسن إمدادات الكهرباء، غير أن التعافي الاقتصادي لا يزال بطيئًا وهشًا وغير متوازن. ويعكس مشروع البنك الدولي لتحديث القطاع المالي بقيمة 100 مليون دولار، وحزمة دعم إضافية للتعافي بقيمة 500 مليون دولار، وحزمة الدعم التي يعتزم الاتحاد الأوروبي تقديمها بقيمة 175 مليون يورو، تزايد الثقة في إمكانات تعافي البلاد. وفي أكتوبر، دفعت الحكومة والبنك الدولي العمل قُدمًا لاستعادة سجلات الملكية المتضررة وتعزيز حقوق السكن والأراضي والملكية، وعلى مشروع زراعي بقيمة 175 مليون دولار لدعم الإنتاج والأمن الغذائي. كما أُنشئ الصندوق الاستئماني لتعافي سوريا وإعادة إعمارها (START) لحشد التمويل اللازم للتعافي وإعادة الإعمار على المدى الطويل.
+    - p: ولا تزال الظروف الاقتصادية تُضعف القدرة الشرائية للأسر؛ ففي أكتوبر 2026 ارتفعت تكلفة سلة الحد الأدنى للإنفاق على المستوى الوطني بنسبة 2.1% مقارنة بالشهر السابق، وبنسبة 23.6% مقارنة بأكتوبر من العام الماضي. ولم يغطِّ الحد الأدنى للأجور سوى 44% من الاحتياجات الغذائية الأساسية للأسرة (45% في سبتمبر)، و28% فقط من سلة الحد الأدنى للإنفاق كاملة.
+    - p: كما تواصل الصدمات البيئية المحلية التأثير في المجتمعات الهشة؛ ففي أكتوبر أثّرت الفيضانات في محافظات الرقة والحسكة ودير الزور في المجتمعات والأراضي الزراعية وطرق النقل. ووزّع برنامج الأغذية العالمي، بالتنسيق مع وزارة الطوارئ وإدارة الكوارث والهلال الأحمر العربي السوري، نحو 2,000 حصة غذائية جاهزة للأكل على أكثر من 9,000 شخص متضرر من الفيضانات.
+    - h: 1.2. النزوح الداخلي
+      level: 1
+      id: s2-2
+    - p: وفقًا للوحة معلومات المفوضية بتاريخ 26 نوفمبر 2026، لا يزال نحو 5.54 مليون شخص (5,542,227) نازحين داخل سوريا، يعيش نحو 76% منهم خارج مواقع النزوح الرسمية و24% داخلها. ووفقًا لبيانات مجموعة تنسيق وإدارة المخيمات، كان في البلاد حتى أكتوبر 2026 نحو 1,045 موقعًا للنازحين يقيم فيها 700,076 شخصًا، 77% منهم من النساء والأطفال. وحتى نوفمبر 2026 غادر المخيمات 1,320,200 نازح.
+    - p: ووفقًا لبيانات مكتب تنسيق الشؤون الإنسانية (أوتشا) لشهر أغسطس 2025، يوجد 21% من النازحين في إدلب، و21% في ريف دمشق، و21% في حلب، و11% في دمشق، تليها الحسكة (6%) والرقة (4%) واللاذقية (4%) وحمص (3%) والسويداء (3%) وحماة (2%) وطرطوس (2%) ودرعا (1%) ودير الزور (1%).
+    - p: وانسجامًا مع رؤية الحكومة "لا خيام، لا مخيمات"، يسّرت المفوضية في أكتوبر العودة الطوعية والمستنيرة والكريمة لـ3,745 أسرة (22,451 شخصًا) من المخيمات والتجمعات غير الرسمية في محافظات إدلب وحلب والحسكة ودير الزور إلى مناطقهم عبر قوافل منظمة. كما يعمل القطاع الصحي مع مركزي التنسيق في الشمال والشرق على مسودة خطة مشتركة بين القطاعات للإنهاء التدريجي لمخيمات النازحين والانتقال منها.
+    - h: 1.3. عودة اللاجئين والنازحين
+      level: 1
+      id: s2-3
+    - p: تتواصل حركة العودة الواسعة في أنحاء سوريا. ووفقًا للمفوضية، عاد 1,838,018 لاجئًا إلى سوريا من بلدان اللجوء بين ديسمبر 2024 وأكتوبر 2026. وبلغ عدد النازحين العائدين إلى ديارهم 2,108,843 شخصًا حتى 26 نوفمبر 2026، سجّل أوتشا 1,513,449 منهم خلال الفترة من يناير إلى أغسطس 2025، وسجّلت المفوضية 595,394 منهم حتى نوفمبر 2026.
+    - p: عاد أكثر من ربع النازحين العائدين إلى حلب (532,530)، تليها إدلب (473,514) وحماة (394,485) ودير الزور (245,767) وحمص (189,675). وتستأثر هذه المحافظات الخمس بنحو 87% من إجمالي عودة النازحين.
+    - chart:
+        title: النازحون العائدون إلى ديارهم حسب المحافظة (ديسمبر 2024 – 26 نوفمبر 2026)
+        max: 600000
+        ticks:
+        - '0'
+        - 100,000
+        - 200,000
+        - 300,000
+        - 400,000
+        - 500,000
+        - 600,000
+        items:
+        - - حلب
+          - 532530
+          - 532,530
+        - - إدلب
+          - 473514
+          - 473,514
+        - - حماة
+          - 394485
+          - 394,485
+        - - دير الزور
+          - 245767
+          - 245,767
+        - - حمص
+          - 189675
+          - 189,675
+        - - ريف دمشق
+          - 82951
+          - 82,951
+        - - دمشق
+          - 53375
+          - 53,375
+        - - الحسكة
+          - 31207
+          - 31,207
+        - - درعا
+          - 28177
+          - 28,177
+        - - الرقة
+          - 27002
+          - 27,002
+        - - اللاذقية
+          - 20918
+          - 20,918
+        - - السويداء
+          - 15375
+          - 15,375
+        - - طرطوس
+          - 12249
+          - 12,249
+        - - القنيطرة
+          - 1618
+          - 1,618
+    - p: ووفقًا للمفوضية، سُجّلت 1,589,830 حالة دخول إلى سوريا من لبنان بين 2 مارس و31 أكتوبر 2026، منها 1,216,273 لسوريين. وتمثل هذه الأرقام حركات عبور للحدود وليست إحصاءً لحالات العودة الدائمة المؤكدة، وقد أفاد 240,967 من السوريين الداخلين بنيتهم البقاء بصورة دائمة. واستمرت قوافل العودة المنظمة من لبنان في 7 و21 و28 أكتوبر عبر معبر جديدة يابوس، وعاد على متنها 202 لاجئ سوري، وبلغ عدد القوافل المنظمة من لبنان منذ يوليو 2025 نحو 23 قافلة. وفي أكتوبر عاد 456 شخصًا من الأردن عبر معبر نصيب ضمن ست قوافل منظمة.
+    - p: ومن خلال نوافذ دعم العودة في المعابر الحدودية الرسمية، سجّلت 936 أسرة عائدة (4,071 شخصًا) بياناتها في أكتوبر، ليرتفع العدد الإجمالي منذ يونيو 2025 إلى 39,576 أسرة (162,770 شخصًا). وتزيد العودة الواسعة الضغط على المساكن والخدمات الأساسية وفرص كسب العيش في مناطق العودة.
+  - title: 2. المخاطر الأمنية والتلوث بالذخائر المتفجرة
+    blocks:
+    - h: 2.1. الوفيات والإصابات الناجمة عن الذخائر المتفجرة
+      level: 1
+      id: s3-1
+    - p: لا تزال الذخائر المتفجرة سببًا رئيسيًا للوفاة والإصابة والإعاقة في سوريا، وتهديدًا لسبل العيش وللعودة الآمنة والمستدامة. ووفقًا لبيانات مجال مسؤولية الأعمال المتعلقة بالألغام بتاريخ 27 نوفمبر 2026، أودت الذخائر المتفجرة منذ 8 ديسمبر 2024 بحياة 946 شخصًا وأصابت 1,779 آخرين، وكان أكثر من 1,000 من هؤلاء الضحايا من الأطفال.
+    - p: وتمتد عواقب الإصابة إلى ما هو أبعد بكثير من الإصابة الأولى؛ فقد يحتاج المصابون إلى إعادة التأهيل والأجهزة المساعدة والدعم النفسي الاجتماعي لسنوات، ويحتاج الأطفال الذين فقدوا أطرافهم إلى أطراف صناعية جديدة كلما كبروا. وعندما يكون المصاب هو المعيل الرئيسي للأسرة، تفقد الأسرة دخلها في الوقت نفسه الذي تتحمل فيه مسؤوليات رعاية جديدة.
+    - h: 2.2. الحوادث الأمنية والمخاطر التشغيلية
+      level: 1
+      id: s3-2
+    - p: لا تزال الأوضاع متقلبة في أجزاء من البلاد. ففي أثناء الاشتباكات التي شهدتها السويداء في 29 أكتوبر تأثرت مقار قريبة تابعة للأمم المتحدة، وأُصيب رئيس أحد مكاتب الأمم المتحدة بإصابة طفيفة، ما يؤكد استمرار التقلب والمخاطر التشغيلية في بعض المناطق. ويشير برنامج الأغذية العالمي أيضًا إلى أن الحوادث الأمنية المحلية في جنوب سوريا قد تؤثر في الوصول الإنساني وتنقل الموظفين وإيصال المساعدات.
+  - title: 3. الفئات المتأثرة بالأزمة الإنسانية
+    blocks:
+    - h: 3.1. النازحون والمقيمون في المخيمات
+      level: 1
+      id: s4-1
+    - p: تشكل النساء والأطفال 77% من 700,076 شخصًا يقيمون في المخيمات ومواقع النزوح. ومع استمرار العودة من المخيمات، يعيش معظم النازحين (76%) خارج المواقع الرسمية. وتقدّم المفوضية للنازحين العائدين من المخيمات خدمات النقل ودعم الحماية والمعلومات عن خدمات المجتمع المتاحة ومواد الإغاثة الأساسية في المرحلة الأولى من العودة.
+    - h: 3.2. العائدون
+      level: 1
+      id: s4-2
+    - p: وفقًا لبرنامج الأغذية العالمي، يواجه العائدون مساكن متضررة وفرصًا محدودة لكسب العيش وتعطّلًا في الإنتاج الزراعي وخدمات عامة مثقلة. وتؤكد المفوضية بدورها أن المساكن المتضررة ومحدودية الوصول إلى الخدمات وعوائق التوثيق والصعوبات الاقتصادية لا تزال تؤثر في المجتمعات المستقبلة للعائدين وتحدّ من إعادة الإدماج المستدام. كما يزيد الطلب المتنامي على متابعة العائدين ودعمهم بعد العودة عبر المراكز المجتمعية الضغطَ على الخدمات والموارد القائمة.
+    - h: 3.3. الأشخاص ذوو الإعاقة
+      level: 1
+      id: s4-3
+    - p: وفقًا لمنظمة الإنسانية والإدماج، يوجد بين 15.6 مليون شخص يحتاجون إلى المساعدات الإنسانية في عام 2026 نحو 2.36 مليون شخص من ذوي الإعاقة بحاجة إلى مساعدات الحماية، و2.17 مليون بحاجة إلى المساعدات الصحية. وعلى الرغم من جهود التعافي وإعادة الإعمار، لا يزال الأشخاص ذوو الإعاقة يواجهون تحديات كبيرة في الحصول على الرعاية الصحية والتعليم والعمل والخدمات الأساسية، وتتفاقم هذه التحديات بفعل النزوح والصعوبات الاقتصادية والتلوث الواسع بالذخائر المتفجرة. ويكتسب السكن الميسّر والخدمات الأساسية والمعلومات وفرص كسب العيش أهمية خاصة للأشخاص ذوي الإعاقة الذين لا يزالون نازحين أو يعودون إلى مناطقهم الأصلية.
+    - p: ويصادف عام 2026 الذكرى العشرين لاتفاقية حقوق الأشخاص ذوي الإعاقة، التي اعتمدتها الأمم المتحدة في 13 ديسمبر 2006 وصادقت عليها سوريا في عام 2009.
+    - h: 3.4. الأطفال والنساء الحوامل والمرضعات
+      level: 1
+      id: s4-4
+    - p: أدى النزاع والنزوح وانقطاع التحصين وحركة السكان إلى فجوات في المناعة. وفي تفشي شلل الأطفال في دير الزور، سُجّلت الحالات الأولى لدى ثلاثة أطفال غير ملقحين تتراوح أعمارهم بين 6 و13 شهرًا يعيشون في منطقة الميادين (انظر البند 5.2). وفي مجال التغذية، قدّم برنامج الأغذية العالمي في أكتوبر 30.76 طنًا من المكملات الغذائية الوقائية للوقاية من سوء التغذية الحاد لدى 20,507 أطفال دون سن الثانية، و61.89 طنًا لعلاج سوء التغذية الحاد لدى 20,630 شخصًا، منهم 12,378 طفلًا و8,252 من النساء والفتيات الحوامل والمرضعات. كما تلقّت 27,556 من النساء والفتيات الحوامل والمرضعات دعمًا غذائيًا عبر تحويلات نقدية بلغت نحو 772,000 دولار.
+    - h: 3.5. اللاجئون وطالبو اللجوء في سوريا
+      level: 1
+      id: s4-5
+    - p: حتى نهاية أكتوبر 2026، كان 13,969 لاجئًا وطالب لجوء مسجلين لدى المفوضية في سوريا، معظمهم من العراقيين المقيمين في المناطق الحضرية في دمشق والحسكة وحلب وحمص وطرطوس واللاذقية. وفي أكتوبر جدّدت المفوضية بطاقات الهوية لـ951 لاجئًا (5,272 منذ بداية العام)، ووزّعت منحًا تعليمية غير مشروطة على 737 طالبًا لاجئًا تتراوح أعمارهم بين 6 و17 عامًا. ومنذ يناير حصل 25 لاجئًا على الجنسية السورية، وغادرت أسرتان لاجئتان تضمان ستة أفراد إلى كندا بدعم من المفوضية في إطار الكفالة الخاصة.
+  - title: 4. العمل الإنساني في سوريا
+    blocks:
+    - h: 4.1. عمل المفوضية في الحماية والعودة وإعادة الإدماج
+      level: 1
+      id: s5-1
+    - p: انسجامًا مع أولويات التعافي الوطنية في سوريا ورؤية الحكومة "لا خيام، لا مخيمات"، تدعم المفوضية جهود العودة وإعادة الإدماج، مع مواصلة تقديم الحماية والمساعدات الإنسانية للفئات الهشة. وتدعم المفوضية، عبر 25 شريكًا من بينهم وزارات ووكالات أممية أخرى ومنظمات غير حكومية دولية ووطنية، اللاجئين والنازحين والعائدين والمجتمعات المضيفة في جميع المحافظات الأربع عشرة. وحتى نهاية أكتوبر دعمت المفوضية 56 مركزًا مجتمعيًا و72 وحدة متنقلة في أنحاء البلاد، بمساندة شبكة تضم 1,008 من متطوعي التواصل المجتمعي.
+    - p: ومنذ بداية العام، قدّمت المفوضية وشركاؤها القانونيون أكثر من 327,000 خدمة قانونية في جميع المحافظات الأربع عشرة، أسهمت في استخراج نحو 12,000 شهادة ميلاد وأكثر من 12,300 وثيقة تتعلق بالسكن والأراضي والملكية. كما سجّلت منصة "سوريا بيتي" (Syria is Home)، التي أُطلقت في مايو 2025 لمساعدة اللاجئين على اتخاذ قرارات مستنيرة بشأن العودة، نحو 176,000 زيارة.
+    - lab: أبرز مساعدات المفوضية في سوريا (2026)
+    - table:
+        head:
+        - نوع المساعدة
+        - الفترة
+        - المستفيدون / المُخرَج
+        rows:
+        - - المساعدة النقدية للعودة وإعادة الإدماج (اللاجئون العائدون)
+          - يناير – أكتوبر 2026
+          - 34,416 أسرة (121,756 شخصًا)
+        - - المساعدة النقدية للعودة وإعادة الإدماج (منذ إطلاق البرنامج)
+          - 2025 – أكتوبر 2026
+          - 71,237 أسرة (240,640 شخصًا)
+        - - المساعدة النقدية عند العودة (النازحون العائدون)
+          - يناير – أكتوبر 2026
+          - 11,342 أسرة (60,278 شخصًا)
+        - - حقائب مواد الإغاثة الأساسية
+          - أكتوبر 2026
+          - 17,571 أسرة (92,500 شخص)
+        - - حقائب مواد الإغاثة الأساسية
+          - يناير – أكتوبر 2026
+          - 97,904 أسر (495,582 شخصًا)
+        - - إصلاح المساكن المتضررة (تسع محافظات)
+          - يناير – أكتوبر 2026
+          - 1,182 مسكنًا (أكثر من 5,910 أشخاص)
+        - - المساعدة النقدية للمأوى
+          - يناير – أكتوبر 2026
+          - 2,716 أسرة
+        - - تقييمات المساكن المتضررة
+          - —
+          - 7,100 تقييم
+        - - المساعدة النقدية لسبل العيش
+          - يناير – أكتوبر 2026
+          - 1,396 أسرة
+        - - الخدمات القانونية
+          - يناير – أكتوبر 2026
+          - أكثر من 327,000 خدمة
+        - - دعم النقل في المعابر الحدودية
+          - أكتوبر 2026
+          - 3,125 شخصًا (أكثر من 57,600 منذ 2025)
+        - - العودة من المخيمات عبر قوافل منظمة
+          - أكتوبر 2026
+          - 3,745 أسرة (22,451 شخصًا)
+    - p: وفي مجال المأوى، أُصلح 1,182 مسكنًا متضررًا في تسع محافظات خلال الفترة من يناير إلى أكتوبر 2026، استفاد منها أكثر من 5,910 أشخاص. وقُدّمت مساعدات نقدية للمأوى إلى 2,716 أسرة لتحسين حصولها على سكن ملائم في مناطق العودة، وأُجري 7,100 تقييم للمساكن المتضررة مع إعطاء الأولوية للأسر التي انتقلت من المخيمات. وفي مجال سبل العيش، حصل 40 شخصًا في حلب وحمص وحماة ممن أتمّوا تدريبًا على ريادة الأعمال والإدارة المالية على أدوات ومعدات وآلات في أكتوبر، فيما تتواصل إعادة تأهيل ست منشآت للبنية التحتية لسبل العيش والتدريب المهني في حلب وحمص.
+    - h: 4.2. عمل برنامج الأغذية العالمي في الغذاء والتغذية والصمود
+      level: 1
+      id: s5-2
+    - p: على الرغم من النقص الكبير في التمويل، واصل برنامج الأغذية العالمي في أكتوبر تقديم المساعدات الغذائية والنقدية الموجّهة، فوصل إلى 624,283 شخصًا بالمساعدات الغذائية، وإلى 302,499 شخصًا عبر تحويلات نقدية بلغت 4.6 مليون دولار، ووزّع 3,433 طنًا من الأغذية. غير أن القيود على الموارد تحدّ من حجم الاستجابة؛ إذ تعمل المساعدات الغذائية الطارئة بنحو نصف طاقتها المخططة، وتغطي سبع محافظات من أصل 14، وتصل إلى 650,000 شخص مقابل هدف يبلغ 1.3 مليون شخص.
+    - p: وفي مجال التغذية والحماية الاجتماعية، يقدّم البرنامج دعمًا ماليًا وفنيًا وتشغيليًا لحملة "أسبوع الطفل والأم" التي تنفذها وزارة الصحة على المستوى الوطني، ويُتوقع أن تصل إلى أكثر من 1.1 مليون طفل دون سن الخامسة وامرأة وفتاة حامل ومرضع. كما يعيد البرنامج تأهيل أربعة مستودعات للقطاع الصحي في ريف دمشق، ويسهم في المصادقة على الاستراتيجية الوطنية متعددة القطاعات للتغذية (2027–2030)، وينفذ مع اليونيسف ومنظمة العمل الدولية برنامج "TRANSFORM" التدريبي في مجال الحماية الاجتماعية لموظفي تسع وزارات. وفي إطار برنامج T-ANMU، وهو أول برنامج مراعٍ للتغذية في سوريا، دُرّب في أكتوبر موظفو مديريات الشؤون الاجتماعية والصحة في حلب وطرطوس ودير الزور.
+    - p: وفي مجال الصمود وسبل العيش، أنجز البرنامج منذ عام 2025 نحو 75 مشروعًا للصمود والتعافي، وأطلق 22 مبادرة أخرى تشمل المخابز والصوامع والمطاحن وشبكات الري والبنية التحتية الزراعية. وتسهم إعادة تأهيل محطة ضخ أفاميا في حماة وإحدى عشرة محطة ضخ على نهر الفرات في دير الزور في تحسين وصول أكثر من 44,000 هكتار من الأراضي الزراعية إلى مياه الري. وفي إطار مشروع "زهرة النيل" تُزال النباتات المائية على امتداد 22 كيلومترًا من نهري العاصي والفرات، فيما تتواصل أعمال التعافي من حرائق الغابات في اللاذقية.
+    - lab: أبرز مساعدات برنامج الأغذية العالمي في أكتوبر 2026
+    - table:
+        head:
+        - المساعدة
+        - الكمية
+        - المستفيدون
+        rows:
+        - - المساعدات الغذائية
+          - 3,433 طنًا
+          - 624,283 شخصًا
+        - - التحويلات النقدية
+          - 4.6 مليون دولار
+          - 302,499 شخصًا
+        - - المكملات الغذائية الوقائية
+          - 30.76 طنًا
+          - 20,507 أطفال دون سن الثانية
+        - - علاج سوء التغذية الحاد
+          - 61.89 طنًا
+          - 20,630 شخصًا (12,378 طفلًا و8,252 من النساء والفتيات الحوامل والمرضعات)
+        - - التحويلات النقدية لأغراض التغذية
+          - نحو 772,000 دولار
+          - 27,556 من النساء والفتيات الحوامل والمرضعات
+        - - حصص غذائية جاهزة للمتضررين من الفيضانات
+          - نحو 2,000 حصة
+          - أكثر من 9,000 شخص
+        fold: false
+    - h: 4.3. عمل منظمة الإنسانية والإدماج في إعادة التأهيل والأعمال المتعلقة بالألغام
+      level: 1
+      id: s5-3
+    - p: تعمل منظمة الإنسانية والإدماج في أنحاء سوريا جنبًا إلى جنب مع الأشخاص ذوي الإعاقة وأسرهم والمجتمعات والشركاء لدعم الوصول إلى الخدمات الأساسية وتعزيز الإدماج والحد من المخاطر الناجمة عن التلوث بالذخائر المتفجرة. ويعرض الجدول أدناه أبرز مخرجاتها خلال الفترة من يناير إلى نوفمبر 2026، وقد نُفّذت جلسات التوعية بمخاطر الذخائر المتفجرة في دير الزور وحماة والرقة وإدلب وحلب.
+    - lab: مخرجات منظمة الإنسانية والإدماج في سوريا (يناير – نوفمبر 2026)
+    - table:
+        head:
+        - النشاط
+        - المُخرَج
+        rows:
+        - - جلسات إعادة التأهيل البدني
+          - 29,180
+        - - جلسات الدعم النفسي الاجتماعي
+          - 11,059
+        - - الأجهزة المساعدة المقدَّمة
+          - 6,406
+        - - الأراضي المطهَّرة أو المحرَّرة
+          - 444,088 مترًا مربعًا
+        - - المواد المتفجرة التي جرى التعامل معها بأمان
+          - 2,810
+        - - التوعية بمخاطر الذخائر المتفجرة
+          - 4,706 جلسات (57,343 شخصًا)
+        num_cols:
+        - 1
+        fold: false
+    - h: 4.4. تنسيق القطاع الصحي
+      level: 1
+      id: s5-4
+    - p: خلال الفترة من 16 إلى 30 نوفمبر 2026، حافظ القطاع الصحي على تواصل يومي مع وزارة الصحة، وأسهم في اجتماع تنسيق القطاع الصحي الوطني في 24 نوفمبر، وأطلع القطاع بانتظام على الاستجابة المشتركة لتفشي شلل الأطفال في دير الزور. كما جمع القطاع خرائط الشركاء العاملين في الاستجابة لشلل الأطفال في جميع مراكز التنسيق وفق محاور الاستجابة الخمسة، وبدأ إعداد التقرير السنوي للقطاع الصحي لعام 2026، ويعمل مع منظمة الصحة العالمية على تقييم أثر نقص التمويل على القطاع.
+    - p: وعلى المستوى دون الوطني، راجع مركز التنسيق في الوسط (حمص وحماة واللاذقية وطرطوس) الوضع الراهن والفجوات والاحتياجات مع مسؤولي التحصين في مديريتي الصحة في حمص وحماة. وتابع مركز الشرق (الحسكة والرقة ودير الزور) تفعيل المرافق الصحية ذات الأولوية في مناطق العودة، وحالات الإسهال الحاد المبلَّغ عنها في رأس العين بالتنسيق مع منظمة الصحة العالمية واليونيسف. أما مركز الشمال (حلب وإدلب) فقد حدّث خرائط الشركاء الداعمين للاستجابة لشلل الأطفال، ودعم تدريب العاملين الصحيين في حلب وإدلب على نظام HeRAMS، وناقش أولويات الاستعداد لفصل الشتاء في الاجتماعات المشتركة بين القطاعات.
+  - title: 5. الاحتياجات الإنسانية والأولويات
+    blocks:
+    - p: تشمل الاحتياجات ذات الأولوية المساعدات الغذائية، والمياه الآمنة والصرف الصحي، والرعاية الصحية الأساسية، وإعادة تأهيل المساكن، والحماية، والتعليم، ودعم سبل العيش. وتحتاج الأسر النازحة والعائدة إلى مساعدة تجمع بين تلبية الاحتياجات الفورية واستعادة الخدمات الأساسية في مناطق العودة.
+    - h: 5.1. الأمن الغذائي وسبل العيش
+      level: 1
+      id: s6-1
+    - p: على الرغم من التقدم المحرز، لا تزال الاحتياجات الإنسانية مرتفعة؛ إذ يواجه 7.2 مليون شخص انعدام الأمن الغذائي الحاد، ويعاني كثير من العائدين من المساكن المتضررة ومحدودية فرص كسب العيش والخدمات الأساسية المثقلة. ويُضعف ارتفاع الأسعار القدرة الشرائية للأسر، إذ لا يغطي الحد الأدنى للأجور سوى 44% من الاحتياجات الغذائية الأساسية. ويتطلب إعادة الإدماج المستدام مواصلة الاستثمار في سبل العيش والحماية الاجتماعية وإعادة تأهيل البنية التحتية والخدمات المجتمعية.
+    - h: 5.2. تفشي شلل الأطفال (cVDPV1) في دير الزور
+      level: 1
+      id: s6-2
+    - p: بعد ورود التقارير الأولى في أكتوبر 2026 عن أطفال مصابين بالشلل الرخو الحاد في محافظة دير الزور، أطلقت وزارة الصحة استجابة سريعة بالتنسيق مع الشركاء. وأكد التسلسل الجيني أن الفيروس المكتشف ظهور جديد لا يرتبط بأي فيروس سابق لشلل الأطفال المشتق من اللقاح من النمط 1. وترتبط الحالات ببعضها، ما يشير إلى انتقال مجتمعي. وكان قد أُبلغ في فبراير 2026 عن اكتشاف غير ذي صلة لفيروس VDPV1 في مياه الصرف في المنطقة.
+    - lab: التسلسل الزمني للاستجابة لتفشي cVDPV1 في دير الزور
+    - table:
+        head:
+        - التاريخ
+        - التطور
+        rows:
+        - - 12 أكتوبر 2026
+          - ورود التقارير الأولى عن إصابة ثلاثة أطفال غير ملقحين تتراوح أعمارهم بين 6 و13 شهرًا بالشلل الرخو الحاد في منطقة الميادين بمحافظة دير الزور.
+        - - 18 أكتوبر 2026
+          - تنفيذ أول حملة استجابة سريعة في دير الزور، وصلت إلى 34,720 طفلًا بلقاح شلل الأطفال الفموي ثنائي التكافؤ (bOPV)، بتمويل من منظمة الرؤية العالمية وبالتنسيق مع منظمة الصحة العالمية واليونيسف.
+        - - 5 نوفمبر 2026
+          - إرسال عينات البراز المأخوذة من الأطفال إلى مختبر شلل الأطفال التابع لشركة فاكسيرا في مصر بدعم من منظمة الصحة العالمية.
+        - - 8 نوفمبر 2026
+          - الإبلاغ عن تأكيد حالتين بموجب اللوائح الصحية الدولية خلال 24 ساعة من تأكيد التفشي.
+        - - 9 نوفمبر 2026
+          - إصدار بيان صحفي لإبلاغ الجمهور برصد cVDPV1 لدى طفلين.
+        - - 10 نوفمبر 2026
+          - تأكيد تفشي cVDPV1 من قِبل مختبر المراكز الأمريكية لمكافحة الأمراض والوقاية منها.
+        - - 12 نوفمبر 2026
+          - إعلان الحكومة السورية تفشي cVDPV1 حالة طوارئ وطنية للصحة العامة، وتأكيد حالة ثالثة في دير الزور.
+        - - 13 نوفمبر 2026
+          - الإبلاغ عن تفشي cVDPV1 بموجب اللوائح الصحية الدولية.
+        - - 15 نوفمبر 2026
+          - تنفيذ حملة تطعيم طارئة ثانية في دير الزور شملت 54,382 طفلًا بلقاح bOPV، بتمويل من لجنة الإنقاذ الدولية وبالتنسيق مع منظمة الصحة العالمية واليونيسف.
+        fold: false
+    - p: بلغ عدد الأطفال الملقحين في الحملة الثانية 111% من الهدف البالغ 49,000 طفل، ويُعزى ارتفاع التغطية إلى حركة السكان. وكان من المقرر تنفيذ الحملة التالية في 30 نوفمبر 2026 في ست مناطق من دير الزور، مع دمج تقييمات تغذية الأطفال وفحص مستويات الكلور في مياه الشرب وتوزيع الكلور، على أن يتسع نطاقها في ديسمبر 2026. وتُقدَّر الحاجة إلى ما بين 7.87 و8.99 مليون جرعة من اللقاح لجولتي ديسمبر 2026 ويناير 2027، وستوفر المبادرة العالمية لاستئصال شلل الأطفال جميع جرعات bOPV المطلوبة.
+    - p: أُبلغ عن 73 حالة شلل رخو حاد في المجموع خلال عام 2026. ومن بين 24 حالة أُبلغ عنها منذ الإبلاغ عن الحالة الدالة في 18 أكتوبر 2026، أُبلغ عن ست حالات في الأسبوع الأخير، منها حالات من ريف دمشق ودرعا وحماة وحمص. ولا يزال خطر انتشار الفيروس داخل سوريا وإلى دول الجوار، ومنها العراق، مصدر قلق بسبب تفاوت التغطية بالتطعيم وفجوات المناعة، ولا سيما بين السكان النازحين والمتنقلين والمحرومين من الخدمات. وقد أبلغت سوريا كلًا من العراق والأردن ولبنان بالتفشي، ومن المقرر عقد اجتماعات منتظمة مع العراق لمواءمة الترصد وإدارة المخاطر وأنشطة التطعيم المتزامنة المحتملة. وحتى 18 نوفمبر حُشد 235 عاملًا ميدانيًا، منهم 90 عاملًا في صحة المجتمع من وزارة الصحة و145 متطوعًا من المنظمات غير الحكومية، للتواصل مع الأسر وإشراك المجتمع.
+    - h: 5.3. المياه والصرف الصحي والنظافة
+      level: 1
+      id: s6-3
+    - p: لا يزال توسيع الوصول إلى مياه الشرب الآمنة أولوية حاسمة. ووفقًا للإصدار السابق من هذا التقرير (أكتوبر 2026)، يفتقر أكثر من 10 ملايين شخص في سوريا إلى الوصول إلى مياه آمنة. ويشكل غياب نظام فعّال لمعالجة مياه الصرف في دير الزور خطرًا مستمرًا على الصحة العامة، ويؤكد الحاجة إلى خطة رئيسية شاملة للصرف الصحي. وتنسق وزارة الصحة ومنظمة الصحة العالمية واليونيسف ووزارة الإدارة المحلية تدخلات تشمل تعزيز الصرف الصحي وغسل اليدين، وفحص مياه الشرب، وترصد مياه الصرف، وبناء قدرات الفرق الميدانية. وأنجزت اليونيسف تقييمًا سريعًا لمرافق الصرف الصحي في ذيبان لتحديد تسربات الصرف الصحي وطفحه وتسهيل الإصلاحات العاجلة.
+    - h: 5.4. المأوى والوثائق والخدمات الأساسية
+      level: 1
+      id: s6-4
+    - p: تزيد العودة الواسعة الضغط على المساكن والخدمات الأساسية وفرص كسب العيش في مناطق العودة. ولا يزال الاستثمار المستمر في الحماية والوثائق المدنية والمأوى والخدمات المجتمعية والاعتماد على الذات أمرًا حاسمًا لتمكين العائدين من إعادة بناء حياتهم وتعزيز قدرة المجتمعات على استيعاب العودة. ويعكس تنامي الطلب على خدمات المساعدة القانونية والتوثيق المدني منذ مايو هذه الحاجة أيضًا.
+    - h: 5.5. احتياجات الأشخاص ذوي الإعاقة والناجين من الذخائر المتفجرة
+      level: 1
+      id: s6-5
+    - p: يجب أن يكون الاستثمار المستدام في المساعدة الشاملة للضحايا جزءًا لا يتجزأ من الاستجابة الإنسانية والتعافي في سوريا. وتشمل الاحتياجات ذات الأولوية للأشخاص ذوي الإعاقة إعادة التأهيل البدني والأجهزة المساعدة والدعم النفسي الاجتماعي والسكن الميسّر والخدمات الأساسية والمعلومات وفرص كسب العيش. كما يسهم القطاع الصحي في رسم خرائط خدمات العلاج الفيزيائي والأطراف الصناعية وإعادة التأهيل في مرافق وزارة الصحة.
+  - title: 6. إيصال المساعدات الإنسانية والوصول
+    blocks:
+    - h: 6.1. المعابر الحدودية ونوافذ دعم العودة
+      level: 1
+      id: s7-1
+    - p: 'تعمل نوافذ دعم العودة حاليًا في المعابر الحدودية التالية: نصيب (سوريا – الأردن)؛ وجديدة يابوس والعريضة وجوسية (سوريا – لبنان)؛ وكسب وباب الهوى والسلامة وجرابلس والراعي وتل أبيض (سوريا – تركيا)؛ والبوكمال (سوريا – العراق). وتقدّم المفوضية وشركاؤها في المعابر الحماية الفورية والمساعدة الأساسية، بما في ذلك النقل والاستشارات القانونية والإحالة. وفي أكتوبر تلقّى 3,125 سوريًا من الفئات الهشة دعمًا للنقل في معابر جوسية وجسر قمار (حمص – لبنان) وباب الهوى (إدلب – تركيا) والسلامة (حلب – تركيا)، ليتجاوز عدد المستفيدين منذ عام 2025 نحو 57,600 شخص.'
+    - p: وفي أكتوبر تواصلت أعمال تركيب أنظمة الطاقة الشمسية في معبر جديدة يابوس (ريف دمشق – لبنان)، وبعد استكمال أعمال إعادة التأهيل جرى تجهيز معبر الدبوسية لافتتاحه المقرر في نوفمبر. ونفّذت المفوضية مع اليونيسف دورة تدريبية لمدة يومين في دمشق وإدلب لـ41 موظفًا حكوميًا يعملون في نوافذ دعم العودة في المعابر الحدودية الرسمية. ووفقًا لهيئة الطيران المدني السوري، يرتبط مطار دمشق الدولي حاليًا بأكثر من 20 وجهة دولية، ما يدعم روابط التجارة والنقل.
+    - h: 6.2. القدرة التخزينية للشركاء في المجال الإنساني
+      level: 1
+      id: s7-2
+    - p: وفقًا لخريطة المجموعة اللوجستية بتاريخ 23 نوفمبر 2026، تبلغ القدرة التخزينية الإجمالية للشركاء في المجال الإنساني نحو 129,658 م² موزعة على 25 موقعًا في أنحاء سوريا. وتوجد أكبر قدرة تخزينية في دوما (48,440 م²)، تليها جبل سمعان (16,850 م²) وحمص (14,795 م²) والحسكة (11,620 م²) والقامشلي (8,950 م²).
+    - lab: القدرة التخزينية للشركاء حسب الموقع (23 نوفمبر 2026)
+    - table:
+        head:
+        - الموقع
+        - مساحة التخزين (م²)
+        - النسبة من الإجمالي
+        rows:
+        - - دوما
+          - 48,440
+          - 37.4%
+        - - جبل سمعان
+          - 16,850
+          - 13.0%
+        - - حمص
+          - 14,795
+          - 11.4%
+        - - الحسكة
+          - 11,620
+          - 9.0%
+        - - القامشلي
+          - 8,950
+          - 6.9%
+        - - دير الزور
+          - 4,795
+          - 3.7%
+        - - طرطوس
+          - 4,609
+          - 3.6%
+        - - إدلب
+          - 3,950
+          - 3.0%
+        - - حارم
+          - 2,963
+          - 2.3%
+        - - الرقة
+          - 2,662
+          - 2.1%
+        - - السويداء
+          - 1,796
+          - 1.4%
+        - - الكسوة
+          - 1,270
+          - 1.0%
+        - - درعا
+          - 1,013
+          - 0.8%
+        - - الثورة
+          - '900'
+          - 0.7%
+        - - القنيطرة
+          - '890'
+          - 0.7%
+        - - حماة
+          - '820'
+          - 0.6%
+        - - داريا
+          - '740'
+          - 0.6%
+        - - اللاذقية
+          - '710'
+          - 0.5%
+        - - التل
+          - '675'
+          - 0.5%
+        - - دمشق
+          - '400'
+          - 0.3%
+        - - النبك
+          - '280'
+          - 0.2%
+        - - يبرود
+          - '250'
+          - 0.2%
+        - - منبج
+          - '140'
+          - 0.1%
+        - - القطيفة
+          - '120'
+          - أقل من 0.1%
+        - - قطنا
+          - '20'
+          - أقل من 0.1%
+        foot:
+        - الإجمالي
+        - 129,658
+        - 100%
+        num_cols:
+        - 1
+        - 2
+  - title: 7. التحديات التي تواجه العمل الإنساني
+    blocks:
+    - p: 'تشير المصادر التي استند إليها هذا التقرير إلى التحديات الرئيسية التالية التي تواجه العمل الإنساني في سوريا:'
+    - ol:
+      - 'فجوات التمويل: حتى 31 أكتوبر 2026 لم يُموَّل سوى 47% من مبلغ 323.9 مليون دولار الذي طلبته المفوضية لعام 2026. وتبلغ احتياجات المحفظة القُطرية لبرنامج الأغذية العالمي لعام 2026 نحو 473.63 مليون دولار، مُوّل منها 286.68 مليون دولار، فيما يبلغ صافي احتياجاته التمويلية للفترة من نوفمبر 2026 إلى أبريل 2027 نحو 140.62 مليون دولار.'
+      - 'تقلص المساعدات الغذائية الطارئة: بسبب القيود على الموارد، تعمل المساعدات الغذائية الطارئة لبرنامج الأغذية العالمي بنحو نصف طاقتها المخططة، ولا تغطي سوى سبع محافظات من أصل 14.'
+      - 'أثر خفض التمويل على الخدمات الصحية: يقيّم القطاع الصحي أثر نقص التمويل على القطاع وانعكاساته على قدرة فريق تنسيق القطاع في عام 2027.'
+      - 'المخاطر الأمنية: قد تؤثر الاشتباكات في السويداء والحوادث الأمنية المحلية في جنوب سوريا في الوصول الإنساني وتنقل الموظفين وإيصال المساعدات.'
+      - 'المخاطر الطبيعية: أثّرت الفيضانات في الرقة والحسكة ودير الزور في المجتمعات والأراضي الزراعية وطرق النقل.'
+      - 'ضغط العودة على الخدمات: تُثقل العودة الواسعة كاهل المساكن والخدمات الأساسية وفرص كسب العيش، ويستنزف الطلب على الدعم بعد العودة الموارد القائمة.'
+      - 'التلوث بالذخائر المتفجرة: لا تزال الذخائر المتفجرة تُوقع الضحايا وتهدد سبل العيش والعودة الآمنة والمستدامة.'
+      - 'صعوبات الاستجابة لتفشي الأمراض: تُعقّد التقديرات السكانية غير المحدّثة والنزوح الواسع التخطيط الدقيق للتطعيم، ويزيد تفاوت التغطية بالتطعيم وفجوات المناعة خطر انتشار شلل الأطفال.'
+      - 'فجوات البنية التحتية: يشكل غياب نظام فعّال لمعالجة مياه الصرف في دير الزور خطرًا مستمرًا على الصحة العامة.'
+  - title: 8. توصيات لتحسين الوضع الإنساني في سوريا
+    blocks:
+    - p: 'تشمل أولويات الاستجابة استمرار المساعدات المنقذة للحياة مع دعم العودة الآمنة والكريمة، وإعادة تأهيل الخدمات الأساسية وشبكات المياه، وتعزيز الأمن الغذائي وسبل العيش، وتوسيع خدمات الحماية والصحة في المجتمعات التي تستقبل العائدين والأسر النازحة. وفي هذا الإطار، تبرز التقارير المصدرية التوصيات التالية:'
+    - ol:
+      - مواصلة الاستثمار في الحماية والوثائق المدنية والمأوى والخدمات المجتمعية والاعتماد على الذات، لتمكين العائدين من إعادة بناء حياتهم.
+      - مواصلة الاستثمار في سبل العيش والحماية الاجتماعية وإعادة تأهيل البنية التحتية والخدمات المجتمعية لتحقيق إعادة إدماج مستدامة، وتقديم دعم دولي منسق للأنظمة الوطنية وقدرات الحكومة وإعادة الإعمار.
+      - التطبيق الصارم لاستراتيجية التطعيم من منزل إلى منزل في حملات شلل الأطفال، والتحقق من تقديرات السكان المستهدفين، وتعزيز الإشراف الداعم والتدريب التنشيطي، والاستخدام المنهجي لوسم الأصابع لتحسين جودة البيانات.
+      - تكثيف الإبلاغ عن المخاطر والمشاركة المجتمعية من خلال نشر المواد التوعوية في نقاط الدخول وفي المجتمعات المتأثرة.
+      - توسيع الوصول إلى مياه الشرب الآمنة، ولا سيما في دير الزور، ووضع خطة رئيسية شاملة للصرف الصحي.
+      - مواصلة الاستثمار في المساعدة الشاملة لضحايا الذخائر المتفجرة، وضمان المشاركة الفاعلة للأشخاص ذوي الإعاقة والمنظمات الممثلة لهم في عملية التعافي.
+  - title: 9. الخلاصة
+    blocks:
+    - p: على الرغم من التقدم المحرز في مجالات الأمن والاقتصاد وإعادة الإعمار، وعودة ملايين الأشخاص إلى ديارهم، لا تزال سوريا تواجه أزمة إنسانية عميقة؛ إذ يحتاج 15.6 مليون شخص إلى المساعدات الإنسانية، ولا يزال 5.54 مليون شخص نازحين، ويواجه 7.2 مليون شخص انعدام الأمن الغذائي الحاد.
+    - p: ويُظهر تفشي شلل الأطفال في دير الزور، والضحايا الذين تخلّفهم الذخائر المتفجرة، والفيضانات، وارتفاع الأسعار، استمرار مواطن الهشاشة، فيما تحدّ فجوات التمويل من حجم المساعدات المنقذة للحياة.
+    - p: لذلك تظل مواصلة المساعدات المنقذة للحياة، ودعم العودة الآمنة والطوعية والكريمة، وتعزيز الخدمات الأساسية وسبل العيش والحماية في مناطق العودة، أمورًا بالغة الأهمية.
+    in_toc: false

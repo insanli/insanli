@@ -1089,3 +1089,17 @@ html.js .rtbl.tfold:not(.open) tbody { display: none; }
   .bigbtn-text { line-height: 1.6; height: 1.6em; overflow: visible; }
   .bigbtn.with-go { padding-top: calc(104 * var(--u) + 1.6 * max(var(--f2), calc(16.8 * var(--u)))); }
 }
+/* report charts with many bars (more than 11): horizontal bars on every screen, as on phones, so the names stay readable */
+.rbars-many .rbars-plot { padding: 0; }
+.rbars-many .rbars-axis { display: none; }
+.rbars-many .rbars-list { grid-template-columns: 1fr; gap: 7px; }
+.rbars-many .rbars-list li { display: grid; grid-template-columns: 9em minmax(0, 1fr); align-items: center; gap: 10px; }
+.rbars-many .rbars-lab { order: -1; margin: 0; padding: 0; text-align: start; overflow-wrap: normal; }
+.rbars-many .rbars-bar { height: 18px; }
+.rbars-many .rbars-fill { left: auto; inset-inline-start: 0; top: 0; bottom: auto; width: calc(var(--p) * .85); height: 100%; min-height: 0; min-width: 2px; transform: none; border-radius: 0; border-start-end-radius: 4px; border-end-end-radius: 4px; }
+.rbars-many .rbars-val { left: auto; inset-inline-start: calc(var(--p) * .85 + 6px); bottom: auto; top: 50%; transform: translateY(-50%); }
+@media (max-width: 700px) {
+  .rbars-many .rbars-list li { grid-template-columns: 7.2em minmax(0, 1fr); gap: 8px; }
+  .rbars-many .rbars-fill { width: calc(var(--p) * .78); }
+  .rbars-many .rbars-val { inset-inline-start: calc(var(--p) * .78 + 6px); }
+}
