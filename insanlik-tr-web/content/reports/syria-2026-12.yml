@@ -4,7 +4,7 @@
 category: country
 country: syria
 period: 2026-12
-updated: '2026-12-03'
+updated: '2026-12-04'
 image: /img/countries/syria.jpg
 pdf: ''
 sources: []
@@ -18,6 +18,7 @@ tr:
   - WFP
   - DSÖ
   - UNICEF
+  - OCHA
   - Suriye Sağlık Bakanlığı
   - Lojistik Kümesi
   - Humanity & Inclusion (HI)
@@ -41,7 +42,7 @@ tr:
   sections:
   - title: Rapor Özeti
     blocks:
-    - p: Bu rapor, Ekim 2026 – Ocak 2027 dönemini kapsamakta ve Suriye'deki insani durumu en güncel verilere dayanarak ele almaktadır. Raporda BM Mülteciler Yüksek Komiserliği (UNHCR), Dünya Gıda Programı (WFP), Dünya Sağlık Örgütü (DSÖ), UNICEF ve Suriye Sağlık Bakanlığı, Sağlık Sektörü koordinasyon mekanizması, Lojistik Kümesi ve Humanity & Inclusion (HI) tarafından yayımlanan güncel raporlar esas alınmıştır.
+    - p: Bu rapor, Ekim 2026 – Ocak 2027 dönemini kapsamakta ve Suriye'deki insani durumu en güncel verilere dayanarak ele almaktadır. Raporda BM Mülteciler Yüksek Komiserliği (UNHCR), Dünya Gıda Programı (WFP), Dünya Sağlık Örgütü (DSÖ), UNICEF, BM İnsani İşler Koordinasyon Ofisi (OCHA) ve Suriye Sağlık Bakanlığı, Sağlık Sektörü koordinasyon mekanizması, Lojistik Kümesi ve Humanity & Inclusion (HI) tarafından yayımlanan güncel raporlar esas alınmıştır.
     - p: 2026 yılında Suriye'de tahminen 15,6 milyon kişi insani yardıma ihtiyaç duymakta, 7,2 milyon kişi akut gıda güvensizliğiyle karşı karşıya bulunmaktadır. Ülke içinde yerinden edilmiş kişi sayısı yaklaşık 5,54 milyondur. Aralık 2024'ten bu yana 1,84 milyondan fazla mülteci yurt dışından ülkeye, 2,1 milyondan fazla yerinden edilmiş kişi ise evlerine dönmüştür. Geri dönüşler artarken hasarlı konutlar, sınırlı hizmetler, belge eksiklikleri ve ekonomik zorluklar, geri dönenleri kabul eden toplulukları etkilemeye devam etmektedir.
     - p: 'Raporlama döneminin en önemli gelişmelerinden biri, Deyrizor''da dolaşımdaki aşı kaynaklı tip 1 poliovirüs (cVDPV1) salgınının doğrulanması ve hükümetin 12 Kasım 2026''da salgını ulusal halk sağlığı acil durumu ilan etmesidir. Öte yandan finansman açıkları sürmektedir: UNHCR''nin 2026 yılı için talep ettiği 323,9 milyon dolarlık bütçenin yalnızca %47''si karşılanmış, WFP''nin acil gıda yardımı ise planlanan kapasitesinin yaklaşık yarısıyla yürütülmektedir.'
     - lab: Suriye'deki insani duruma ilişkin temel göstergeler
@@ -57,6 +58,12 @@ tr:
         - - Akut gıda güvensizliği yaşayan kişiler
           - 7,2 milyon
           - WFP (Kasım 2026)
+        - - Sağlık yardımına ihtiyaç duyan kişiler
+          - 12,8 milyon
+          - OCHA (Nisan 2026)
+        - - Okul dışındaki çocuklar
+          - 2,75 milyon
+          - OCHA (Nisan 2026); UNICEF (Kasım 2026)
         - - Ülke içinde yerinden edilmiş kişiler
           - 5.542.227
           - OCHA (Ağustos 2025); UNHCR (26 Kasım 2026)
@@ -156,6 +163,41 @@ tr:
           - '1.618'
     - p: UNHCR verilerine göre 2 Mart–31 Ekim 2026 döneminde Lübnan'dan Suriye'ye 1.589.830 giriş kaydedilmiş olup bunların 1.216.273'ü Suriyelilere aittir. Bu rakamlar kesin kalıcı geri dönüşleri değil sınır hareketlerini göstermektedir; giriş yapan Suriyelilerden 240.967'si ülkede kalıcı olarak kalma niyetinde olduğunu bildirmiştir. Lübnan'dan organize geri dönüş konvoyları 7, 21 ve 28 Ekim'de Cdeydet Yabus sınır kapısı üzerinden sürmüş ve 202 Suriyeli mülteci ülkeye dönmüştür; Temmuz 2025'ten bu yana Lübnan'dan 23 organize konvoy düzenlenmiştir. Ekim ayında Ürdün'den Nasib sınır kapısı üzerinden gelen altı organize konvoyla 456 kişi geri dönmüştür.
     - p: Resmî sınır kapılarındaki Geri Dönüş Destek Noktaları aracılığıyla Ekim ayında 936 geri dönen aile (4.071 kişi) bilgilerini kaydettirmiş; böylece Haziran 2025'ten bu yana kaydolanların sayısı 39.576 aileye (162.770 kişi) ulaşmıştır. Büyük ölçekli geri dönüşler, dönüş bölgelerindeki konut, temel hizmetler ve geçim imkânları üzerindeki baskıyı artırmaktadır.
+    - h: 1.4. Yurt Dışından Geri Dönen Suriyeliler
+      level: 1
+      id: s2-4
+    - p: UNHCR'nin 19 Kasım 2026 tarihli geri dönüş panosuna göre 8 Aralık 2024'ten bu yana sığınma ülkelerinden Suriye'ye dönen kişi sayısının yaklaşık 1.852.240 olduğu tahmin edilmektedir. Geri dönenlerin %40,4'ü Lübnan'dan, %39,1'i Türkiye'den ve %16,3'ü Ürdün'den gelmiş; Irak, Mısır ve diğer ülkelerden dönenler toplamın yaklaşık %4'ünü oluşturmuştur.
+    - lab: Sığınma ülkelerine göre Suriye'ye geri dönenler (8 Aralık 2024 – 19 Kasım 2026)
+    - table:
+        head:
+        - Sığınma Ülkesi
+        - Geri Dönen Kişi
+        - Payı
+        rows:
+        - - Lübnan
+          - '748.559'
+          - '%40,4'
+        - - Türkiye
+          - '723.330'
+          - '%39,1'
+        - - Ürdün
+          - '301.740'
+          - '%16,3'
+        - - Irak
+          - '42.284'
+          - '%2,3'
+        - - Mısır
+          - '29.018'
+          - '%1,6'
+        - - Diğer ülkeler
+          - '7.309'
+          - '%0,4'
+        - - Toplam
+          - 1.852.240
+          - '%100'
+        fold: false
+    - p: 'Geri dönüşlerin hızı yavaşlamıştır: UNICEF''e göre Temmuz–Eylül 2026 döneminde yaklaşık 98.000 mülteci ülkeye dönmüş olup bu sayı önceki dönemlerin gerisindedir. BM Bölgesel Bilgi Merkezi''ne (UNRIC) göre yaklaşık 3,9 milyon Suriyeli hâlâ yurt dışında mülteci olarak yaşamaktadır; bu sayı en yüksek düzeyinde 6,7 milyonun üzerindeydi.'
+    - p: UNHCR'nin Eylül 2026 tarihli bölgesel güncellemesine göre 2025'ten bu yana Mısır, Irak, Ürdün, Lübnan ve Türkiye'de 167.827 kişiye geri dönüşle bağlantılı nakit yardımı sağlanmış, Suriye'de ise 200.553 geri dönene yeniden entegrasyon nakit yardımı ulaştırılmıştır. Ülke içinde yardım almaya hak kazanan yaklaşık 70.000 hane bekleme listesinde bulunmakla birlikte mevcut finansman bunların yalnızca 37.500'ünü karşılayabilmektedir.
   - title: 2. Güvenlik Riskleri ve Patlayıcı Kirliliği
     blocks:
     - h: 2.1. Patlayıcı Kalıntılarından Kaynaklanan Ölüm ve Yaralanmalar
@@ -353,6 +395,89 @@ tr:
       level: 1
       id: s6-5
     - p: Patlayıcı kalıntılarından etkilenenler için kapsamlı mağdur yardımına sürekli yatırım yapılması, Suriye'deki insani müdahalenin ve toparlanmanın ayrılmaz bir parçası olmalıdır. Engelli bireyler için fizik tedavi, yardımcı cihazlar, psikososyal destek, erişilebilir konut, temel hizmetler, bilgi ve geçim imkânları öncelikli ihtiyaçlar arasındadır. Sağlık Sektörü de Sağlık Bakanlığı tesislerindeki fizik tedavi, protez ve rehabilitasyon hizmetlerinin haritalanmasına katkı sağlamaktadır.
+    - h: 5.6. Eğitim ve Okula Devam Edemeyen Çocuklar
+      level: 1
+      id: s6-6
+    - p: OCHA'nın Nisan 2026'da yayımlanan 2026 İnsani İhtiyaçlar ve Müdahale Planı'na (HNRP) göre Suriye'de okul çağındaki çocukların %37'sine karşılık gelen yaklaşık 2,75 milyon çocuk okul dışındadır; 1 milyondan fazla çocuk ise okulu bırakma riski taşımaktadır. Eğitim desteğine ihtiyaç duyan kişi sayısı 6,5 milyondur ve okulların yaklaşık %30'una karşılık gelen 8.000'e yakın okul işlevsel değildir. UNICEF'in Temmuz–Eylül 2026 dönemine ait durum raporunda da okul dışındaki çocuk sayısı yaklaşık 2,7 milyon olarak verilmektedir.
+    - lab: 'Suriye''de eğitime erişim: temel göstergeler (2026)'
+    - table:
+        head:
+        - Gösterge
+        - Değer
+        rows:
+        - - Okul dışındaki çocuklar
+          - 2,75 milyon (okul çağındaki çocukların %37'si)
+        - - Okulu bırakma riski taşıyan çocuklar
+          - 1 milyondan fazla
+        - - Eğitim desteğine ihtiyaç duyan kişiler
+          - 6,5 milyon
+        - - İşlevsel olmayan okullar
+          - Yaklaşık 8.000 (okulların yaklaşık %30'u)
+        - - UNICEF'in eğitim desteği ulaştırdığı çocuklar (Temmuz–Eylül 2026)
+          - '633.773'
+        fold: false
+    - p: Çocukların okula gidememesinin başlıca nedenleri arasında ailelerin eğitim ve ulaşım masraflarını karşılayamaması, çocukların aileye destek olmak için çalışmak zorunda kalması, belge eksiklikleri, okullara uzaklık ve sınırlı ulaşım imkânları ile hasarlı ve aşırı kalabalık okullar yer almaktadır; bazı okullar hâlâ barınak olarak kullanılmaktadır. UNHCR'nin Ocak–Mart 2026 dönemindeki izleme çalışmasında çocuk işçiliği, görüşülen ülke içi geri dönenlerin %27'si ve yurt dışından geri dönenlerin %14'ü tarafından okula devam edememe nedeni olarak gösterilmiştir. Yurt dışından dönen çocuklar ayrıca dil engelleri ve müfredat farklılıklarıyla karşı karşıyadır.
+    - p: Okul dışındaki çocuklar çocuk işçiliği, erken yaşta evlilik ve istismar risklerine daha açıktır. UNICEF, Temmuz–Eylül 2026 döneminde 633.773 çocuğa eğitim desteği ulaştırmış, 531.260 çocuğa öğrenim materyali ve okul malzemesi sağlamış, 60.145 çocuğa ise yaygın eğitim yoluyla ulaşmıştır. Eğitim Sektörü ortakları 2026 yılında toplam yaklaşık 1,5 milyon kişiye ulaşmıştır.
+    - h: 5.7. Sağlık İhtiyaçları
+      level: 1
+      id: s6-7
+    - p: 2026 HNRP'ye göre Suriye'de 12,8 milyon kişi insani sağlık yardımına ihtiyaç duymaktadır. Bu sayı, insani yardıma ihtiyaç duyan 15,6 milyon kişinin yaklaşık %82'sine karşılık gelmektedir; başka bir ifadeyle yardıma muhtaç her beş kişiden dördü sağlık desteğine de ihtiyaç duymaktadır. Sağlık yardımına ihtiyaç duyanların 5,7 milyonu çocuk, 2,2 milyonu engelli bireydir.
+    - lab: Suriye'de sağlık ihtiyaçlarına ilişkin temel oranlar (2026)
+    - table:
+        head:
+        - Gösterge
+        - Oran / Sayı
+        rows:
+        - - Sağlık yardımına ihtiyaç duyan kişiler
+          - 12,8 milyon (insani yardıma ihtiyaç duyanların yaklaşık %82'si)
+        - - Tam işlevsel hastaneler
+          - '%57'
+        - - Tam işlevsel birinci basamak sağlık merkezleri
+          - '%30'
+        - - Kronik (bulaşıcı olmayan) hastalık ilacı bulunmadığını bildiren topluluklar
+          - '%58'
+        - - Sağlık için harcama yapan haneler (son altı ay)
+          - '%83'
+        - - Sağlık hizmetleri için ödeme yapanlar (geri dönenler)
+          - '%91 (%95)'
+        - - Ruh sağlığı hizmetlerinin sınırlı olduğunu bildiren topluluklar
+          - '%56'
+        - - Ülkeyi terk eden sağlık personeli
+          - '%50–70'
+        fold: false
+    - p: 'Sağlık sistemi ağır baskı altındadır: hastanelerin yalnızca %57''si ve birinci basamak sağlık merkezlerinin yalnızca %30''u tam olarak işlevseldir; diğerleri personel, ilaç, ekipman ve enerji eksiklikleri nedeniyle kısmen çalışmakta ya da hizmet dışı kalmaktadır. Toplulukların %58''i bulaşıcı olmayan hastalıkların tedavisi için ilaç bulunmadığını bildirmektedir; sağlık personelinin tahminen %50–70''i ise ülkeyi terk etmiştir.'
+    - p: Maliyet de önemli bir engeldir. Hanelerin %83'ü son altı ayda sağlık için harcama yapmış; katılımcıların %91'i, geri dönenlerde ise %95'i sağlık hizmetleri için ödeme yaptığını belirtmiştir. Sağlık hizmeti ve ilaç maliyetleri iki yılda %220 artmıştır. Toplulukların %56'sı ruh sağlığı hizmetlerinin sınırlı olduğunu bildirmekte, her on kişiden biri hafif ile ağır düzeyde bir ruh sağlığı sorunu yaşamaktadır. Rutin aşılama kapsamı BCG'de %84, DTP3'te %73 ve kızamık aşısının ilk dozunda %74 düzeyindedir; yüksek riskli bölgelerde kızamık salgını sürmektedir.
+    - h: 5.8. Çocuklarda Sigara ve Tütün Kullanımı
+      level: 1
+      id: s6-8
+    - p: Suriye'de 13–15 yaş grubundaki çocuklarda tütün kullanımına ilişkin Dünya Sağlık Örgütü (DSÖ) tarafından yayımlanan en güncel ulusal veriler, DSÖ ve ABD Hastalık Kontrol ve Önleme Merkezleri (CDC) tarafından geliştirilen Küresel Gençlik Tütün Araştırması'nın (GYTS) 2010 yılı sonuçlarına dayanmaktadır. Araştırmaya göre bu yaş grubundaki öğrencilerin %24,5'i (erkeklerin %31,6'sı, kızların %17,4'ü) herhangi bir tütün ürünü kullanmakta, %6,8'i sigara içmekte, %23'ü ise sigara dışındaki tütün ürünlerini kullanmaktadır. Öğrencilerin %20,6'sı en az bir kez sigara denemiş olup hiç sigara içmemiş olanların %21,6'sının ertesi yıl sigaraya başlama olasılığı bulunmaktadır.
+    - lab: Suriye'de 13–15 yaş grubundaki öğrencilerde tütün kullanımı (GYTS 2010, DSÖ)
+    - table:
+        head:
+        - Gösterge
+        - Toplam
+        - Erkek
+        - Kız
+        rows:
+        - - En az bir kez sigara içmiş
+          - '%20,6'
+          - '%29,0'
+          - '%12,1'
+        - - Herhangi bir tütün ürünü kullanan
+          - '%24,5'
+          - '%31,6'
+          - '%17,4'
+        - - Sigara içen
+          - '%6,8'
+          - '%10,7'
+          - '%3,1'
+        - - Diğer tütün ürünlerini kullanan
+          - '%23,0'
+          - '%29,4'
+          - '%16,6'
+        fold: false
+    - p: Çocukların yarısından fazlası evde (%53,2) ve ev dışında (%53,5) başkalarının tütün dumanına maruz kalmakta, yaklaşık yarısının (%49,6) en az bir ebeveyni sigara içmektedir. Sigara içen öğrencilerin %74,5'i bırakmak istemektedir.
+    - p: Bu veriler çatışma öncesi döneme aittir. OCHA'nın 2026 planı madde kullanımının bir başa çıkma yöntemi olarak arttığına dikkat çekmekte; DSÖ ise Doğu Akdeniz Bölgesi'nde 13–15 yaş arasındaki yaklaşık 5,5 milyon çocuğun tütün kullandığını ve bazı bölgelerde ergenler arasında elektronik sigara kullanımının %30'a ulaştığını tahmin etmektedir. Suriye'de çocuklar arasındaki tütün kullanımının bugünkü boyutunu ölçmek için güncel bir ulusal araştırmaya ihtiyaç duyulmaktadır.
   - title: 6. İnsani Yardımların Ulaştırılması ve Erişim
     blocks:
     - h: 6.1. Sınır Kapıları ve Geri Dönüş Destek Noktaları
@@ -491,6 +616,7 @@ en:
   - WFP
   - WHO
   - UNICEF
+  - OCHA
   - Syrian Ministry of Health
   - Logistics Cluster
   - Humanity & Inclusion (HI)
@@ -514,7 +640,7 @@ en:
   sections:
   - title: Report Summary
     blocks:
-    - p: This report covers the period October 2026 – January 2027 and examines the humanitarian situation in Syria on the basis of the latest available data. It draws on recent reports published by the United Nations High Commissioner for Refugees (UNHCR), the World Food Programme (WFP), the World Health Organization (WHO), UNICEF and the Syrian Ministry of Health, the Health Sector coordination mechanism, the Logistics Cluster and Humanity & Inclusion (HI).
+    - p: This report covers the period October 2026 – January 2027 and examines the humanitarian situation in Syria on the basis of the latest available data. It draws on recent reports published by the United Nations High Commissioner for Refugees (UNHCR), the World Food Programme (WFP), the World Health Organization (WHO), UNICEF, the UN Office for the Coordination of Humanitarian Affairs (OCHA) and the Syrian Ministry of Health, the Health Sector coordination mechanism, the Logistics Cluster and Humanity & Inclusion (HI).
     - p: In 2026, an estimated 15.6 million people in Syria require humanitarian assistance, and 7.2 million people face acute food insecurity. Around 5.54 million people are internally displaced. Since December 2024, more than 1.84 million refugees have returned to Syria from abroad and more than 2.1 million internally displaced persons (IDPs) have returned home. As returns increase, damaged housing, limited services, missing documentation and economic hardship continue to affect the communities receiving returnees.
     - p: 'One of the most important developments of the reporting period was the confirmation of an outbreak of circulating vaccine-derived poliovirus type 1 (cVDPV1) in Deir-ez-Zor, which the Government declared a national public health emergency on 12 November 2026. Funding gaps persist: only 47 per cent of the $323.9 million requested by UNHCR for 2026 has been received, and WFP''s emergency food assistance is operating at roughly half of its planned capacity.'
     - lab: Key indicators of the humanitarian situation in Syria
@@ -530,6 +656,12 @@ en:
         - - People facing acute food insecurity
           - 7.2 million
           - WFP (November 2026)
+        - - People in need of health assistance
+          - 12.8 million
+          - OCHA (April 2026)
+        - - Children out of school
+          - 2.75 million
+          - OCHA (April 2026); UNICEF (November 2026)
         - - Internally displaced people
           - 5,542,227
           - OCHA (August 2025); UNHCR (26 November 2026)
@@ -629,6 +761,41 @@ en:
           - 1,618
     - p: According to UNHCR, 1,589,830 entries into Syria from Lebanon were recorded between 2 March and 31 October 2026, including 1,216,273 by Syrians. These are border movements, not a count of confirmed permanent returns; 240,967 of the Syrian entrants reported an intention to remain permanently. Organized return convoys from Lebanon continued on 7, 21 and 28 October through the Jdaidet Yabous border crossing, bringing back 202 Syrian refugees; 23 organized convoys have been facilitated from Lebanon since July 2025. In October, six organized convoys from Jordan brought 456 returnees through the Nassib border crossing.
     - p: Through the Return Support Windows at official border crossings, 936 returnee families (4,071 people) registered their information in October, bringing the total since June 2025 to 39,576 families (162,770 people). Large-scale returns are adding pressure on housing, basic services and livelihood opportunities in areas of return.
+    - h: 1.4. Syrians Returning from Abroad
+      level: 1
+      id: s2-4
+    - p: According to UNHCR's returns dashboard of 19 November 2026, an estimated 1,852,240 people have returned to Syria from countries of asylum since 8 December 2024. Some 40.4 per cent returned from Lebanon, 39.1 per cent from Türkiye and 16.3 per cent from Jordan, while returnees from Iraq, Egypt and other countries made up about 4 per cent of the total.
+    - lab: Returnees to Syria by country of asylum (8 December 2024 – 19 November 2026)
+    - table:
+        head:
+        - Country of asylum
+        - Returnees
+        - Share
+        rows:
+        - - Lebanon
+          - 748,559
+          - 40.4%
+        - - Türkiye
+          - 723,330
+          - 39.1%
+        - - Jordan
+          - 301,740
+          - 16.3%
+        - - Iraq
+          - 42,284
+          - 2.3%
+        - - Egypt
+          - 29,018
+          - 1.6%
+        - - Other countries
+          - 7,309
+          - 0.4%
+        - - Total
+          - 1,852,240
+          - 100%
+        fold: false
+    - p: 'The pace of returns has slowed: according to UNICEF, about 98,000 refugees returned between July and September 2026, fewer than in earlier periods. According to the UN Regional Information Centre (UNRIC), some 3.9 million Syrians still live as refugees abroad, down from a peak of more than 6.7 million.'
+    - p: According to UNHCR's September 2026 regional update, 167,827 people in Egypt, Iraq, Jordan, Lebanon and Türkiye have received return-related cash assistance since 2025, and 200,553 returnees inside Syria have received reintegration cash assistance. About 70,000 eligible households inside Syria are on a waiting list, but available funding covers only 37,500 of them.
   - title: 2. Security Risks and Explosive Ordnance Contamination
     blocks:
     - h: 2.1. Deaths and Injuries from Explosive Ordnance
@@ -826,6 +993,89 @@ en:
       level: 1
       id: s6-5
     - p: Sustained investment in comprehensive victim assistance must be an integral part of Syria's humanitarian response and recovery. Priority needs of persons with disabilities include physical rehabilitation, assistive devices, psychosocial support, accessible housing, essential services, information and livelihood opportunities. The Health Sector is also contributing to the mapping of physiotherapy, prosthetics and rehabilitation services in Ministry of Health facilities.
+    - h: 5.6. Education and Children Out of School
+      level: 1
+      id: s6-6
+    - p: According to OCHA's 2026 Humanitarian Needs and Response Plan (HNRP), published in April 2026, some 2.75 million children – 37 per cent of all school-aged children – are out of school in Syria, and more than 1 million more are at risk of dropping out. A total of 6.5 million people need education support, and nearly 8,000 schools, about 30 per cent of the total, are non-functional. UNICEF's situation report for July–September 2026 also puts the number of out-of-school children at about 2.7 million.
+    - lab: 'Access to education in Syria: key figures (2026)'
+    - table:
+        head:
+        - Indicator
+        - Value
+        rows:
+        - - Children out of school
+          - 2.75 million (37% of school-aged children)
+        - - Children at risk of dropping out
+          - More than 1 million
+        - - People in need of education support
+          - 6.5 million
+        - - Non-functional schools
+          - About 8,000 (about 30% of all schools)
+        - - Children reached with UNICEF education support (July–September 2026)
+          - 633,773
+        fold: false
+    - p: The main reasons children cannot attend school include families' inability to pay for education and transport, children having to work to support their families, missing documents, long distances to school and limited transport, and damaged and overcrowded schools; some schools are still used as shelters. In UNHCR's monitoring for January–March 2026, child labour was cited as a reason for non-attendance by 27 per cent of IDP returnees and 14 per cent of refugee returnees interviewed. Children returning from abroad also face language barriers and differences in curricula.
+    - p: Children who are out of school are more exposed to child labour, early marriage and exploitation. In July–September 2026, UNICEF reached 633,773 children with education support, provided learning materials and school supplies to 531,260 children and reached 60,145 children through non-formal education. Education Sector partners have reached nearly 1.5 million people in total in 2026.
+    - h: 5.7. Health Needs
+      level: 1
+      id: s6-7
+    - p: According to the 2026 HNRP, 12.8 million people in Syria need humanitarian health assistance. This is about 82 per cent of the 15.6 million people in need of humanitarian assistance – in other words, four in five people in need also need health support. Of those needing health assistance, 5.7 million are children and 2.2 million are persons with disabilities.
+    - lab: 'Health needs in Syria: key rates (2026)'
+    - table:
+        head:
+        - Indicator
+        - Rate / number
+        rows:
+        - - People in need of health assistance
+          - 12.8 million (about 82% of people in need)
+        - - Fully functional hospitals
+          - 57%
+        - - Fully functional primary health care centres
+          - 30%
+        - - Communities reporting no medicines for chronic (non-communicable) diseases
+          - 58%
+        - - Households that spent money on health (past six months)
+          - 83%
+        - - People paying for health services (returnees)
+          - 91% (95%)
+        - - Communities reporting limited mental health services
+          - 56%
+        - - Health workers who have left the country
+          - 50–70%
+        fold: false
+    - p: 'The health system remains under severe strain: only 57 per cent of hospitals and 30 per cent of primary health care centres are fully functional, while the rest are partly functioning or out of service because of shortages of staff, medicines, equipment and power. Some 58 per cent of communities report that medicines for non-communicable diseases are unavailable, and an estimated 50–70 per cent of the health workforce has left the country.'
+    - p: Cost is also a major barrier. Some 83 per cent of households spent money on health in the past six months, and 91 per cent of respondents – 95 per cent among returnees – pay for health services. The cost of health services and medicines has risen by 220 per cent in two years. Some 56 per cent of communities report limited mental health services, and about one in ten people lives with a mild to severe mental health condition. Routine vaccination coverage stands at 84 per cent for BCG, 73 per cent for DTP3 and 74 per cent for the first dose of measles vaccine, and a measles outbreak is continuing in high-risk districts.
+    - h: 5.8. Smoking and Tobacco Use among Children
+      level: 1
+      id: s6-8
+    - p: The latest national data published by the World Health Organization (WHO) on tobacco use among children aged 13–15 in Syria come from the 2010 Global Youth Tobacco Survey (GYTS), developed by WHO and the US Centers for Disease Control and Prevention (CDC). According to the survey, 24.5 per cent of students in this age group (31.6 per cent of boys and 17.4 per cent of girls) used some form of tobacco, 6.8 per cent smoked cigarettes and 23 per cent used tobacco products other than cigarettes. Some 20.6 per cent had tried cigarettes at least once, and 21.6 per cent of those who had never smoked were likely to start in the following year.
+    - lab: Tobacco use among students aged 13–15 in Syria (GYTS 2010, WHO)
+    - table:
+        head:
+        - Indicator
+        - Total
+        - Boys
+        - Girls
+        rows:
+        - - Ever smoked cigarettes
+          - 20.6%
+          - 29.0%
+          - 12.1%
+        - - Currently use any tobacco product
+          - 24.5%
+          - 31.6%
+          - 17.4%
+        - - Currently smoke cigarettes
+          - 6.8%
+          - 10.7%
+          - 3.1%
+        - - Currently use other tobacco products
+          - 23.0%
+          - 29.4%
+          - 16.6%
+        fold: false
+    - p: More than half of the children were exposed to other people's tobacco smoke at home (53.2 per cent) and outside the home (53.5 per cent), and almost half (49.6 per cent) had at least one parent who smoked. Some 74.5 per cent of students who smoked wanted to quit.
+    - p: These data date from before the conflict. OCHA's 2026 plan notes that substance use is increasing as a coping mechanism, and WHO estimates that some 5.5 million children aged 13–15 in the Eastern Mediterranean Region use tobacco, with e-cigarette use among adolescents reaching 30 per cent in some areas. An up-to-date national survey is needed to measure the current scale of tobacco use among children in Syria.
   - title: 6. Delivery of Humanitarian Assistance and Access
     blocks:
     - h: 6.1. Border Crossings and Return Support Windows
@@ -964,6 +1214,7 @@ ar:
   - برنامج الأغذية العالمي
   - منظمة الصحة العالمية
   - اليونيسف
+  - مكتب تنسيق الشؤون الإنسانية (أوتشا)
   - وزارة الصحة السورية
   - المجموعة اللوجستية
   - منظمة الإنسانية والإدماج (HI)
@@ -987,7 +1238,7 @@ ar:
   sections:
   - title: ملخص التقرير
     blocks:
-    - p: يغطي هذا التقرير الفترة من أكتوبر 2026 إلى يناير 2027، ويتناول الوضع الإنساني في سوريا استنادًا إلى أحدث البيانات المتاحة، ويعتمد على التقارير الحديثة الصادرة عن المفوضية السامية للأمم المتحدة لشؤون اللاجئين، وبرنامج الأغذية العالمي، ومنظمة الصحة العالمية، واليونيسف، ووزارة الصحة السورية، وآلية تنسيق القطاع الصحي، والمجموعة اللوجستية، ومنظمة الإنسانية والإدماج (HI).
+    - p: يغطي هذا التقرير الفترة من أكتوبر 2026 إلى يناير 2027، ويتناول الوضع الإنساني في سوريا استنادًا إلى أحدث البيانات المتاحة، ويعتمد على التقارير الحديثة الصادرة عن المفوضية السامية للأمم المتحدة لشؤون اللاجئين، وبرنامج الأغذية العالمي، ومنظمة الصحة العالمية، واليونيسف، ومكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا)، ووزارة الصحة السورية، وآلية تنسيق القطاع الصحي، والمجموعة اللوجستية، ومنظمة الإنسانية والإدماج (HI).
     - p: يُقدَّر أن 15.6 مليون شخص في سوريا يحتاجون إلى المساعدات الإنسانية في عام 2026، فيما يواجه 7.2 مليون شخص انعدام الأمن الغذائي الحاد، ويبلغ عدد النازحين داخليًا نحو 5.54 مليون شخص. ومنذ ديسمبر 2024، عاد أكثر من 1.84 مليون لاجئ إلى البلاد من الخارج، وعاد أكثر من 2.1 مليون نازح داخلي إلى ديارهم. ومع تزايد العودة، لا تزال المساكن المتضررة ومحدودية الخدمات ونقص الوثائق والصعوبات الاقتصادية تؤثر في المجتمعات التي تستقبل العائدين.
     - p: ومن أبرز تطورات الفترة المشمولة بالتقرير تأكيد تفشي فيروس شلل الأطفال الدائر المشتق من اللقاح من النمط 1 (cVDPV1) في دير الزور، وإعلان الحكومة في 12 نوفمبر 2026 هذا التفشي حالة طوارئ وطنية للصحة العامة. وفي المقابل لا تزال فجوات التمويل قائمة؛ إذ لم يُموَّل سوى 47% من مبلغ 323.9 مليون دولار الذي طلبته المفوضية لعام 2026، فيما تعمل المساعدات الغذائية الطارئة لبرنامج الأغذية العالمي بنحو نصف طاقتها المخططة.
     - lab: المؤشرات الرئيسية للوضع الإنساني في سوريا
@@ -1003,6 +1254,12 @@ ar:
         - - أشخاص يواجهون انعدام الأمن الغذائي الحاد
           - 7.2 مليون
           - برنامج الأغذية العالمي (نوفمبر 2026)
+        - - أشخاص بحاجة إلى مساعدات صحية
+          - 12.8 مليون
+          - أوتشا (أبريل 2026)
+        - - الأطفال خارج المدرسة
+          - 2.75 مليون
+          - أوتشا (أبريل 2026)؛ اليونيسف (نوفمبر 2026)
         - - النازحون داخليًا
           - 5,542,227
           - أوتشا (أغسطس 2025)؛ المفوضية (26 نوفمبر 2026)
@@ -1102,6 +1359,41 @@ ar:
           - 1,618
     - p: ووفقًا للمفوضية، سُجّلت 1,589,830 حالة دخول إلى سوريا من لبنان بين 2 مارس و31 أكتوبر 2026، منها 1,216,273 لسوريين. وتمثل هذه الأرقام حركات عبور للحدود وليست إحصاءً لحالات العودة الدائمة المؤكدة، وقد أفاد 240,967 من السوريين الداخلين بنيتهم البقاء بصورة دائمة. واستمرت قوافل العودة المنظمة من لبنان في 7 و21 و28 أكتوبر عبر معبر جديدة يابوس، وعاد على متنها 202 لاجئ سوري، وبلغ عدد القوافل المنظمة من لبنان منذ يوليو 2025 نحو 23 قافلة. وفي أكتوبر عاد 456 شخصًا من الأردن عبر معبر نصيب ضمن ست قوافل منظمة.
     - p: ومن خلال نوافذ دعم العودة في المعابر الحدودية الرسمية، سجّلت 936 أسرة عائدة (4,071 شخصًا) بياناتها في أكتوبر، ليرتفع العدد الإجمالي منذ يونيو 2025 إلى 39,576 أسرة (162,770 شخصًا). وتزيد العودة الواسعة الضغط على المساكن والخدمات الأساسية وفرص كسب العيش في مناطق العودة.
+    - h: 1.4. السوريون العائدون من الخارج
+      level: 1
+      id: s2-4
+    - p: وفقًا للوحة بيانات العودة الصادرة عن المفوضية في 19 نوفمبر 2026، يُقدَّر عدد العائدين إلى سوريا من بلدان اللجوء منذ 8 ديسمبر 2024 بنحو 1,852,240 شخصًا. وعاد 40.4% منهم من لبنان و39.1% من تركيا و16.3% من الأردن، فيما شكّل العائدون من العراق ومصر وبلدان أخرى نحو 4% من الإجمالي.
+    - lab: العائدون إلى سوريا حسب بلد اللجوء (8 ديسمبر 2024 – 19 نوفمبر 2026)
+    - table:
+        head:
+        - بلد اللجوء
+        - عدد العائدين
+        - النسبة
+        rows:
+        - - لبنان
+          - 748,559
+          - 40.4%
+        - - تركيا
+          - 723,330
+          - 39.1%
+        - - الأردن
+          - 301,740
+          - 16.3%
+        - - العراق
+          - 42,284
+          - 2.3%
+        - - مصر
+          - 29,018
+          - 1.6%
+        - - بلدان أخرى
+          - 7,309
+          - 0.4%
+        - - الإجمالي
+          - 1,852,240
+          - 100%
+        fold: false
+    - p: وقد تباطأت وتيرة العودة؛ إذ عاد نحو 98,000 لاجئ بين يوليو وسبتمبر 2026 وفقًا لليونيسف، وهو عدد أقل مما سُجّل في الفترات السابقة. ووفقًا لمركز الأمم المتحدة الإقليمي للإعلام (UNRIC)، لا يزال نحو 3.9 مليون سوري يعيشون لاجئين في الخارج، بعد أن تجاوز عددهم 6.7 مليون في ذروته.
+    - p: ووفقًا للتحديث الإقليمي الصادر عن المفوضية في سبتمبر 2026، تلقّى 167,827 شخصًا في مصر والعراق والأردن ولبنان وتركيا مساعدات نقدية مرتبطة بالعودة منذ عام 2025، وتلقّى 200,553 عائدًا داخل سوريا مساعدات نقدية لإعادة الإدماج. ويوجد نحو 70,000 أسرة مستحقة على قائمة الانتظار داخل سوريا، غير أن التمويل المتاح لا يغطي سوى 37,500 أسرة منها.
   - title: 2. المخاطر الأمنية والتلوث بالذخائر المتفجرة
     blocks:
     - h: 2.1. الوفيات والإصابات الناجمة عن الذخائر المتفجرة
@@ -1299,6 +1591,89 @@ ar:
       level: 1
       id: s6-5
     - p: يجب أن يكون الاستثمار المستدام في المساعدة الشاملة للضحايا جزءًا لا يتجزأ من الاستجابة الإنسانية والتعافي في سوريا. وتشمل الاحتياجات ذات الأولوية للأشخاص ذوي الإعاقة إعادة التأهيل البدني والأجهزة المساعدة والدعم النفسي الاجتماعي والسكن الميسّر والخدمات الأساسية والمعلومات وفرص كسب العيش. كما يسهم القطاع الصحي في رسم خرائط خدمات العلاج الفيزيائي والأطراف الصناعية وإعادة التأهيل في مرافق وزارة الصحة.
+    - h: 5.6. التعليم والأطفال المنقطعون عن الدراسة
+      level: 1
+      id: s6-6
+    - p: وفقًا لخطة الاحتياجات والاستجابة الإنسانية لعام 2026 الصادرة عن أوتشا في أبريل 2026، هناك نحو 2.75 مليون طفل خارج المدرسة في سوريا، أي ما يعادل 37% من الأطفال في سن الدراسة، إضافة إلى أكثر من مليون طفل معرّضين لخطر التسرّب. ويحتاج 6.5 مليون شخص إلى دعم تعليمي، فيما تُعدّ قرابة 8,000 مدرسة، أي نحو 30% من المدارس، غير عاملة. كما يقدّر تقرير الوضع الصادر عن اليونيسف للفترة من يوليو إلى سبتمبر 2026 عدد الأطفال خارج المدرسة بنحو 2.7 مليون طفل.
+    - lab: 'الوصول إلى التعليم في سوريا: مؤشرات رئيسية (2026)'
+    - table:
+        head:
+        - المؤشر
+        - القيمة
+        rows:
+        - - الأطفال خارج المدرسة
+          - 2.75 مليون (37% من الأطفال في سن الدراسة)
+        - - الأطفال المعرّضون لخطر التسرّب
+          - أكثر من مليون
+        - - الأشخاص المحتاجون إلى دعم تعليمي
+          - 6.5 مليون
+        - - المدارس غير العاملة
+          - نحو 8,000 (نحو 30% من المدارس)
+        - - الأطفال الذين وصلهم الدعم التعليمي من اليونيسف (يوليو–سبتمبر 2026)
+          - 633,773
+        fold: false
+    - p: 'ومن أبرز أسباب عدم قدرة الأطفال على الالتحاق بالمدرسة: عجز الأسر عن تحمّل تكاليف التعليم والمواصلات، واضطرار الأطفال إلى العمل لإعالة أسرهم، ونقص الوثائق، وبُعد المدارس ومحدودية وسائل النقل، إضافة إلى المدارس المتضررة والمكتظة، ولا يزال بعضها يُستخدم مراكزَ إيواء. وفي عمليات الرصد التي أجرتها المفوضية خلال الفترة من يناير إلى مارس 2026، ذكر 27% من النازحين العائدين و14% من اللاجئين العائدين الذين شملتهم المقابلات عمالةَ الأطفال سببًا لعدم الالتحاق بالمدرسة. ويواجه الأطفال العائدون من الخارج كذلك عوائق لغوية واختلافًا في المناهج الدراسية.'
+    - p: ويصبح الأطفال خارج المدرسة أكثر عرضة لعمالة الأطفال والزواج المبكر والاستغلال. وخلال الفترة من يوليو إلى سبتمبر 2026، وصلت اليونيسف إلى 633,773 طفلًا بالدعم التعليمي، ووزّعت مواد تعليمية ولوازم مدرسية على 531,260 طفلًا، ووصلت إلى 60,145 طفلًا عبر التعليم غير النظامي. وبلغ إجمالي من وصل إليهم شركاء قطاع التعليم في عام 2026 نحو 1.5 مليون شخص.
+    - h: 5.7. الاحتياجات الصحية
+      level: 1
+      id: s6-7
+    - p: وفقًا لخطة الاحتياجات والاستجابة الإنسانية لعام 2026، يحتاج 12.8 مليون شخص في سوريا إلى مساعدات صحية إنسانية، أي نحو 82% من الأشخاص المحتاجين إلى المساعدة الإنسانية البالغ عددهم 15.6 مليون؛ بمعنى أن أربعة من كل خمسة محتاجين يحتاجون أيضًا إلى دعم صحي. ومن بين المحتاجين إلى المساعدة الصحية 5.7 مليون طفل و2.2 مليون شخص من ذوي الإعاقة.
+    - lab: 'الاحتياجات الصحية في سوريا: نسب رئيسية (2026)'
+    - table:
+        head:
+        - المؤشر
+        - النسبة / العدد
+        rows:
+        - - الأشخاص المحتاجون إلى مساعدات صحية
+          - 12.8 مليون (نحو 82% من المحتاجين)
+        - - المستشفيات العاملة بكامل طاقتها
+          - 57%
+        - - مراكز الرعاية الصحية الأولية العاملة بكامل طاقتها
+          - 30%
+        - - المجتمعات التي أفادت بعدم توفر أدوية الأمراض المزمنة (غير السارية)
+          - 58%
+        - - الأسر التي أنفقت على الصحة (آخر ستة أشهر)
+          - 83%
+        - - من يدفعون مقابل الخدمات الصحية (العائدون)
+          - 91% (95%)
+        - - المجتمعات التي أفادت بمحدودية خدمات الصحة النفسية
+          - 56%
+        - - العاملون الصحيون الذين غادروا البلاد
+          - من 50% إلى 70%
+        fold: false
+    - p: ولا يزال النظام الصحي تحت ضغط شديد؛ إذ لا تعمل بكامل طاقتها سوى 57% من المستشفيات و30% من مراكز الرعاية الصحية الأولية، فيما يعمل الباقي جزئيًا أو خرج عن الخدمة بسبب نقص الكوادر والأدوية والمعدات والطاقة. وتفيد 58% من المجتمعات بعدم توفر أدوية الأمراض غير السارية، ويُقدَّر أن ما بين 50% و70% من العاملين الصحيين قد غادروا البلاد.
+    - p: وتشكّل التكلفة عائقًا كبيرًا أيضًا؛ فقد أنفقت 83% من الأسر على الصحة خلال الأشهر الستة الماضية، ويدفع 91% من المستجيبين – و95% من العائدين – مقابل الخدمات الصحية. وارتفعت تكلفة الخدمات الصحية والأدوية بنسبة 220% خلال عامين. وتفيد 56% من المجتمعات بمحدودية خدمات الصحة النفسية، ويعاني نحو شخص من كل عشرة أشخاص من حالة صحية نفسية تتراوح بين الخفيفة والشديدة. وتبلغ نسبة التغطية بالتطعيم الروتيني 84% للقاح السل (BCG) و73% للجرعة الثالثة من اللقاح الثلاثي (DTP3) و74% للجرعة الأولى من لقاح الحصبة، فيما يستمر تفشي الحصبة في المناطق عالية الخطورة.
+    - h: 5.8. التدخين وتعاطي التبغ لدى الأطفال
+      level: 1
+      id: s6-8
+    - p: تعود أحدث البيانات الوطنية التي نشرتها منظمة الصحة العالمية حول تعاطي التبغ بين الأطفال بعمر 13–15 عامًا في سوريا إلى المسح العالمي للتبغ بين الشباب (GYTS) لعام 2010، الذي طوّرته منظمة الصحة العالمية والمراكز الأمريكية لمكافحة الأمراض والوقاية منها (CDC). ووفقًا للمسح، كان 24.5% من الطلاب في هذه الفئة العمرية (31.6% من الفتيان و17.4% من الفتيات) يتعاطون أحد منتجات التبغ، و6.8% يدخنون السجائر، و23% يتعاطون منتجات تبغ أخرى غير السجائر. وكان 20.6% قد جرّبوا تدخين السجائر مرة واحدة على الأقل، فيما كان 21.6% ممن لم يدخنوا قط مرجّحين لبدء التدخين خلال العام التالي.
+    - lab: تعاطي التبغ بين الطلاب بعمر 13–15 عامًا في سوريا (GYTS 2010، منظمة الصحة العالمية)
+    - table:
+        head:
+        - المؤشر
+        - الإجمالي
+        - الفتيان
+        - الفتيات
+        rows:
+        - - جرّبوا تدخين السجائر
+          - 20.6%
+          - 29.0%
+          - 12.1%
+        - - يتعاطون حاليًا أي منتج من منتجات التبغ
+          - 24.5%
+          - 31.6%
+          - 17.4%
+        - - يدخنون السجائر حاليًا
+          - 6.8%
+          - 10.7%
+          - 3.1%
+        - - يتعاطون حاليًا منتجات تبغ أخرى
+          - 23.0%
+          - 29.4%
+          - 16.6%
+        fold: false
+    - p: وكان أكثر من نصف الأطفال معرّضين لدخان التبغ الصادر عن الآخرين في المنزل (53.2%) وخارجه (53.5%)، ولدى نحو نصفهم (49.6%) أحد الوالدين على الأقل مدخّن. وأبدى 74.5% من الطلاب المدخنين رغبتهم في الإقلاع عن التدخين.
+    - p: وتعود هذه البيانات إلى ما قبل النزاع. وتشير خطة أوتشا لعام 2026 إلى تزايد تعاطي المواد كآلية للتكيّف، فيما تقدّر منظمة الصحة العالمية أن نحو 5.5 مليون طفل بعمر 13–15 عامًا في إقليم شرق المتوسط يتعاطون التبغ، وأن استخدام السجائر الإلكترونية بين المراهقين يصل إلى 30% في بعض المناطق. وتبرز الحاجة إلى مسح وطني محدّث لقياس الحجم الحالي لتعاطي التبغ بين الأطفال في سوريا.
   - title: 6. إيصال المساعدات الإنسانية والوصول
     blocks:
     - h: 6.1. المعابر الحدودية ونوافذ دعم العودة
