@@ -578,6 +578,7 @@ tr:
         num_cols:
         - 1
         - 2
+        num_align: start
   - title: 7. İnsani Yardım Çalışmalarında Karşılaşılan Zorluklar
     blocks:
     - p: 'Raporda esas alınan kaynaklar, Suriye''deki insani yardım çalışmalarının karşı karşıya olduğu başlıca zorlukları şöyle ortaya koymaktadır:'
@@ -1176,6 +1177,7 @@ en:
         num_cols:
         - 1
         - 2
+        num_align: start
   - title: 7. Challenges Facing Humanitarian Work
     blocks:
     - p: 'The sources used in this report point to the following main challenges facing humanitarian work in Syria:'
@@ -1774,6 +1776,7 @@ ar:
         num_cols:
         - 1
         - 2
+        num_align: start
   - title: 7. التحديات التي تواجه العمل الإنساني
     blocks:
     - p: 'تشير المصادر التي استند إليها هذا التقرير إلى التحديات الرئيسية التالية التي تواجه العمل الإنساني في سوريا:'

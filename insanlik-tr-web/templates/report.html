@@ -104,7 +104,8 @@
         {% elif b.table %}{% set tb = b.table %}{% set fold = r.fold_tables and tb.fold is not sameas false %}
         {#- fold_tables: only the header row and the total row show; pressing the header row opens the other rows.
             A table with "fold: false" always shows in full. -#}
-        <figure class="rtbl{% if fold %} tfold{% endif %}">
+        {#- num_align: start – the numbers of the num_cols start at the same edge as their column heading -#}
+        <figure class="rtbl{% if fold %} tfold{% endif %}{% if tb.num_align == 'start' %} nstart{% endif %}">
           <div class="tbl-wrap"><table class="tbl">
             <thead><tr>{% for hcell in tb.head %}<th>{{ hcell }}{% if fold and loop.last %}<button type="button" class="tfold-btn" aria-expanded="false" aria-label="{{ r.fold_label }}" title="{{ r.fold_label }}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>{% endif %}</th>{% endfor %}</tr></thead>
             <tbody>{% for row in tb.rows %}<tr>{% for c in row %}{% if c is string %}<td data-label="{{ tb.head[loop.index0] }}"{% if loop.index0 in tb.num_cols %} class="n"{% endif %}>{{ c }}</td>{% else %}<td data-label="{{ tb.head[loop.index0] }}" colspan="{{ c[1] }}">{{ c[0] }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody>

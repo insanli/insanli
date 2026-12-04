@@ -1103,3 +1103,5 @@ html.js .rtbl.tfold:not(.open) tbody { display: none; }
   .rbars-many .rbars-fill { width: calc(var(--p) * .78); }
   .rbars-many .rbars-val { inset-inline-start: calc(var(--p) * .78 + 6px); }
 }
+/* report table with "num_align: start": numbers under their column heading (same edge), not pushed to the other side */
+@media (min-width: 761px) { .rtbl.nstart .tbl td.n { text-align: start; } }
