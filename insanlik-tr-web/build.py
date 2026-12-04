@@ -214,7 +214,19 @@ def gaza_rows(html, lang, G):
     from html import escape
     i, done = LANG_INDEX[lang], 0
     pick = lambda r, k: (r.get(k) or [None, None, None])[i]
+    for r in G.get('rows', []):   # remove: true -> the row is taken off; after: CODE -> a new row is added below that row
+        if r.get('remove'):
+            html, k = re.subn(r'\s*<tr id="%s">.*?</tr>' % re.escape(r['code']), '', html, count=1, flags=re.S)
+            done += k
+        elif r.get('after') and f'<tr id="{r["code"]}">' not in html:
+            m = re.search(r'<tr id="%s">.*?</tr>' % re.escape(r['after']), html, re.S)
+            if m:
+                new = m.group(0).replace(f'<tr id="{r["after"]}">', f'<tr id="{r["code"]}">', 1)
+                new = new.replace(f'<span class="pcard-code">{r["after"]}</span>', f'<span class="pcard-code">{escape(r["code"])}</span>', 1)
+                html = html[:m.end()] + '\n          ' + new + html[m.end():]
     for r in G.get('rows', []):
+        if r.get('remove'):
+            continue
         m = re.search(r'(<tr id="%s">)(.*?)(</tr>)' % re.escape(r['code']), html, re.S)
         if not m:
             continue
@@ -613,6 +625,16 @@ def rename_projects(EP, langs, out=None):
     return done
 
 
+def gaza_count(html, lang, n):
+    """Number of Gaza quick interventions on the tiles that open the Gaza price page (Acil Müdahaleler overview, Gaza
+    country page, Projects page), so it follows rows taken off / added in content/gaza-quick-funding.yml. Returns (html, k)."""
+    html, a = re.subn(r'(<a class="opp" href="/%s/quick-funding/gaza/"[^>]*>(?:(?!</a>).)*?<strong>)\d+(</strong>)' % lang,
+                      lambda m: m.group(1) + str(n) + m.group(2), html, flags=re.S)
+    html, b = re.subn(r'(href="/%s/quick-funding/gaza/"[^>]*>\s*<span class="tile-name">[^<]*</span>\s*<span class="tile-text">)\d+' % lang,
+                      lambda m: m.group(1) + str(n), html)
+    return html, a + b
+
+
 def card_titles(html, lang, EP):
     """Short names on the project CARDS only (content/extra-projects.yml, card_titles:). Only the <h3> inside
     <a class="pcard" href=".../projects/CODE/"> changes; the project's own page keeps its full name. Returns (html, n)."""
@@ -965,6 +987,14 @@ def main():
     import hashlib
     ver = {u: hashlib.md5(open(os.path.join(OUT, u.lstrip('/')), 'rb').read()).hexdigest()[:8]
            for u in ['/css/style.css', '/js/main.js'] + ['/img/brand/' + n for n in os.listdir(os.path.join(OUT, 'img', 'brand')) if n.endswith('.png')]}
+    GN = {}   # Gaza: number of rows on the price page after the rows taken off / added in the file
+    for l in langs:
+        gp = os.path.join(OUT, l, 'quick-funding', 'gaza', 'index.html')
+        if GQ and os.path.exists(gp):
+            ids = set(re.findall(r'<tr id="([^"]+)"', open(gp, encoding='utf-8').read()))
+            ids -= {r['code'] for r in GQ.get('rows', []) if r.get('remove')}
+            ids |= {r['code'] for r in GQ.get('rows', []) if r.get('after')}
+            GN[l] = len(ids)
     # prices: thousands written with dots ($10.000 instead of $10,000)
     price = re.compile(r'(?:\$|USD\s?)\d{1,3}(?:,\d{3})+|\d{1,3}(?:,\d{3})+(?=\s?(?:\$|USD))')
     for f in glob.glob(os.path.join(OUT, '**', '*.html'), recursive=True):
@@ -1017,6 +1047,10 @@ def main():
             html, k = card_titles(html, cl, EP)
             if k:
                 print(f'CARD TITLES {rel}: {k} shortened')
+        if cl in GN and f'/{cl}/quick-funding/gaza/"' in html:
+            html, k = gaza_count(html, cl, GN[cl])
+            if k:
+                print(f'GAZA COUNT {rel}: {GN[cl]} on {k} tile(s)')
         if not (mm and GQ):   # Gaza pages keep the commas of the file
             html = price.sub(lambda m2: m2.group(0).replace(',', '.'), html)
         html = dollar_right(html, rel.split('/')[0] if rel.split('/')[0] in langs else 'en')
