@@ -8,8 +8,9 @@
 # GAZ-I027 changed on 23 Nov 2026: $840 per tent, funding $840 (so the minimum is 1 tent).
 # 4 Dec 2026, from the file "تحديث 30-11": prices of GAZ-I006, I007, I011, I082, I022, I028, I031 and the contents of the
 # vegetable basket, food parcel and hygiene kit as in the file; GAZ-I027 $900 and GAZ-I029 $25 (funding 3750) as requested;
-# winter blanket 2 kg (GAZ-I030) and blanket 1 kg (GAZ-I080) removed; blanket 3 kg added (GAZ-I083, $34, under GAZ-I029).
+# winter blanket 2 kg (GAZ-I030) and blanket 1 kg (GAZ-I080) removed; blanket 3 kg added (GAZ-I083, under GAZ-I029; $52 as requested, funding 7800).
 #   remove: true = the row is taken off the page;  after: CODE = a new row, put under that row
+# 7 Dec 2026: GAZ-I018 infant formula $14.5 per tin, funding $2900 (as requested).
 # The build puts the $ sign on the right. Texts are ["Turkish", "English", "Arabic"] (null = keep the site text).
 #   per = the unit ("Öğün" -> "Öğün başına", "per Meal", "لكل وجبة")   note = technical detail under the name
 
@@ -32,7 +33,7 @@ rows:
 - {code: "GAZ-I016", price: "8745", min: "3", funding: "26235", title: ["Yerinden Edilenlerin Yaşam Alanları İçin Tuvalet Ünitesi", "Toilet Unit for Displacement Sites", "وحدة مراحيض لمناطق إقامة النازحين"], per: ["Ünite", "Unit", "وحدة"]}
 - {code: "GAZ-I082", price: "35", min: "1", funding: "35", min_unit: ["Kole", "Parcel", "سلة"], title: ["Temizlik ve Kişisel Hijyen Kiti", "Cleaning and Personal Hygiene Kit", "حقيبة النظافة والعناية الشخصية"]}
 - {code: "GAZ-I015", price: "33", min: "150", funding: "33", title: ["Bebek Bakım Kiti", "Baby Care Kit", "حقيبة رعاية الأطفال"], per: ["Paket", "Parcel", "طرد"]}
-- {code: "GAZ-I018", price: "16,50", min: "200", funding: "3300", title: ["Bebek Maması", "Infant Formula", "حليب أطفال"], per: ["Kutu", "Tin", "علبة"], note: ["Marka: Latko", "Brand: Latko", "العلامة التجارية: Latko"]}
+- {code: "GAZ-I018", price: "14.5", min: "200", funding: "2900", title: ["Bebek Maması", "Infant Formula", "حليب أطفال"], per: ["Kutu", "Tin", "علبة"], note: ["Marka: Latko", "Brand: Latko", "العلامة التجارية: Latko"]}
 - {code: "GAZ-I019", price: "16,50", min: "200", funding: "3300", title: ["Bebek Bezi", "Baby Diapers", "حفاضات أطفال"], per: ["Paket", "Pack", "طرد"], note: ["Marka: LULLY", "Brand: LULLY", "العلامة التجارية: LULLY"]}
 - {code: "GAZ-I022", price: "5000", min: "1", funding: "5000", title: ["Sağlık Kuruluşları İçin Tıbbi Malzeme Çantası", "Medical Supplies Bag for Health Facilities", "حقيبة مستلزمات طبية للمرافق الصحية"], per: ["Çanta", "Bag", "حقيبة"]}
 - {code: "GAZ-I023", price: "500", min: "10", funding: "5000", title: ["Cerrahi Müdahale Desteği", "Surgical Procedure Support", "دعم إجراء جراحي"], per: ["Vaka", "Case", "حالة"]}
@@ -42,7 +43,7 @@ rows:
 - {code: "GAZ-I028", price: "47", min: "50", funding: "2350", title: ["Plastik Branda", "Plastic Tarpaulin", "شادر بلاستيكي"], per: ["Branda", "Tarpaulin", "شادر"], note: ["4 × 6 m", "4 × 6 m", "4 × 6 م"]}
 - {code: "GAZ-I029", price: "25", min: "150", funding: "3750", title: ["Yatak Şiltesi", "Sleeping Mattress", "فرشة نوم"], per: ["Şilte", "Mattress", "فرشة"], note: ["1,8 × 0,7 m", "1.8 × 0.7 m", "1.8 × 0.7 م"]}
 - {code: "GAZ-I030", remove: true}   # Kışlık Battaniye (2 kg) – removed 4 Dec 2026
-- {code: "GAZ-I083", after: "GAZ-I029", price: "34", min: "150", funding: "5100", title: ["Battaniye (3 kg)", "Blanket (3 kg)", "حرام (3 كغ)"], per: ["Battaniye", "Blanket", "حرام"], note: ["2,2 × 1,8 m", "2.2 × 1.8 m", "2.2 × 1.8 م"]}
+- {code: "GAZ-I083", after: "GAZ-I029", price: "52", min: "150", funding: "7800", title: ["Battaniye (3 kg)", "Blanket (3 kg)", "حرام (3 كغ)"], per: ["Battaniye", "Blanket", "حرام"], note: ["2,2 × 1,8 m", "2.2 × 1.8 m", "2.2 × 1.8 م"]}
 - {code: "GAZ-I031", price: "60", min: "50", funding: "3000", title: ["Temel Ev Eşyaları Paketi", "Essential Household Items Pack", "حزمة أدوات منزلية أساسية"], per: ["Paket", "Pack", "طرد"]}
 - {code: "GAZ-I032", price: "1000", min: "100", funding: "100000", title: ["Kısmen Hasarlı Konutların Onarımı", "Repair of Partially Damaged Homes", "ترميم منازل متضررة جزئيًا"], per: ["Konut", "Home", "منزل"]}
 - {code: "GAZ-I034", price: "50", min: "50", funding: "2500", title: ["Nakit ve Alışveriş Kuponu Desteği", "Cash and Shopping Voucher Assistance", "مساعدات نقدية وقسائم شرائية"], per: ["Hane", "Household", "أسرة"]}
