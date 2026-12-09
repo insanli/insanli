@@ -1,0 +1,54 @@
+# General settings: addresses, languages, page images, contact details.
+
+site_name: İnsanlık Eli
+full_name: İnsanlık Eli Yardımlaşma ve Dayanışma Derneği
+url: https://www.insanlik.tr
+main_site: https://www.insanlikeli.tr
+languages:
+- tr
+- en
+- ar
+default_lang: tr
+# Password of the website: every page asks for it once (the browser then remembers it).
+# Change it here; delete these lines (or leave the password empty) to open the website to everyone again.
+password: "insanlıkeli.42"
+# after this many wrong passwords the password form is closed ...
+password_tries: 5
+# ... for this many minutes
+password_wait_minutes: 5
+# Google Analytics (visitors, page views, countries): the Measurement ID of the website ("G-..."); empty = off
+google_analytics: "G-DR18KSZTPQ"
+landing_image: /img/hero.jpg
+reports_image: /img/countries/sudan.jpg
+projects_image: /img/countries/gaza.jpg
+categories:
+- country
+- sectoral
+- needs
+- emergency
+- data
+# Order of the regions in the top-bar menus (Bölge ve Ülke Raporları, İhtiyaçlar ve Öncelikler,
+# Faaliyet Bölgeleri, Yetim Destek, Acil Müdahaleler) – the same in every language
+region_order:
+- gaza
+- sudan
+- syria
+- yemen
+- egypt
+- bangladesh
+- turkiye
+- africa
+contacts:
+  tr:
+    email: bilgi@insanlikeli.org
+    whatsapp: '905558954946'
+  en:
+    email: partnership@insanlikeli.org
+    whatsapp: '905064846735'
+  ar:
+    email: partnership@insanlikeli.org
+    whatsapp: '905064846735'
+# Phone numbers changed after the pages were made: on every page the old number (text and WhatsApp link) becomes the new one
+phone_changes:
+- old: "+90 534 240 03 17"
+  new: "+90 555 895 49 46"

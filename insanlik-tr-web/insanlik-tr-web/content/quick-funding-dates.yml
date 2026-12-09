@@ -1,0 +1,14 @@
+# Acil Müdahaleler (Quick Funding) pages: the update date and the validity date of the prices.
+# They are shown once at the top of the overview page and of every country page with prices (above the tables).
+# Change the two dates here. Texts are ["Turkish", "English", "Arabic"]. Delete this file to remove them.
+updated: "07.12.2026"
+valid_until: "17.12.2026"
+labels:
+  updated: ["Güncelleme Tarihi", "Last Updated", "تاريخ التحديث"]
+  valid_until: ["Geçerlilik Tarihi", "Valid Until", "تاريخ الصلاحية"]
+# One country page can have its own two dates (for example when only its prices changed). Use the folder name of the
+# page (gaza, yemen, sudan, syria, egypt ...); the other pages and the overview keep the dates above.
+pages:
+  gaza:
+    updated: "09.12.2026"
+    valid_until: "18.12.2026"
