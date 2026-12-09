@@ -635,6 +635,21 @@ def gaza_count(html, lang, n):
     return html, a + b
 
 
+def phone_change(html, changes):
+    """New phone number on every page (shown number and WhatsApp / tel links), from "phone_changes:" in settings.yml.
+    Returns (html, n)."""
+    n = 0
+    for c in changes or []:
+        old, new = str(c.get('old') or ''), str(c.get('new') or '')
+        od, nd = re.sub(r'\D', '', old), re.sub(r'\D', '', new)
+        if not od or not nd:
+            continue
+        html, a = re.subn(re.escape(old), lambda m: new, html)
+        html, b = re.subn(r'(?<!\d)%s(?!\d)' % od, nd, html)
+        n += a + b
+    return html, n
+
+
 def card_titles(html, lang, EP):
     """Short names on the project CARDS only (content/extra-projects.yml, card_titles:). Only the <h3> inside
     <a class="pcard" href=".../projects/CODE/"> changes; the project's own page keeps its full name. Returns (html, n)."""
@@ -1038,11 +1053,15 @@ def main():
                 html, k = re.subn(r'(href="/%s/quick-funding/yemen/"[^>]*>\s*<span class="tile-name">[^<]*</span>\s*<span class="tile-text">)\d+' % ym.group(1),
                                   lambda mm: mm.group(1) + str(n), html, count=1)
                 print(f'YEMEN {rel}: tile count ' + (f'set to {n}' if k else 'NOT FOUND'))
-        qd = re.match(r'(tr|en|ar)/quick-funding/(?:[^/]+/)?index\.html$', rel)
-        if qd and QD:   # Acil Müdahaleler: update date + validity date of the prices
-            html, k = qf_validity(html, qd.group(1), QD)
+        qd = re.match(r'(tr|en|ar)/quick-funding/(?:([^/]+)/)?index\.html$', rel)
+        if qd and QD:   # Acil Müdahaleler: update date + validity date of the prices (a country can have its own, "pages:")
+            html, k = qf_validity(html, qd.group(1), dict(QD, **((QD.get('pages') or {}).get(qd.group(2)) or {})))
             print(f'DATES {rel}: ' + ('added' if k else 'no prices on this page'))
         cl = rel.split('/')[0]
+        if S.get('phone_changes'):
+            html, k = phone_change(html, S['phone_changes'])
+            if k:
+                print(f'PHONE {rel}: {k} changed')
         if cl in langs and EP.get('card_titles') and 'class="pcard"' in html:   # short names on the project cards only
             html, k = card_titles(html, cl, EP)
             if k:

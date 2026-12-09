@@ -41,10 +41,14 @@ region_order:
 contacts:
   tr:
     email: bilgi@insanlikeli.org
-    whatsapp: '905342400317'
+    whatsapp: '905558954946'
   en:
     email: partnership@insanlikeli.org
     whatsapp: '905064846735'
   ar:
     email: partnership@insanlikeli.org
     whatsapp: '905064846735'
+# Phone numbers changed after the pages were made: on every page the old number (text and WhatsApp link) becomes the new one
+phone_changes:
+- old: "+90 534 240 03 17"
+  new: "+90 555 895 49 46"

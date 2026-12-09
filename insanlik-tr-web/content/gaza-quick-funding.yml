@@ -11,12 +11,13 @@
 # winter blanket 2 kg (GAZ-I030) and blanket 1 kg (GAZ-I080) removed; blanket 3 kg added (GAZ-I083, under GAZ-I029; $52 as requested, funding 7800).
 #   remove: true = the row is taken off the page;  after: CODE = a new row, put under that row
 # 7 Dec 2026: GAZ-I018 infant formula $14.5 per tin, funding $2900 (as requested).
+# 9 Dec 2026: GAZ-I002 hot meals with meat $250 per pot, funding $1500 (as requested).
 # The build puts the $ sign on the right. Texts are ["Turkish", "English", "Arabic"] (null = keep the site text).
 #   per = the unit ("Öğün" -> "Öğün başına", "per Meal", "لكل وجبة")   note = technical detail under the name
 
 rows:
 - {code: "GAZ-I001", price: "5", min: "500", funding: "2500", title: ["Hazır Yemek Dağıtımı", "Ready-Meal Distribution", "توزيع وجبات جاهزة"], per: ["Öğün", "Meal", "وجبة"]}
-- {code: "GAZ-I002", price: "220", min: "6", funding: "1320", title: ["Aşevi – Etli Sıcak Yemek Hazırlığı", "Community Kitchen – Hot Meals with Meat", "إعداد وجبات ساخنة باللحم في التكية"], per: ["Kazan", "Cooking Pot", "قدر"]}
+- {code: "GAZ-I002", price: "250", min: "6", funding: "1500", title: ["Aşevi – Etli Sıcak Yemek Hazırlığı", "Community Kitchen – Hot Meals with Meat", "إعداد وجبات ساخنة باللحم في التكية"], per: ["Kazan", "Cooking Pot", "قدر"]}
 - {code: "GAZ-I003", price: "150", min: "6", funding: "900", title: ["Aşevi – Etsiz Sıcak Yemek Hazırlığı", "Community Kitchen – Hot Meals without Meat", "إعداد وجبات ساخنة دون لحم في التكية"], per: ["Kazan", "Cooking Pot", "قدر"]}
 - {code: "GAZ-I004", price: "25", min: "200", funding: "5000", title: ["Un Desteği (25 kg)", "Flour Support (25 kg)", "توزيع الطحين (25 كغ)"], per: ["Çuval", "Sack", "كيس"]}
 - {code: "GAZ-I005", price: "2", min: "1,000", funding: "2000", title: ["Ekmek Dağıtımı", "Bread Distribution", "توزيع الخبز"], per: ["Ekmek Paketi", "Bread Bundle", "ربطة خبز"]}

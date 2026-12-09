@@ -6,3 +6,9 @@ valid_until: "17.12.2026"
 labels:
   updated: ["Güncelleme Tarihi", "Last Updated", "تاريخ التحديث"]
   valid_until: ["Geçerlilik Tarihi", "Valid Until", "تاريخ الصلاحية"]
+# One country page can have its own two dates (for example when only its prices changed). Use the folder name of the
+# page (gaza, yemen, sudan, syria, egypt ...); the other pages and the overview keep the dates above.
+pages:
+  gaza:
+    updated: "09.12.2026"
+    valid_until: "18.12.2026"
