@@ -10,5 +10,5 @@ labels:
 # page (gaza, yemen, sudan, syria, egypt ...); the other pages and the overview keep the dates above.
 pages:
   gaza:
-    updated: "09.12.2026"
-    valid_until: "18.12.2026"
+    updated: "10.12.2026"
+    valid_until: "19.12.2026"

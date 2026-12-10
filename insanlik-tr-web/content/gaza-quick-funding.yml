@@ -13,6 +13,7 @@
 # 7 Dec 2026: GAZ-I018 infant formula $14.5 per tin, funding $2900 (as requested).
 # 9 Dec 2026: GAZ-I002 hot meals with meat $250 per pot, funding $1500 (as requested).
 # 10 Dec 2026: GAZ-I052 $23 / 4600, GAZ-I053 $23 / 3450, GAZ-I081 $23 / 4600, GAZ-I083 $38 / 5700 (as requested).
+# 10 Dec 2026: GAZ-I055 winter shoes $23 / 4600 (as confirmed); Gaza dates 10.12.2026 / 19.12.2026.
 # The build puts the $ sign on the right. Texts are ["Turkish", "English", "Arabic"] (null = keep the site text).
 #   per = the unit ("Öğün" -> "Öğün başına", "per Meal", "لكل وجبة")   note = technical detail under the name
 
@@ -55,7 +56,7 @@ rows:
 - {code: "GAZ-I052", price: "23", min: "200", funding: "4600", title: ["Çocuk Kışlık Montu (7–14 Yaş)", "Children’s Winter Jacket (Ages 7–14)", "جاكيت شتوي للأطفال (7–14 سنة)"], per: ["Mont", "Jacket", "جاكيت"]}
 - {code: "GAZ-I053", price: "23", min: "150", funding: "3450", title: ["Erkek Çocuk Kışlık Montu", "Boys’ Winter Jacket", "جاكيت شتوي للأولاد"], per: ["Mont", "Jacket", "جاكيت"]}
 - {code: "GAZ-I054", price: "5.50", min: "150", funding: "825", title: ["Kışlık Bere", "Winter Beanie", "قبعة شتوية"], per: ["Bere", "Beanie", "قبعة"]}
-- {code: "GAZ-I055", price: "19", min: "200", funding: "3800", title: ["Kışlık Ayakkabı", "Winter Shoes", "حذاء شتوي"], per: ["Çift", "Pair", "زوج"]}
+- {code: "GAZ-I055", price: "23", min: "200", funding: "4600", title: ["Kışlık Ayakkabı", "Winter Shoes", "حذاء شتوي"], per: ["Çift", "Pair", "زوج"]}
 - {code: "GAZ-I056", price: "5.50", min: "500", funding: "2750", title: ["Çocuk Yün Atkısı", "Children’s Wool Scarf", "شال صوفي للأطفال"], per: ["Atkı", "Scarf", "شال"]}
 - {code: "GAZ-I080", remove: true}   # Battaniye (1 kg) – removed 4 Dec 2026
 - {code: "Gaz 81", price: "200", min: "20", funding: "4000", title: ["Yerinden Edilen Ailelere Yönelik Çok Amaçlı Solar Aydınlatma Ünitesi", "Multi-Purpose Solar Lighting Unit for Displaced Families", "وحدة إنارة شمسية متعددة الاستخدام للأسر النازحة"], per: ["Adet", "Piece", "قطعة"]}
