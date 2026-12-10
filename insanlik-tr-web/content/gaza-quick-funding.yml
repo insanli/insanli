@@ -12,6 +12,7 @@
 #   remove: true = the row is taken off the page;  after: CODE = a new row, put under that row
 # 7 Dec 2026: GAZ-I018 infant formula $14.5 per tin, funding $2900 (as requested).
 # 9 Dec 2026: GAZ-I002 hot meals with meat $250 per pot, funding $1500 (as requested).
+# 10 Dec 2026: GAZ-I052 $23 / 4600, GAZ-I053 $23 / 3450, GAZ-I081 $23 / 4600, GAZ-I083 $38 / 5700 (as requested).
 # The build puts the $ sign on the right. Texts are ["Turkish", "English", "Arabic"] (null = keep the site text).
 #   per = the unit ("Öğün" -> "Öğün başına", "per Meal", "لكل وجبة")   note = technical detail under the name
 
@@ -44,15 +45,15 @@ rows:
 - {code: "GAZ-I028", price: "47", min: "50", funding: "2350", title: ["Plastik Branda", "Plastic Tarpaulin", "شادر بلاستيكي"], per: ["Branda", "Tarpaulin", "شادر"], note: ["4 × 6 m", "4 × 6 m", "4 × 6 م"]}
 - {code: "GAZ-I029", price: "25", min: "150", funding: "3750", title: ["Yatak Şiltesi", "Sleeping Mattress", "فرشة نوم"], per: ["Şilte", "Mattress", "فرشة"], note: ["1,8 × 0,7 m", "1.8 × 0.7 m", "1.8 × 0.7 م"]}
 - {code: "GAZ-I030", remove: true}   # Kışlık Battaniye (2 kg) – removed 4 Dec 2026
-- {code: "GAZ-I083", after: "GAZ-I029", price: "52", min: "150", funding: "7800", title: ["Battaniye (3 kg)", "Blanket (3 kg)", "حرام (3 كغ)"], per: ["Battaniye", "Blanket", "حرام"], note: ["2,2 × 1,8 m", "2.2 × 1.8 m", "2.2 × 1.8 م"]}
+- {code: "GAZ-I083", after: "GAZ-I029", price: "38", min: "150", funding: "5700", title: ["Battaniye (3 kg)", "Blanket (3 kg)", "حرام (3 كغ)"], per: ["Battaniye", "Blanket", "حرام"], note: ["2,2 × 1,8 m", "2.2 × 1.8 m", "2.2 × 1.8 م"]}
 - {code: "GAZ-I031", price: "60", min: "50", funding: "3000", title: ["Temel Ev Eşyaları Paketi", "Essential Household Items Pack", "حزمة أدوات منزلية أساسية"], per: ["Paket", "Pack", "طرد"]}
 - {code: "GAZ-I032", price: "1000", min: "100", funding: "100000", title: ["Kısmen Hasarlı Konutların Onarımı", "Repair of Partially Damaged Homes", "ترميم منازل متضررة جزئيًا"], per: ["Konut", "Home", "منزل"]}
 - {code: "GAZ-I034", price: "50", min: "50", funding: "2500", title: ["Nakit ve Alışveriş Kuponu Desteği", "Cash and Shopping Voucher Assistance", "مساعدات نقدية وقسائم شرائية"], per: ["Hane", "Household", "أسرة"]}
 - {code: "GAZ-I035", price: "13,5", min: "200", funding: "2700", title: ["Kadın Namaz Takımı", "Women’s Prayer Set", "طقم صلاة نسائي"], per: ["Takım", "Set", "طقم"]}
-- {code: "GAZ-I081", price: "19", min: "200", funding: "3800", title: ["Çocuk Eşofman Takımı", "Children’s Tracksuit Set", "طقم رياضي للأطفال"], per: ["Takım", "Set", "طقم"]}
+- {code: "GAZ-I081", price: "23", min: "200", funding: "4600", title: ["Çocuk Eşofman Takımı", "Children’s Tracksuit Set", "طقم رياضي للأطفال"], per: ["Takım", "Set", "طقم"]}
 - {code: "GAZ-I051", price: "13.5", min: "200", funding: "2700", title: ["Çocuk Kışlık Montu (0–6 Yaş)", "Children’s Winter Jacket (Ages 0–6)", "جاكيت شتوي للأطفال (0–6 سنوات)"], per: ["Mont", "Jacket", "جاكيت"]}
-- {code: "GAZ-I052", price: "19", min: "200", funding: "3800", title: ["Çocuk Kışlık Montu (7–14 Yaş)", "Children’s Winter Jacket (Ages 7–14)", "جاكيت شتوي للأطفال (7–14 سنة)"], per: ["Mont", "Jacket", "جاكيت"]}
-- {code: "GAZ-I053", price: "36", min: "150", funding: "5400", title: ["Erkek Çocuk Kışlık Montu", "Boys’ Winter Jacket", "جاكيت شتوي للأولاد"], per: ["Mont", "Jacket", "جاكيت"]}
+- {code: "GAZ-I052", price: "23", min: "200", funding: "4600", title: ["Çocuk Kışlık Montu (7–14 Yaş)", "Children’s Winter Jacket (Ages 7–14)", "جاكيت شتوي للأطفال (7–14 سنة)"], per: ["Mont", "Jacket", "جاكيت"]}
+- {code: "GAZ-I053", price: "23", min: "150", funding: "3450", title: ["Erkek Çocuk Kışlık Montu", "Boys’ Winter Jacket", "جاكيت شتوي للأولاد"], per: ["Mont", "Jacket", "جاكيت"]}
 - {code: "GAZ-I054", price: "5.50", min: "150", funding: "825", title: ["Kışlık Bere", "Winter Beanie", "قبعة شتوية"], per: ["Bere", "Beanie", "قبعة"]}
 - {code: "GAZ-I055", price: "19", min: "200", funding: "3800", title: ["Kışlık Ayakkabı", "Winter Shoes", "حذاء شتوي"], per: ["Çift", "Pair", "زوج"]}
 - {code: "GAZ-I056", price: "5.50", min: "500", funding: "2750", title: ["Çocuk Yün Atkısı", "Children’s Wool Scarf", "شال صوفي للأطفال"], per: ["Atkı", "Scarf", "شال"]}
