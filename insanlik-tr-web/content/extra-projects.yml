@@ -207,3 +207,61 @@ card_titles:
   tr: Gençler İçin Evlilik Desteği
   en: Marriage Support for Young People
   ar: دعم الزواج للشباب
+
+# Turkish only (10 Dec 2026): shorter names on the project CARDS; English and Arabic cards and every project page stay as they are.
+- code: GAZ-P039
+  tr: "Eğitim Sınıflarının İşletilmesi – El-Muhacirin Şeriat Okulu"
+- code: GAZ-P040
+  tr: "Çocuklar İçin Öğrenme Alanlarının Kurulması ve İşletilmesi"
+- code: GAZ-P041
+  tr: "Yeraltı Suyu Kuyuları Açma ve Su Güvenliği"
+- code: GAZ-P036
+  tr: "Yerinden Edilmiş Kamplar İçin Ortak Su Depolama Sistemlerinin Kurulması"
+- code: GAZ-P038
+  tr: "Mezunlar İçin İstihdam Edilebilirlik ve İşgücü Piyasasına Hazırlık Programı"
+- code: GAZ-P035
+  tr: "Kırılgan Hastalar İçin Ücretsiz Cerrahi Operasyonlar"
+- code: GAZ-P033
+  tr: "Yaralanan Çocuklar İçin Protez Uzuv ve Kapsamlı Rehabilitasyon"
+- code: GAZ-P032
+  tr: "Yaralanan Çocuklar İçin Yardımcı Cihaz Temini"
+- code: GAZ-P027
+  tr: "El-Faluja ve El-Fakhoura’da Enkaz Kaldırma ve Yolların Açılması"
+- code: GAZ-P026
+  tr: "Hasarlı Konutların Acil Rehabilitasyonu"
+- code: GAZ-P019
+  tr: "Barınma ve Temel Ev İhtiyaçları Paketi"
+- code: GAZ-P002
+  tr: "Aileler İçin Zahret Al-Madaen Kampının Rehabilitasyonu"
+- code: GAZ-P029
+  tr: "Aileler İçin İçme Suyu Hizmetlerinin Sürekliliği"
+- code: GAZ-P024
+  tr: "Arama ve Kurtarma Kapasitesinin Güçlendirilmesi"
+- code: GAZ-P021
+  tr: "Aileler İçin Acil Nakit ve Alışveriş Kuponu Desteği"
+- code: SDN-P011
+  tr: "Ekonomik Güçlendirilmesi – 50 Hanelik Döner Fon Pilot Programı"
+- code: SDN-P003
+  tr: "Sahra Hastanesinin Kurulması ve İşletilmesi"
+- code: SDN-P004
+  tr: "Çevresel Sanitasyon, Atık Yönetimi ve Salgın Önleme"
+- code: SDN-P005
+  tr: "Gebe ve Şiddet Mağduru Kadınlara Birinci Basamak Bakım"
+- code: SDN-P008
+  tr: "Kırılgan Aileler ve Yetim Haneler İçin Ekonomik Güçlendirme"
+- code: SDN-P006
+  tr: "Kadınların Güçlendirilmesi ve Ekonomik Toparlanma Girişimi"
+- code: EGY-P001
+  tr: "Kırılgan Filistinli Yetimler ve Kadın Reisli Haneler İçin Bütüncül Destek"
+- code: EGY-P002
+  tr: "Gazze'den Mısır'a Yerinden Edilen Çocuklar İçin Entegre Eğitim ve Çocuk Gelişim Merkezi"
+- code: EGY-P003
+  tr: "Mısır'daki Filistinli Üniversite Öğrencileri Sponsorluk"
+- code: EGY-P004
+  tr: "Çocuklar İçin Eğitim Fırsatlarının Güçlendirilmesi"
+- code: EGY-P006
+  tr: "Mısır'daki Gazze'li Filistinli Kanser Hastaları İçin Nakit Destek"
+- code: EGY-P007
+  tr: "Uzman Göz Ameliyatları ve Görme Koruyucu Bakımı"
+- code: EGY-P008
+  tr: "Cerrahi Uzman Tıbbi Müdahale"
