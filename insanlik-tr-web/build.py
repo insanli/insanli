@@ -666,6 +666,50 @@ def card_titles(html, lang, EP):
     return html, n
 
 
+QN_UNIT = {'ar': 'لكل {}', 'en': 'per {}', 'tr': '{} başına'}
+
+
+def qf_names(html, lang, names):
+    """Names on the Emergency Response price pages where the portfolio left them empty (content/quick-funding-names.yml):
+    product name, the unit after "لكل" and the unit of the minimum quantity. Only EMPTY cells are filled, and the minimum
+    only when its number is the same as on the page. Returns (html, n)."""
+    from html import escape
+    n = 0
+
+    def fix(m):
+        nonlocal n
+        row, d = m.group(0), names.get(m.group(1)) or {}
+        new = row
+        if d.get('title'):
+            new = new.replace('<strong class="qtitle"></strong>', '<strong class="qtitle">%s</strong>' % escape(str(d['title']), quote=False), 1)
+        if d.get('unit'):
+            new = re.sub(r'(<span class="qunit">)\s*(?:لكل|per|başına)?\s*(</span>)',
+                         lambda u: u.group(1) + escape(QN_UNIT.get(lang, '{}').format(d['unit']), quote=False) + u.group(2), new, count=1)
+        if d.get('min'):
+            num = re.match(r'[\d.,]+', str(d['min']))
+            new = re.sub(r'(<td class="num">(?:(?!</td>).)*</td>\s*<td>)\s*([\d.,]+)\s*(</td>)',
+                         lambda c: c.group(1) + escape(str(d['min']), quote=False) + c.group(3) if num and c.group(2) == num.group(0) else c.group(0),
+                         new, count=1, flags=re.S)
+        if new != row:
+            n += 1
+        return new
+    html = re.sub(r'<tr id="([A-Z]{3}-[A-Z]*-?\d+)"[^>]*>(?:(?!</tr>).)*</tr>', fix, html, flags=re.S)
+    return html, n
+
+
+def kit_name(html, name, site):
+    """Name on a package's "View contents" page when the portfolio left it empty (<h1></h1>): heading, tab title and
+    og:title. Returns (html, n)."""
+    from html import escape
+    if not name or '<h1></h1>' not in html:
+        return html, 0
+    e = escape(str(name), quote=False)
+    html = html.replace('<h1></h1>', '<h1>%s</h1>' % e, 1)
+    html = re.sub(r'<title>[^<]*</title>', lambda m: '<title>%s | %s</title>' % (e, site), html, count=1)
+    html = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + escape(str(name)) + m.group(2), html, count=1)
+    return html, 1
+
+
 # Google Analytics on every page (content/settings.yml: google_analytics = the Measurement ID "G-...")
 GA_MARK = '<!--google-analytics-->'
 
@@ -897,6 +941,7 @@ def main():
     GQ = read(os.path.join(CONTENT, 'gaza-quick-funding.yml')) if os.path.exists(os.path.join(CONTENT, 'gaza-quick-funding.yml')) else {}
     QD = read(os.path.join(CONTENT, 'quick-funding-dates.yml')) if os.path.exists(os.path.join(CONTENT, 'quick-funding-dates.yml')) else {}
     EP = read(os.path.join(CONTENT, 'extra-projects.yml')) if os.path.exists(os.path.join(CONTENT, 'extra-projects.yml')) else {}
+    QN = read(os.path.join(CONTENT, 'quick-funding-names.yml')) if os.path.exists(os.path.join(CONTENT, 'quick-funding-names.yml')) else {}
     if has_projects:
         if EP:
             print(f'EXTRA PROJECTS: {extra_projects(EP, langs)} pages made (content/extra-projects.yml)')
@@ -1057,6 +1102,14 @@ def main():
         if qd and QD:   # Acil Müdahaleler: update date + validity date of the prices (a country can have its own, "pages:")
             html, k = qf_validity(html, qd.group(1), dict(QD, **((QD.get('pages') or {}).get(qd.group(2)) or {})))
             print(f'DATES {rel}: ' + ('added' if k else 'no prices on this page'))
+        nm = re.match(r'(tr|en|ar)/(quick-funding|kits)/([^/]+)/index\.html$', rel)
+        if nm and (QN.get(nm.group(1)) or {}):   # names the portfolio left empty (content/quick-funding-names.yml)
+            if nm.group(2) == 'quick-funding':
+                html, k = qf_names(html, nm.group(1), QN[nm.group(1)])
+            else:
+                html, k = kit_name(html, (QN[nm.group(1)].get(nm.group(3).upper()) or {}).get('title'), S.get('site_name') or 'İnsanlık Eli')
+            if k:
+                print(f'NAMES {rel}: {k} filled')
         cl = rel.split('/')[0]
         if S.get('phone_changes'):
             html, k = phone_change(html, S['phone_changes'])

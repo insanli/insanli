@@ -1,0 +1,274 @@
+# Arabic names on the Emergency Response (Acil Müdahaleler / التدخلات الطارئة) price pages
+# of Egypt, Sudan, Syria and Yemen. The portfolio has these rows only in Turkish and English;
+# in Arabic the name, the unit after "لكل" and the unit of the minimum quantity are empty.
+# The build fills ONLY empty Arabic cells, so a name that comes with the portfolio later wins.
+# The same name goes on the Arabic "عرض المحتويات" page of a package (e.g. EGY-QI-016).
+#   title: product name   unit: word after "لكل"   min: minimum quantity (Yemen keeps "مرن")
+ar:
+  EGY-QI-001:
+    title: سلة غذائية
+    unit: سلة
+    min: 100 سلة
+  EGY-QI-002:
+    title: توزيع لحوم الأضاحي
+    unit: أضحية
+    min: 10 أضاحٍ
+  EGY-QI-003:
+    title: حقيبة نظافة صحية
+    unit: حقيبة
+    min: 100 حقيبة
+  EGY-QI-004:
+    title: حقيبة صحة الأم والطفل
+    unit: حقيبة
+    min: 100 حقيبة
+  EGY-QI-009:
+    title: دعم التعافي بعد العمليات الجراحية
+    unit: مريض
+    min: 10 مرضى
+  EGY-QI-010:
+    title: كرسي متحرك يدوي
+    unit: كرسي
+    min: 20 كرسيًا
+  EGY-QI-011:
+    title: كرسي حمّام طبي متنقل
+    unit: كرسي
+    min: 20 كرسيًا
+  EGY-QI-012:
+    title: فرشة طبية
+    unit: فرشة
+    min: 20 فرشة
+  EGY-QI-013:
+    title: عكازات وأجهزة مساعدة
+    unit: جهاز مساعد
+    min: 100 جهاز مساعد
+  EGY-QI-014:
+    title: كرسي متحرك كهربائي
+    unit: كرسي
+    min: 1 كرسي
+  EGY-QI-006:
+    title: دعم الإيجار
+    unit: دفعة شهرية
+    min: 6 دفعات شهرية
+  EGY-QI-018:
+    title: حزمة ملابس
+    unit: حزمة
+    min: 100 حزمة
+  EGY-QI-005:
+    title: كفالة يتيم
+    unit: كفالة شهرية
+    min: 12 كفالة شهرية
+  EGY-QI-015:
+    title: يوم ترفيهي ودعم نفسي اجتماعي لـ150 طفلًا
+    unit: فعالية
+    min: 1 فعالية
+  EGY-QI-007:
+    title: كفالة تعليمية (طالب جامعي)
+    unit: طالب
+    min: 1 طالب
+  EGY-QI-008:
+    title: كفالة تعليمية (طلاب المدارس)
+    unit: حزمة دعم طلابية
+    min: 10 حزم دعم طلابية
+  EGY-QI-016:
+    title: حقيبة مدرسية
+    unit: حقيبة مدرسية
+    min: 100 حقيبة مدرسية
+  EGY-QI-017:
+    title: طباعة الكتب التعليمية
+    unit: حزمة كتب
+    min: 100 حزمة كتب
+  SDN-I004:
+    title: سلة غذائية أسبوعية
+    unit: سلة
+    min: 100 سلة
+  SDN-I005:
+    title: توزيع الخبز يوميًا على النازحين
+    unit: وحدة خبز
+    min: 1000 وحدة خبز
+  SDN-I006:
+    title: مطبخ إغاثي – وجبات ساخنة
+    unit: وجبة
+    min: 2000 وجبة
+  SDN-I002:
+    title: وجبة إفطار رمضانية
+    unit: وجبة
+    min: 1 وجبة
+  SDN-I003:
+    title: حصة خبز شهرية لأسرة
+    unit: أسرة / شهر
+    min: 1 أسرة / شهر
+  SDN-I007:
+    title: خيمة إيواء طارئة شاملة الشحن والتركيب
+    unit: خيمة
+    min: 20 خيمة
+  SDN-I008:
+    title: حقيبة كرامة ونظافة شخصية للنساء والفتيات
+    unit: حقيبة
+    min: 1000 حقيبة
+  SYR-QI-001:
+    title: وجبة ساخنة بفخذ دجاج
+    unit: وجبة
+    min: 500 وجبة
+  SYR-QI-002:
+    title: وجبة عائلية
+    unit: وجبة عائلية
+    min: 200 وجبة عائلية
+  SYR-QI-003:
+    title: ذبح خروف وطبخه
+    unit: خروف
+    min: 1 خروف
+  SYR-QI-004:
+    title: سلة غذائية
+    unit: سلة
+    min: 100 سلة
+  SYR-QI-006:
+    title: سلة خضار
+    unit: سلة
+    min: 100 سلة
+  SYR-QI-007:
+    title: سلة سحور
+    unit: سلة
+    min: 100 سلة
+  SYR-QI-008:
+    title: سلة فواكه
+    unit: سلة
+    min: 100 سلة
+  SYR-QI-009:
+    title: سلة زكاة
+    unit: سلة
+    min: 100 سلة
+  SYR-QI-010:
+    title: خروف عقيقة (45 كغ)
+    unit: خروف
+    min: 100 خروف
+  SYR-QI-005:
+    title: حقيبة نظافة صحية
+    unit: حقيبة
+    min: 100 حقيبة
+  SYR-QI-014:
+    title: كسوة
+    unit: طقم ملابس
+    min: 50 طقم ملابس
+  SYR-QI-012:
+    title: كفالة يتيم
+    unit: كفالة شهرية
+    min: 1 كفالة شهرية
+  SYR-QI-013:
+    title: زكاة نقدية
+    unit: منحة نقدية
+    min: 12 منحة نقدية
+  SYR-QI-011:
+    title: كفالة حلقة قرآن
+    unit: كفالة
+    min: 1 كفالة
+  YEM-QI-001:
+    title: 'وجبات للنازحين: أرز ودجاج ولبن وفاكهة وماء'
+    unit: وجبة
+  YEM-QI-002:
+    title: سلال غذائية
+    unit: سلة
+  YEM-QI-003:
+    title: أضاحٍ وعقائق
+    unit: رأس
+  YEM-QI-004:
+    title: ربطة خبز (20 رغيفًا)
+    unit: ربطة
+  YEM-QI-005:
+    title: بئر محفورة يدويًا مع خزان ومضخة شمسية
+    unit: بئر
+  YEM-QI-006:
+    title: بئر ارتوازي مع شبكة أنابيب وخزان
+    unit: بئر
+  YEM-QI-007:
+    title: توزيع المياه بالصهاريج لـ50 أسرة
+    unit: جولة توزيع
+  YEM-QI-008:
+    title: برادات مياه للمساجد والمستشفيات والشوارع العامة
+    unit: وحدة
+  YEM-QI-010:
+    title: توفير جهاز غسيل كلى
+    unit: جهاز
+  YEM-QI-011:
+    title: توفير جهاز تخدير
+    unit: جهاز
+  YEM-QI-013:
+    title: أطراف صناعية للمتضررين
+    unit: مستفيد
+  YEM-QI-014:
+    title: عمليات عيون لـ5 أشخاص
+    unit: تدخل
+  YEM-QI-015:
+    title: مخيمات طبية للأسر الفقيرة والمناطق النائية
+    unit: مخيم طبي
+  YEM-QI-016:
+    title: مستلزمات جلسة غسيل كلى لكل مريض
+    unit: جلسة
+  YEM-QI-017:
+    title: علاج مرضى الكوليرا
+    unit: مريض
+  YEM-QI-018:
+    title: توفير سماعتي أذن طبيتين
+    unit: زوج
+  YEM-QI-019:
+    title: كراسٍ متحركة لذوي الاحتياجات الخاصة
+    unit: كرسي
+  YEM-QI-020:
+    title: مكملات غذائية للأطفال المصابين بسوء التغذية
+    unit: حزمة طفل
+  YEM-QI-021:
+    title: عمليتان لاستئصال اللوزتين
+    unit: تدخل
+  YEM-QI-022:
+    title: دعم نقدي للأسر الفقيرة
+    unit: أسرة
+  YEM-QI-031:
+    title: كفالة يتيم سنوية
+    unit: كفالة سنوية
+  YEM-QI-032:
+    title: دعم نقدي للمرضى
+    unit: مريض
+  YEM-QI-027:
+    title: 'كفالة طالب: رسوم وزي مدرسي وحقيبة'
+    unit: طالب
+  YEM-QI-028:
+    title: زي مدرسي وحقيبة وقرطاسية
+    unit: حزمة طالب
+  YEM-QI-029:
+    title: 'دورات تدريبية: حاسوب وخياطة ولغة إنجليزية'
+    unit: متدرب / دورة
+  YEM-QI-045:
+    title: كفالة داعية سنوية
+    unit: كفالة سنوية
+  YEM-QI-046:
+    title: توزيع المصاحف على المساجد ومراكز التحفيظ
+    unit: مصحف
+  YEM-QI-047:
+    title: كفالة حافظ للقرآن الكريم
+    unit: كفالة
+  YEM-QI-033:
+    title: منظومة طاقة شمسية متكاملة لأسرة
+    unit: منظومة
+  YEM-QI-034:
+    title: ماكينة خياطة للأرامل والأسر المحتاجة
+    unit: ماكينة
+  YEM-QI-035:
+    title: عربة خضار للأسر الفقيرة
+    unit: عربة
+  YEM-QI-036:
+    title: دراجة نارية لكل أسرة
+    unit: دراجة نارية
+  YEM-QI-037:
+    title: بقالة مجهزة بالبضائع
+    unit: متجر
+  YEM-QI-038:
+    title: بقرة حلوب لكل أسرة
+    unit: بقرة
+  YEM-QI-039:
+    title: رأسا غنم لكل أسرة
+    unit: حزمة رأسين
+  YEM-QI-040:
+    title: قارب صيد مع مولد وشبكة
+    unit: حزمة صيد
+  YEM-QI-041:
+    title: 5 خلايا نحل لكل أسرة
+    unit: حزمة 5 خلايا
