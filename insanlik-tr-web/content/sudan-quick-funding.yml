@@ -1,0 +1,271 @@
+# Sudan Emergency Response (Acil Müdahaleler) page, from the file "السودان_انجلش.pdf" (18 Dec 2026).
+# Texts are ["Turkish", "English", "Arabic"]. Numbers are written as the file shows them.
+#   update: rows already on the page (new price, unit, note, minimum, funding from; kit: adds "View contents")
+#   rows:   new rows, added at the end of their table (sector: food-security, shelter-and-nfis, protection, early-recovery)
+#   kits:   "View contents" pages (item, quantity, unit price, total)
+link:
+- İçeriği gör
+- View contents
+- عرض المحتويات
+update:
+- code: SDN-I004
+  price: '45.00'
+  min: '100'
+  funding: 4,500
+  kit: sdn-i004
+- code: SDN-I005
+  price: '0.60'
+  min: '1000'
+  funding: '600'
+  note:
+  - Her paket 10 adet makine ekmeği, ekmek başına 90 g
+  - 'One bundle: 10 machine-made loaves, 90 g each'
+  - 'الربطة: 10 أرغفة آلية، وزن الرغيف 90 غ'
+  unit:
+  - Ekmek Paketi başına
+  - per Bread Bundle
+  - لكل ربطة خبز
+  min_unit:
+  - Ekmek Paketi
+  - Bread Bundle
+  - ربطة خبز
+- code: SDN-I006
+  price: '2.00'
+  min: '2000'
+  funding: 4,000
+  note:
+  - 200 g tavuk + 200 g pilav ve sebze
+  - 200 g of chicken + 200 g of rice and vegetables
+  - 200 غ دجاج + 200 غ أرز وخضار
+rows:
+- code: SDN-I014
+  sector: protection
+  title:
+  - Yetim Sponsorluğu
+  - Orphan Sponsorship
+  - كفالة يتيم
+  note:
+  - Bir yetim çocuk için aylık sponsorluk
+  - Monthly sponsorship for one orphaned child
+  - كفالة شهرية لطفل يتيم
+  unit:
+  - Aylık Sponsorluk başına
+  - per Monthly Sponsorship
+  - لكل كفالة شهرية
+  min:
+  - 1 Aylık Sponsorluk
+  - 1 Monthly Sponsorship
+  - 1 كفالة شهرية
+  price: '12.00'
+  funding: '12'
+- code: SDN-I015
+  sector: shelter-and-nfis
+  title:
+  - Battaniye (2 kg)
+  - Blanket (2 kg)
+  - بطانية (2 كغ)
+  note:
+  - 'Menşei: Çin'
+  - 'Origin: China'
+  - 'المنشأ: الصين'
+  price: '12.50'
+  funding: '12.50'
+  unit: &id001
+  - Adet başına
+  - per Piece
+  - لكل قطعة
+  min: &id002
+  - 1 Adet
+  - 1 Piece
+  - 1 قطعة
+- code: SDN-I016
+  sector: shelter-and-nfis
+  title:
+  - Battaniye (3 kg)
+  - Blanket (3 kg)
+  - بطانية (3 كغ)
+  note:
+  - 'Menşei: Çin'
+  - 'Origin: China'
+  - 'المنشأ: الصين'
+  price: '18.50'
+  funding: '18.50'
+  unit: *id001
+  min: *id002
+- code: SDN-I017
+  sector: shelter-and-nfis
+  title:
+  - Gliserin (1 kg)
+  - Glycerin (1 kg)
+  - جلسرين (1 كغ)
+  note:
+  - 'Menşei: Sudan'
+  - 'Origin: Sudan'
+  - 'المنشأ: السودان'
+  price: '2.80'
+  funding: '2.80'
+  unit: *id001
+  min: *id002
+- code: SDN-I018
+  sector: shelter-and-nfis
+  title:
+  - Vazelin (1 kg)
+  - Petroleum Jelly (1 kg)
+  - فازلين (1 كغ)
+  note:
+  - 'Menşei: Sudan'
+  - 'Origin: Sudan'
+  - 'المنشأ: السودان'
+  price: '3.60'
+  funding: '3.60'
+  unit: *id001
+  min: *id002
+- code: SDN-I019
+  sector: shelter-and-nfis
+  title:
+  - Nemlendirici Cilt Kremi (300 ml)
+  - Moisturizing Skin Cream (300 ml)
+  - كريم مرطب للبشرة (300 مل)
+  note:
+  - 'Menşei: Suudi Arabistan'
+  - 'Origin: Saudi Arabia'
+  - 'المنشأ: السعودية'
+  price: '1.00'
+  funding: '1'
+  unit: *id001
+  min: *id002
+- code: SDN-I020
+  sector: shelter-and-nfis
+  title:
+  - Çocuk Kışlık Montu (1 ay–5 yaş)
+  - Children’s Winter Coat (1 month–5 years)
+  - معطف شتوي للأطفال (من شهر إلى 5 سنوات)
+  note:
+  - 'Menşei: Mısır'
+  - 'Origin: Egypt'
+  - 'المنشأ: مصر'
+  price: '3.70'
+  funding: '3.70'
+  unit: *id001
+  min: *id002
+- code: SDN-I021
+  sector: shelter-and-nfis
+  title:
+  - Çocuk Kışlık Montu (5–10 yaş)
+  - Children’s Winter Coat (5–10 years)
+  - معطف شتوي للأطفال (5–10 سنوات)
+  note:
+  - 'Menşei: Mısır'
+  - 'Origin: Egypt'
+  - 'المنشأ: مصر'
+  price: '6.20'
+  funding: '6.20'
+  unit: *id001
+  min: *id002
+kits:
+- code: SDN-I004
+  slug: sdn-i004
+  price: '45.00'
+  total: '45.00'
+  label:
+  - gıda kolisi
+  - food parcel
+  - سلة غذائية
+  lead:
+  - 'Sudan’da bir ailenin gündelik yaşamını destekleyen gıda kolisi: un, şeker, yemeklik yağ, pirinç, mercimek, hurma, şehriye ve makarna.'
+  - 'A food parcel that supports a family’s everyday life in Sudan: flour, sugar, cooking oil, rice, lentils, dates, vermicelli and pasta.'
+  - 'سلة غذائية تدعم الحياة اليومية لأسرة في السودان: دقيق وسكر وزيت طبخ وأرز وعدس وتمر وشعيرية ومعكرونة.'
+  head:
+  - - Ürün
+    - Miktar
+    - Birim Fiyat
+    - Toplam
+  - - Item
+    - Quantity
+    - Unit Price
+    - Total
+  - - الصنف
+    - الكمية
+    - سعر الوحدة
+    - الإجمالي
+  items:
+  - - - Buğday Unu
+      - Wheat flour
+      - دقيق القمح
+    - - 10 kg
+      - 10 kg
+      - 10 كغ
+    - '0.69663'
+    - '7'
+  - - - Toz Şeker
+      - White sugar
+      - سكر أبيض
+    - - 10 kg
+      - 10 kg
+      - 10 كغ
+    - '0.80663'
+    - '8'
+  - - - Türk Yemeklik Yağı
+      - Turkish cooking oil
+      - زيت طبخ تركي
+    - - 2 litre
+      - 2 litres
+      - 2 لتر
+    - '2.50'
+    - '5'
+  - - - Mısır Pirinci
+      - Egyptian rice
+      - أرز مصري
+    - - 3 kg
+      - 3 kg
+      - 3 كغ
+    - '1.69'
+    - '5'
+  - - - Kırmızı Mercimek
+      - Red lentils
+      - عدس أحمر
+    - - 3 kg
+      - 3 kg
+      - 3 كغ
+    - '1.287'
+    - '4'
+  - - - Hurma
+      - Dates
+      - تمر
+    - - 3 kg
+      - 3 kg
+      - 3 كغ
+    - '1.23'
+    - '4'
+  - - - Şehriye
+      - Vermicelli
+      - شعيرية
+    - - 3 × 300 g
+      - 3 × 300 g
+      - 3 × 300 غ
+    - '0.341'
+    - '1'
+  - - - Makarna
+      - Pasta
+      - معكرونة
+    - - 3 × 300 g
+      - 3 × 300 g
+      - 3 × 300 غ
+    - '0.341'
+    - '1'
+  - - - Mercimek
+      - Lentils
+      - عدس
+    - - 2 kg
+      - 2 kg
+      - 2 كغ
+    - '3.00'
+    - '3'
+  - - - Koli ambalajı, nakliye, yükleme ve dağıtım
+      - Carton packaging, transport, loading and distribution
+      - التغليف بالكرتون والنقل والتحميل والتوزيع
+    - - Hizmet
+      - Service
+      - خدمة
+    - '3.663'
+    - '7'

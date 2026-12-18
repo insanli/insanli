@@ -394,6 +394,91 @@ def yemen_kits(Y, langs):
     return made
 
 
+# Other countries' Quick Funding pages: price updates, extra rows and "View contents" pages from
+# content/<country>-quick-funding.yml (update: / rows: / kits:), e.g. content/sudan-quick-funding.yml
+QF_LIST_ICON = ('<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+                'stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>')
+
+
+def country_rows(html, lang, C):
+    """Update rows already on the page, add the "View contents" links and the new rows. Returns (html, rows updated, rows added)."""
+    from html import escape
+    i = LANG_INDEX[lang]
+    html, upd = gaza_rows(html, lang, {'rows': C.get('update') or []})
+    for r in C.get('update') or []:
+        if r.get('kit') and f'/kits/{r["kit"]}/' not in html:
+            link = f'<a class="tbl-link" href="/{lang}/kits/{r["kit"]}/">{QF_LIST_ICON} {escape(C["link"][i])}</a>'
+            html = re.sub(r'(<tr id="%s">\s*<td>.*?)(</td>)' % re.escape(r['code']), lambda m: m.group(1) + link + m.group(2), html, count=1, flags=re.S)
+    added = 0
+    for r in C.get('rows') or []:
+        if f'<tr id="{r["code"]}">' in html:
+            continue
+        note = f'<span class="qnote">{escape(r["note"][i])}</span>' if r.get('note') else ''
+        row = (f'          <tr id="{r["code"]}">\n'
+               f'            <td><span class="pcard-code">{r["code"]}</span><strong class="qtitle">{escape(r["title"][i])}</strong>\n{note}</td>\n'
+               f'            <td class="num"><strong>${r["price"]}</strong><span class="qunit">{escape(r["unit"][i])}</span></td>\n'
+               f'            <td>{escape(r["min"][i])}</td>\n'
+               f'            <td class="num"><strong>${r["funding"]}</strong></td>\n'
+               f'          </tr>')
+        m = re.search(r'<div class="qcat" id="%s">.*?(\s*</tbody>)' % re.escape(r['sector']), html, re.S)
+        if not m:
+            continue
+        html = html[:m.start(1)] + '\n' + row + html[m.start(1):]
+        added += 1
+    return html, upd, added
+
+
+def country_kits(C, langs, country, names=None):
+    """Create the "View contents" pages, copied from the EGY-QI-016 page in each language. Table: item | quantity | unit price | total."""
+    from html import escape
+    made = 0
+    for l in langs:
+        src = os.path.join(OUT, l, 'kits', 'egy-qi-016', 'index.html')
+        if not os.path.exists(src):
+            continue
+        base = open(src, encoding='utf-8').read()
+        i = LANG_INDEX[l]
+        for k in C.get('kits') or []:
+            row = next((r for r in (C.get('update') or []) + (C.get('rows') or []) if r['code'] == k['code']), {})
+            name = escape((row.get('title') or [''] * 3)[i], quote=False)
+            page = os.path.join(OUT, l, 'quick-funding', country, 'index.html')
+            if not name and os.path.exists(page):   # the name of the row on the price page
+                mt = re.search(r'<tr id="%s">.*?<strong class="qtitle">(.*?)</strong>' % re.escape(k['code']), open(page, encoding='utf-8').read(), re.S)
+                name = mt.group(1).strip() if mt else ''
+            if not name:   # empty in the portfolio (Arabic): content/quick-funding-names.yml
+                name = escape((((names or {}).get(l) or {}).get(k['code']) or {}).get('title') or k['code'], quote=False)
+            html = base.replace('egy-qi-016', k['slug']).replace('EGY-QI-016', k['code'])
+            html = re.sub(r'<h1>.*?</h1>', lambda m: f'<h1>{name}</h1>', html, count=1, flags=re.S)
+            html = re.sub(r'<title>[^<]*</title>', lambda m: f'<title>{name} | İnsanlık Eli</title>', html, count=1)
+            html = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + name.replace('"', '&quot;') + m.group(2), html, count=1)
+            lead = escape(k['lead'][i])
+            html = re.sub(r'(<p class="lead">).*?(</p>)', lambda m: m.group(1) + lead + m.group(2), html, count=1, flags=re.S)
+            html = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*(")', lambda m: m.group(1) + lead + m.group(2), html)
+            html = html.replace("--bg:url('/img/countries/gaza.jpg')", f"--bg:url('/img/countries/{country}.jpg')", 1)
+            html = re.sub(r'<thead>.*?</thead>', lambda m: '<thead><tr>' + ''.join(f'<th>{escape(h)}</th>' for h in k['head'][i]) + '</tr></thead>',
+                          html, count=1, flags=re.S)
+            rows = ''.join(f'<tr><td>{escape(n[i])}</td><td>{escape(q[i])}</td><td class="num">${p}</td><td class="num">${t}</td></tr>'
+                           for n, q, p, t in k['items'])
+            html = re.sub(r'(<tbody>).*?(\s*</tbody>)', lambda m: m.group(1) + '\n' + rows + m.group(2), html, count=1, flags=re.S)
+            html = re.sub(r'(<tfoot><tr><td colspan=")\d+(">.*?<td class="num">)\$[\d.,]+(</td>)',
+                          lambda m: m.group(1) + str(len(k['head'][i]) - 1) + m.group(2) + '$' + k['total'] + m.group(3), html, count=1, flags=re.S)
+            html = re.sub(r'(<div class="kit-price"><span class="small-label">).*?(</span><strong>)\$[\d.,]+(</strong>)',
+                          lambda m: m.group(1) + escape(k['label'][i]) + m.group(2) + '$' + k['price'] + m.group(3), html, count=1, flags=re.S)
+            os.makedirs(os.path.join(OUT, l, 'kits', k['slug']), exist_ok=True)
+            with open(os.path.join(OUT, l, 'kits', k['slug'], 'index.html'), 'w', encoding='utf-8') as fh:
+                fh.write(html)
+            made += 1
+    return made
+
+
+def qf_count(html, lang, slug, n):
+    """Number of interventions on the tiles that open a country's price page (overview, Projects page). Returns (html, k)."""
+    html, a = re.subn(r'(<a class="opp" href="/%s/quick-funding/%s/"[^>]*>(?:(?!</a>).)*?<strong>)\d+(</strong>)' % (lang, slug),
+                      lambda m: m.group(1) + str(n) + m.group(2), html, flags=re.S)
+    html, b = re.subn(r'(href="/%s/quick-funding/%s/"[^>]*>\s*<span class="tile-name">[^<]*</span>\s*<span class="tile-text">)\d+' % (lang, slug),
+                      lambda m: m.group(1) + str(n), html)
+    return html, a + b
+
 # Project cards (Projects list, country pages, "related projects"): the short description is shown
 # only on the project's own page; the cards show its Target Beneficiaries and Duration instead,
 # copied from the figures strip at the top of that page (so they are always the same, in every language).
@@ -942,12 +1027,15 @@ def main():
     QD = read(os.path.join(CONTENT, 'quick-funding-dates.yml')) if os.path.exists(os.path.join(CONTENT, 'quick-funding-dates.yml')) else {}
     EP = read(os.path.join(CONTENT, 'extra-projects.yml')) if os.path.exists(os.path.join(CONTENT, 'extra-projects.yml')) else {}
     QN = read(os.path.join(CONTENT, 'quick-funding-names.yml')) if os.path.exists(os.path.join(CONTENT, 'quick-funding-names.yml')) else {}
+    CQ = {c: read(os.path.join(CONTENT, f'{c}-quick-funding.yml')) for c in ('sudan',) if os.path.exists(os.path.join(CONTENT, f'{c}-quick-funding.yml'))}
     if has_projects:
         if EP:
             print(f'EXTRA PROJECTS: {extra_projects(EP, langs)} pages made (content/extra-projects.yml)')
             print(f'RENAMED PROJECTS: {rename_projects(EP, langs)} pages (content/extra-projects.yml)')
         if YQ:
             print(f'YEMEN: {yemen_kits(YQ, langs)} "View contents" pages made')
+        for c, C in CQ.items():
+            print(f'{c.upper()}: {country_kits(C, langs, c, QN)} "View contents" pages made')
         hdr_tpl = env.get_template('proj_header.html')
         WC = read(os.path.join(CONTENT, 'women-children.yml'))
         for l in langs:
@@ -1055,6 +1143,12 @@ def main():
             ids -= {r['code'] for r in GQ.get('rows', []) if r.get('remove')}
             ids |= {r['code'] for r in GQ.get('rows', []) if r.get('after')}
             GN[l] = len(ids)
+    CN = {}   # other countries: number of rows on the price page with the new rows of the file
+    for c, C in CQ.items():
+        for l in langs:
+            cp = os.path.join(OUT, l, 'quick-funding', c, 'index.html')
+            if os.path.exists(cp):
+                CN[(c, l)] = len(set(re.findall(r'<tr id="([^"]+)"', open(cp, encoding='utf-8').read())) | {r['code'] for r in C.get('rows') or []})
     # prices: thousands written with dots ($10.000 instead of $10,000)
     price = re.compile(r'(?:\$|USD\s?)\d{1,3}(?:,\d{3})+|\d{1,3}(?:,\d{3})+(?=\s?(?:\$|USD))')
     for f in glob.glob(os.path.join(OUT, '**', '*.html'), recursive=True):
@@ -1098,6 +1192,10 @@ def main():
                 html, k = re.subn(r'(href="/%s/quick-funding/yemen/"[^>]*>\s*<span class="tile-name">[^<]*</span>\s*<span class="tile-text">)\d+' % ym.group(1),
                                   lambda mm: mm.group(1) + str(n), html, count=1)
                 print(f'YEMEN {rel}: tile count ' + (f'set to {n}' if k else 'NOT FOUND'))
+        cm = re.match(r'(tr|en|ar)/quick-funding/([^/]+)/index\.html$', rel)
+        if cm and cm.group(2) in CQ:   # content/<country>-quick-funding.yml
+            html, u, a = country_rows(html, cm.group(1), CQ[cm.group(2)])
+            print(f'{cm.group(2).upper()} {rel}: {u} rows updated, {a} rows added')
         qd = re.match(r'(tr|en|ar)/quick-funding/(?:([^/]+)/)?index\.html$', rel)
         if qd and QD:   # Acil Müdahaleler: update date + validity date of the prices (a country can have its own, "pages:")
             html, k = qf_validity(html, qd.group(1), dict(QD, **((QD.get('pages') or {}).get(qd.group(2)) or {})))
@@ -1119,6 +1217,11 @@ def main():
             html, k = card_titles(html, cl, EP)
             if k:
                 print(f'CARD TITLES {rel}: {k} shortened')
+        for (c, l), n in CN.items():
+            if l == cl and f'/{cl}/quick-funding/{c}/"' in html:
+                html, k = qf_count(html, cl, c, n)
+                if k:
+                    print(f'{c.upper()} COUNT {rel}: {n} on {k} tile(s)')
         if cl in GN and f'/{cl}/quick-funding/gaza/"' in html:
             html, k = gaza_count(html, cl, GN[cl])
             if k:

@@ -12,3 +12,6 @@ pages:
   gaza:
     updated: "15.12.2026"
     valid_until: "25.12.2026"
+  sudan:
+    updated: "18.12.2026"
+    valid_until: "28.12.2026"
