@@ -13,8 +13,17 @@ pages:
     updated: "21.12.2026"
     valid_until: "29.12.2026"
   sudan:
-    updated: "18.12.2026"
-    valid_until: "28.12.2026"
+    updated: "21.12.2026"
+    valid_until: "29.12.2026"
+  syria:
+    updated: "21.12.2026"
+    valid_until: "29.12.2026"
+  yemen:
+    updated: "21.12.2026"
+    valid_until: "29.12.2026"
   egypt:
+    updated: "21.12.2026"
+    valid_until: "29.12.2026"
+  bangladesh:
     updated: "21.12.2026"
     valid_until: "29.12.2026"
