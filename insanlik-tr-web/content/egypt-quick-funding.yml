@@ -1,0 +1,6 @@
+# Egypt Emergency Response (Acil Müdahaleler) page, from the file "مصر - انجلش.pdf" (21 Dec 2026).
+# Only the prices that changed; numbers are written like the other Egypt rows (unit cost 30.00, funding 3,000).
+#   update: rows already on the page (new unit cost and funding from; the minimum stays the same)
+update:
+- {code: "EGY-QI-001", price: "30.00", min: "100", funding: "3,000"}   # Comprehensive Food Parcel, was $35
+- {code: "EGY-QI-015", price: "1400.00", min: "1", funding: "1,400"}   # Children's Recreational Event, was $2,000

@@ -1027,7 +1027,7 @@ def main():
     QD = read(os.path.join(CONTENT, 'quick-funding-dates.yml')) if os.path.exists(os.path.join(CONTENT, 'quick-funding-dates.yml')) else {}
     EP = read(os.path.join(CONTENT, 'extra-projects.yml')) if os.path.exists(os.path.join(CONTENT, 'extra-projects.yml')) else {}
     QN = read(os.path.join(CONTENT, 'quick-funding-names.yml')) if os.path.exists(os.path.join(CONTENT, 'quick-funding-names.yml')) else {}
-    CQ = {c: read(os.path.join(CONTENT, f'{c}-quick-funding.yml')) for c in ('sudan',) if os.path.exists(os.path.join(CONTENT, f'{c}-quick-funding.yml'))}
+    CQ = {c: read(os.path.join(CONTENT, f'{c}-quick-funding.yml')) for c in ('sudan', 'egypt') if os.path.exists(os.path.join(CONTENT, f'{c}-quick-funding.yml'))}
     if has_projects:
         if EP:
             print(f'EXTRA PROJECTS: {extra_projects(EP, langs)} pages made (content/extra-projects.yml)')
