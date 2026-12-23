@@ -18,12 +18,15 @@
 # The build puts the $ sign on the right. Texts are ["Turkish", "English", "Arabic"] (null = keep the site text).
 # 21 Dec 2026, from "Intervention Price List – Gaza – English" (updated 14/12): GAZ-I010 $35, I015 $21, I027 $760, I029 $44,
 # I055 $20 and the prices inside the four packages (vegetable basket, food parcel, hygiene kit, baby care kit).
+# 23 Dec 2026, from "Intervention Price List – Gaza – EN – Updated": children’s jackets GAZ-I051/I052/I053 $23; new rows
+# GAZ-I084 mattress 7 cm $23, GAZ-I085 adult jacket $28, GAZ-I086 hat + wool scarf set $8, GAZ-I087 women’s thermal underwear set $11
+# (minimums chosen like the rows above them); food parcel: pasta 1.45, sugar 5.25, box + label 2.00; descriptions of I001-I003 and I029.
 #   per = the unit ("Öğün" -> "Öğün başına", "per Meal", "لكل وجبة")   note = technical detail under the name
 
 rows:
-- {code: "GAZ-I001", price: "5", min: "500", funding: "2500", title: ["Hazır Yemek Dağıtımı", "Ready-Meal Distribution", "توزيع وجبات جاهزة"], per: ["Öğün", "Meal", "وجبة"]}
-- {code: "GAZ-I002", price: "225", min: "6", funding: "1350", title: ["Aşevi – Etli Sıcak Yemek Hazırlığı", "Community Kitchen – Hot Meals with Meat", "إعداد وجبات ساخنة باللحم في التكية"], per: ["Kazan", "Cooking Pot", "قدر"]}
-- {code: "GAZ-I003", price: "155", min: "6", funding: "930", title: ["Aşevi – Etsiz Sıcak Yemek Hazırlığı", "Community Kitchen – Hot Meals without Meat", "إعداد وجبات ساخنة دون لحم في التكية"], per: ["Kazan", "Cooking Pot", "قدر"]}
+- {code: "GAZ-I001", price: "5", min: "500", funding: "2500", title: ["Hazır Yemek Dağıtımı", "Ready-Meal Distribution", "توزيع وجبات جاهزة"], per: ["Öğün", "Meal", "وجبة"], note: ["150 g et + 350 g pilav", "150 g meat + 350 g rice", "150 غ لحم + 350 غ أرز"]}
+- {code: "GAZ-I002", price: "225", min: "6", funding: "1350", title: ["Aşevi – Etli Sıcak Yemek Hazırlığı", "Community Kitchen – Hot Meals with Meat", "إعداد وجبات ساخنة باللحم في التكية"], per: ["Kazan", "Cooking Pot", "قدر"], note: ["Fasulye, bezelye, patlıcan vb.", "Beans, peas, eggplant, etc.", "فاصولياء، بازلاء، باذنجان، إلخ"]}
+- {code: "GAZ-I003", price: "155", min: "6", funding: "930", title: ["Aşevi – Etsiz Sıcak Yemek Hazırlığı", "Community Kitchen – Hot Meals without Meat", "إعداد وجبات ساخنة دون لحم في التكية"], per: ["Kazan", "Cooking Pot", "قدر"], note: ["Mercimek, mücedder, bulgur vb.", "Lentils, mujaddara, bulgur, etc.", "عدس، مجدرة، برغل، إلخ"]}
 - {code: "GAZ-I004", price: "25", min: "200", funding: "5000", title: ["Un Desteği (25 kg)", "Flour Support (25 kg)", "توزيع الطحين (25 كغ)"], per: ["Çuval", "Sack", "كيس"]}
 - {code: "GAZ-I005", price: "1,70", min: "1,000", funding: "1700", title: ["Ekmek Dağıtımı", "Bread Distribution", "توزيع الخبز"], per: ["Ekmek Paketi", "Bread Bundle", "ربطة خبز"]}
 - {code: "GAZ-I006", price: "36", min: "100", funding: "3600", title: ["Taze Sebze Paketi", "Fresh Vegetable Basket", "سلة خضروات طازجة"], per: ["Paket", "Parcel", "طرد"]}
@@ -47,20 +50,24 @@ rows:
 - {code: "GAZ-I026", price: "180", min: "20", funding: "3600", title: ["Katar Çadır", "Qatari Tent", "خيمة قطرية"], per: ["Çadır", "Tent", "خيمة"], note: ["4 × 6 m; Katar menşeli", "4 × 6 m; made in Qatar", "4 × 6 م؛ قطرية المنشأ"]}
 - {code: "GAZ-I027", price: "760", min: "1", funding: "760", title: ["Kubbe Tipi Barınma Çadırı", "Dome Shelter Tent", "خيمة إيواء قبة الشكل"], per: ["Çadır", "Tent", "خيمة"], note: ["Marka: Blue", "Brand: Blue", "العلامة التجارية: Blue"]}
 - {code: "GAZ-I028", price: "48", min: "50", funding: "2400", title: ["Plastik Branda", "Plastic Tarpaulin", "شادر بلاستيكي"], per: ["Branda", "Tarpaulin", "شادر"], note: ["4 × 6 m", "4 × 6 m", "4 × 6 م"]}
-- {code: "GAZ-I029", price: "44", min: "150", funding: "6600", title: ["Yatak Şiltesi", "Sleeping Mattress", "فرشة نوم"], per: ["Şilte", "Mattress", "فرشة"], note: ["1,8 × 0,7 m", "1.8 × 0.7 m", "1.8 × 0.7 م"]}
+- {code: "GAZ-I029", price: "44", min: "150", funding: "6600", title: ["Yatak Şiltesi", "Sleeping Mattress", "فرشة نوم"], per: ["Şilte", "Mattress", "فرشة"], note: ["9 cm kalınlık – yoğunluk 28", "9 cm thick – density 28", "سماكة 9 سم – كثافة 28"]}
 - {code: "GAZ-I030", remove: true}   # Kışlık Battaniye (2 kg) – removed 4 Dec 2026
 - {code: "GAZ-I083", after: "GAZ-I029", price: "32", min: "150", funding: "4800", title: ["Battaniye (3 kg)", "Blanket (3 kg)", "حرام (3 كغ)"], per: ["Battaniye", "Blanket", "حرام"], note: ["2,2 × 1,8 m", "2.2 × 1.8 m", "2.2 × 1.8 م"]}
+- {code: "GAZ-I084", after: "GAZ-I029", price: "23", min: "150", funding: "3450", title: ["Yatak Şiltesi", "Sleeping Mattress", "فرشة نوم"], per: ["Şilte", "Mattress", "فرشة"], note: ["7 cm kalınlık", "7 cm thick", "سماكة 7 سم"]}
 - {code: "GAZ-I031", price: "50", min: "50", funding: "2500", title: ["Temel Ev Eşyaları Paketi", "Essential Household Items Pack", "حزمة أدوات منزلية أساسية"], per: ["Paket", "Pack", "طرد"]}
 - {code: "GAZ-I032", price: "1000", min: "100", funding: "100000", title: ["Kısmen Hasarlı Konutların Onarımı", "Repair of Partially Damaged Homes", "ترميم منازل متضررة جزئيًا"], per: ["Konut", "Home", "منزل"]}
 - {code: "GAZ-I034", price: "50", min: "50", funding: "2500", title: ["Nakit ve Alışveriş Kuponu Desteği", "Cash and Shopping Voucher Assistance", "مساعدات نقدية وقسائم شرائية"], per: ["Hane", "Household", "أسرة"]}
 - {code: "GAZ-I035", price: "11", min: "200", funding: "2200", title: ["Kadın Namaz Takımı", "Women’s Prayer Set", "طقم صلاة نسائي"], per: ["Takım", "Set", "طقم"]}
+- {code: "GAZ-I087", after: "GAZ-I035", price: "11", min: "200", funding: "2200", title: ["Kadın Termal İç Çamaşırı Takımı", "Women’s Thermal Underwear Set", "طقم ملابس داخلية حرارية نسائي"], per: ["Takım", "Set", "طقم"]}
 - {code: "GAZ-I081", price: "21", min: "200", funding: "4200", title: ["Çocuk Eşofman Takımı", "Children’s Tracksuit Set", "طقم رياضي للأطفال"], per: ["Takım", "Set", "طقم"]}
-- {code: "GAZ-I051", price: "21", min: "200", funding: "4200", title: ["Çocuk Kışlık Montu (0–6 Yaş)", "Children’s Winter Jacket (Ages 0–6)", "جاكيت شتوي للأطفال (0–6 سنوات)"], per: ["Mont", "Jacket", "جاكيت"]}
-- {code: "GAZ-I052", price: "28", min: "200", funding: "5600", title: ["Çocuk Kışlık Montu (7–14 Yaş)", "Children’s Winter Jacket (Ages 7–14)", "جاكيت شتوي للأطفال (7–14 سنة)"], per: ["Mont", "Jacket", "جاكيت"]}
-- {code: "GAZ-I053", price: "28", min: "150", funding: "4200", title: ["Erkek Çocuk Kışlık Montu", "Boys’ Winter Jacket", "جاكيت شتوي للأولاد"], per: ["Mont", "Jacket", "جاكيت"]}
+- {code: "GAZ-I051", price: "23", min: "200", funding: "4600", title: ["Çocuk Kışlık Montu (0–6 Yaş)", "Children’s Winter Jacket (Ages 0–6)", "جاكيت شتوي للأطفال (0–6 سنوات)"], per: ["Mont", "Jacket", "جاكيت"]}
+- {code: "GAZ-I052", price: "23", min: "200", funding: "4600", title: ["Çocuk Kışlık Montu (7–14 Yaş)", "Children’s Winter Jacket (Ages 7–14)", "جاكيت شتوي للأطفال (7–14 سنة)"], per: ["Mont", "Jacket", "جاكيت"]}
+- {code: "GAZ-I053", price: "23", min: "150", funding: "3450", title: ["Erkek Çocuk Kışlık Montu", "Boys’ Winter Jacket", "جاكيت شتوي للأولاد"], per: ["Mont", "Jacket", "جاكيت"]}
+- {code: "GAZ-I085", after: "GAZ-I053", price: "28", min: "150", funding: "4200", title: ["Yetişkin Kışlık Montu", "Adult Winter Jacket", "جاكيت شتوي للكبار"], per: ["Mont", "Jacket", "جاكيت"]}
 - {code: "GAZ-I054", price: "3,50", min: "150", funding: "525", title: ["Kışlık Bere", "Winter Beanie", "قبعة شتوية"], per: ["Bere", "Beanie", "قبعة"]}
 - {code: "GAZ-I055", price: "20", min: "200", funding: "4000", title: ["Kışlık Ayakkabı", "Winter Shoes", "حذاء شتوي"], per: ["Çift", "Pair", "زوج"]}
 - {code: "GAZ-I056", price: "17", min: "500", funding: "8500", title: ["Çocuk Yün Atkısı", "Children’s Wool Scarf", "شال صوفي للأطفال"], per: ["Atkı", "Scarf", "شال"]}
+- {code: "GAZ-I086", after: "GAZ-I056", price: "8", min: "200", funding: "1600", title: ["Çocuk Kışlık Bere ve Yün Atkı Seti", "Children’s Winter Hat and Wool Scarf Set", "طقم قبعة شتوية وشال صوفي للأطفال"], per: ["Set", "Set", "طقم"]}
 - {code: "GAZ-I080", remove: true}   # Battaniye (1 kg) – removed 4 Dec 2026
 - {code: "Gaz 81", price: "125", min: "20", funding: "2500", title: ["Yerinden Edilen Ailelere Yönelik Çok Amaçlı Solar Aydınlatma Ünitesi", "Multi-Purpose Solar Lighting Unit for Displaced Families", "وحدة إنارة شمسية متعددة الاستخدام للأسر النازحة"], per: ["Adet", "Piece", "قطعة"]}
 - {code: "GAZ-I039", price: "1500", min: "1", funding: "1500"}
@@ -99,21 +106,21 @@ kits:
     items:
     - [["Konserve Mortadella", "Canned Mortadella", "مرتديلا معلبة"], ["NN Tavuk Salam", "NN Chicken Mortadella", "NN مرتديلا دجاج"], ["240 g kutu", "240 g can", "علبة 240 غ"], "1", "2.00", "2.00"]
     - [["Parça Ton Balığı Konservesi", "Canned Tuna Chunks", "تونة قطع معلبة"], ["Tomer", "Tomer", "تومر"], ["160 g kutu", "160 g can", "علبة 160 غ"], "2", "1.65", "3.30"]
-    - [["Makarna", "Pasta", "مكرونة"], ["İtalyan", "Italian", "إيطالي"], ["400 g paket", "400 g pack", "عبوة 400 غ"], "2", "1.65", "3.30"]
+    - [["Makarna", "Pasta", "مكرونة"], ["İtalyan", "Italian", "إيطالي"], ["400 g paket", "400 g pack", "عبوة 400 غ"], "2", "1.45", "2.90"]
     - [["Mısır Pirinci", "Egyptian Rice", "أرز مصري"], ["Mısır Menşeli – Tartılarak", "Egyptian origin – sold by weight", "منشأ مصري – يباع بالوزن"], ["1 kg", "1 kg", "1 كغ"], "2", "1.00", "2.00"]
     - [["Tane Mercimek", "Whole Lentils", "عدس حب"], ["Çuval – Tartılarak", "Sacks – sold by weight", "أكياس – يباع بالوزن"], ["1 kg", "1 kg", "1 كغ"], "1", "2.30", "2.30"]
     - [["Üçgen Peynir", "Triangle Cheese", "جبنة مثلثات"], ["İtaliano", "Italiano", "İtaliano"], ["kutu 8 adet 120 g", "box of 8 pieces / 120 g", "علبة 8 قطع / 120 غ"], "2", "1.00", "2.00"]
     - [["Beyaz Peynir", "White Cheese", "جبنة بيضاء"], ["Birgo", "Birgo", "بيرجو"], ["250 g", "250 g", "250 غ"], "2", "1.00", "2.00"]
     - [["Konserve Bakla", "Canned Fava Beans", "فول معلب"], ["Hayat", "Hayat", "حياة"], ["400 g kutu", "400 g can", "علبة 400 غ"], "2", "1.00", "2.00"]
     - [["Yemeklik Sıvı Yağ", "Vegetable Cooking Oil", "زيت نباتي للطبخ"], ["El Hayal / Rawaa", "Al-Khayal / Rawaa", "الخيال / رواء"], ["1 litre", "1 litre", "1 لتر"], "2", "3.00", "6.00"]
-    - [["Şeker", "Sugar", "سكر"], ["Abu Sanade", "Abu Sanada", "أبو سنادة"], ["1 kg", "1 kg", "1 كغ"], "2", "6.00", "12.00"]
+    - [["Şeker", "Sugar", "سكر"], ["Abu Sanade", "Abu Sanada", "أبو سنادة"], ["1 kg", "1 kg", "1 كغ"], "2", "5.25", "10.50"]
     - [["Sürülebilir Çikolata", "Chocolate Spread", "شوكولاتة للدهن"], ["Mody", "Mody", "مودي"], ["400 g", "400 g", "400 غ"], "1", "3.70", "3.70"]
     - [["Basmati Pirinci", "Basmati Rice", "أرز بسمتي"], ["1121", "1121", "1121"], ["1 kg", "1 kg", "1 كغ"], "1", "2.55", "2.55"]
     - [["Reçel", "Jam", "مربى"], ["El Mizan", "Al-Mizan", "الميزان"], ["400 g", "400 g", "400 غ"], "1", "2.55", "2.55"]
     - [["Kırmızı Kırık Mercimek", "Red Split Lentils", "عدس أحمر مجروش"], ["Çuval – Tartılarak", "Sacks – sold by weight", "أكياس – يباع بالوزن"], ["1 kg", "1 kg", "1 كغ"], "1", "1.00", "1.00"]
     - [["Sadeyağ", "Ghee", "سمن"], ["Cennet / Rawabi / Nakhlatayn", "Jannat / Rawabi / Nakhlatain", "جنة / روابي / نخلتين"], ["800 g", "800 g", "800 غ"], "1", "3.20", "3.20"]
     costs:
-    - [["Karton Koli + Sticker", "Carton + sticker", "كرتونة + ملصق"], ["Her koli için", "per carton", "لكل كرتونة"], "", "0.10"]
+    - [["Karton Koli + Sticker", "Carton + sticker", "كرتونة + ملصق"], ["Her koli için", "per carton", "لكل كرتونة"], "", "2.00"]
   gaz-i082:
     price: "36.00"
     total: "36.00"
