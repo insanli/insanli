@@ -210,7 +210,7 @@ def dollar_right(html, lang):
 # Gaza Quick Funding (Acil Müdahaleler) page and its "View contents" pages, from content/gaza-quick-funding.yml:
 # every number is written exactly as the Excel file shows it (no dots/commas swapped, no cents added).
 QMARK = ('background-color:#ffd2d2;width:fit-content;max-width:100%;padding:0 .25em;margin-inline-start:-.25em;border-radius:3px;'
-         '-webkit-box-decoration-break:clone;box-decoration-break:clone')   # Gaza rows with mark: true (name and unit price)
+         '-webkit-box-decoration-break:clone;box-decoration-break:clone')   # Gaza rows with mark: true (name, unit price, funding)
 
 
 def gaza_rows(html, lang, G):
@@ -255,6 +255,8 @@ def gaza_rows(html, lang, G):
         min_unit = pick(r, 'min_unit') or per
         cells[2][1] = f'{r["min"]} ' + (escape(min_unit) if min_unit else old_unit)
         cells[3][1] = re.sub(r'<strong>\$[\d.,]+</strong>', lambda k: f'<strong>${r["funding"]}</strong>', cells[3][1], count=1)
+        if r.get('mark'):   # and the funding amount
+            cells[3][1] = cells[3][1].replace('<strong>$', '<strong style="%s">$' % QMARK, 1)
         if r.get('thousand') and lang == 'tr':      # "1.000 Litre" is written "1,000" in the file
             for c in cells[:3]:
                 c[1] = c[1].replace('1.000', '1,000')
