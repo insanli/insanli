@@ -210,7 +210,7 @@ def dollar_right(html, lang):
 # Gaza Quick Funding (Acil Müdahaleler) page and its "View contents" pages, from content/gaza-quick-funding.yml:
 # every number is written exactly as the Excel file shows it (no dots/commas swapped, no cents added).
 QMARK = ('background-color:#ffd2d2;width:fit-content;max-width:100%;padding:0 .25em;margin-inline-start:-.25em;border-radius:3px;'
-         '-webkit-box-decoration-break:clone;box-decoration-break:clone')   # Gaza rows with mark: true
+         '-webkit-box-decoration-break:clone;box-decoration-break:clone')   # Gaza rows with mark: true (name and unit price)
 
 
 def gaza_rows(html, lang, G):
@@ -245,6 +245,8 @@ def gaza_rows(html, lang, G):
         if r.get('mark'):   # mark: true -> light red highlighter behind the name
             cells[0][1] = cells[0][1].replace('<strong class="qtitle">', '<strong class="qtitle" style="%s">' % QMARK, 1)
         cells[1][1] = re.sub(r'<strong>\$[\d.,]+</strong>', lambda k: f'<strong>${r["price"]}</strong>', cells[1][1], count=1)
+        if r.get('mark'):   # the unit price gets the same light red highlighter
+            cells[1][1] = cells[1][1].replace('<strong>$', '<strong style="%s">$' % QMARK, 1)
         per = pick(r, 'per')   # the unit of the file: "Öğün" -> "Öğün başına" / "per Meal" / "لكل وجبة"
         unit = pick(r, 'unit') or (per and {'tr': f'{per} başına', 'en': f'per {per}', 'ar': f'لكل {per}'}[lang])
         if unit:
