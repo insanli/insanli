@@ -1,7 +1,7 @@
 category: country
 country: sudan
 period: 2026-09
-updated: '2026-11-30'
+updated: '2026-12-25'
 image: /img/countries/sudan.jpg
 pdf: ''
 sources:
@@ -9,6 +9,7 @@ sources:
 - WFP
 - WHO
 - UNICEF
+- İNSAMER
 order: 2
 tr:
   country_name: Sudan
@@ -50,6 +51,75 @@ tr:
     - p: Bilinen bazı ülkeler tarafından desteklenen isyancı milislerin saldırıları sonucunda yaklaşık 13,8 milyon kişi, yani Sudan nüfusunun %32’si, uluslararası insancıl hukuk kapsamında suç teşkil eden eylemlere maruz kalmıştır. Büyük Darfur ve Büyük Kordofan bölgelerindeki eyaletler ile Mavi Nil Bölgesi’nin bazı kesimlerinde yaşayan her beş kişiden üçü, uluslararası insan hakları hukukuna göre suç sayılan en az bir eylemin mağduru olmuştur.
     - p: Sudan’da faaliyet gösteren uluslararası sivil toplum kuruluşlarının (Sudan INGO Forumu) 24 Kasım 2026 tarihli açıklamasında aktarılan BM İnsan Hakları Ofisi verilerine göre, Ocak–Ekim 2026 döneminde en az 2.230 sivil hayatını kaybetmiş, bunların 1.630’dan fazlası insansız hava aracı (İHA) saldırılarında öldürülmüştür; gerçek sayının daha yüksek olması muhtemeldir. İHA saldırıları, sivillerin hayatta kalması için gerekli altyapıya da zarar vermekte ve hayati önemdeki yardımları aksatmaktadır. 19 Kasım’da Güney Darfur’un Nyala kentinde, insani yardım tesislerine yakın sivil bir yerleşim yeri olan El-Mezad mahallesinin birden fazla saldırıyla vurulduğu bildirilmiştir. 22 Kasım’da ise Hartum’daki İHA saldırıları, bir yerleşim bölgesindeki BM tesisinde personel içerideyken hasara yol açmıştır. Forum, bunun yıl içinde İHA saldırılarına ilişkin yayımladığı yedinci uyarı olduğunu belirtmiştir.
     - p: Raporda toplam 16 tür ihlal ve suçtan söz edilmektedir. Bunlar arasında sivillerin zorla yerinden edilmesi, bir savaş yöntemi olarak aç bırakılması, keyfî biçimde gözaltına alınması ve infaz edilmesi, canlı kalkan olarak kullanılması, mallarının yağmalanması, cinsel köleleştirme, savaş silahı olarak tecavüz ve diğer ağır ihlaller yer almaktadır. Aşağıdaki tablolar, savaşın siviller üzerindeki insani bilançosunu ayrıntılı biçimde ortaya koymaktadır.
+  - title: Savaşın Arka Planı ve Bölgelere Göre Durum
+    toc: Savaşın arka planı ve bölgelere göre durum
+    blocks:
+    - h: Savaşın Arka Planı
+      toc: Savaşın Arka Planı
+      level: 1
+      id: bg-1
+    - p: Bu bölümdeki bilgiler, İNSAMER’in Ekim 2026’da Port Sudan ve Hartum’da gerçekleştirdiği saha ziyaretine dayanan Aralık 2026 tarihli “Sudan’da İnsani Kriz” (Saha Raporu 3) raporundan derlenmiştir.
+    - ul:
+      - Ömer el-Beşir’in devrilmesinden sonra 25 Ekim 2021’de yeni bir askerî müdahale oldu. Burhan, Başbakan Hamduk’un sivil kanadını devre dışı bıraktı.
+      - Darfur’daki Cancavid milisleri 2013’te Hızlı Destek Kuvvetleri’ne (HDK) dönüştü. HDK, Sudan adına Libya ve Yemen’de savaştı.
+      - Burhan, Hemedti’nin ordu hiyerarşisine girmesini istedi; Dagalo kardeşler buna direndi. Çatışma Nisan 2023’te başladı.
+    - p: 'Sosyolojik iki hat:'
+    - ul:
+      - Şehirli Ce’aliyin Arapları (el-Beşir, Burhan) ile bedevî Cuheyne/Rizeygat (Hemedti) arasında.
+      - Bedevî Araplar ile Fur, Masalit ve Zagava gibi yerli siyahi gruplar arasında.
+    - p: HDK’nın Arap olmayan kabilelere karşı şiddetiyle milyonlarca kişi yerinden edildi ve bölgenin demografisi değişti.
+    - h: Savaş Ekonomisi
+      toc: Savaş Ekonomisi
+      level: 1
+      id: bg-2
+    - ul:
+      - 'Altın: Sudan, Afrika’nın 4. büyük altın üreticisi. Üretim 2022’de yaklaşık 42 tondu, savaşa rağmen 2024’te 64 tona çıktı. Yasal ihracat geliri 1,57 milyar $, kayıt dışı ticaret bunun çok üzerinde. En büyük alıcı BAE.'
+      - 'Arap zamkı: Sudan dünyanın en büyük üreticisi ve ihracatçısı. 2024’ün ilk yarısında yaklaşık 3.700 ton yağmalandığı tahmin ediliyor. HDK bölgelerinden Çad’a kaçırılan zamk “Çad menşeli” diye satılıyor.'
+    - h: Jeopolitik Boyut
+      toc: Jeopolitik Boyut
+      level: 1
+      id: bg-3
+    - ul:
+      - HDK ve müttefikleri 15 Nisan 2025’te Nairobi’de “Barış ve Birlik Hükûmeti”ni ilan etti. Çad, Etiyopya ve Kenya’nın destek verdiği ileri sürülüyor.
+      - Kolombiyalı paralı askerlerin, Londra’da kayıtlı “Zeuz Global” adlı bir şirket üzerinden getirildiği iddia ediliyor.
+      - Mısır orduyu destekliyor. Suudi Arabistan Cidde Süreci’ni başlattı; ilk iki ayda ilan edilen 7 ateşkes tutmadı.
+      - ABD, “Dörtlü Grup” (ABD, Mısır, Suudi Arabistan, BAE) üzerinden diplomasi yürütüyor ve iki tarafın bazı varlıklarını dondurdu. AB, Takaddüm gibi seküler grupları finanse etti.
+      - Ordu Rusya ve İran’dan silah aldı. Port Sudan’da Rus deniz üssü planı 2025 sonunda yeniden gündeme geldi. Çin 2025 ortasında Port Sudan’da bir lojistik üs girişimi başlattı.
+      - 'Türkiye: tarafsız kalmaya çalıştı ve “iyilik gemileri” ile Port Sudan’a gıda, ilaç ve barınma malzemesi gönderdi. Erdoğan 2024’te Sudan ile BAE arasında arabuluculuk teklif etti.'
+    - h: Hartum
+      toc: Hartum
+      level: 1
+      id: bg-4
+    - ul:
+      - HDK şehri alınca 3,7 milyon kişi Hartum’u terk etti. Şimdi 1 milyondan fazla kişi geri dönmüş.
+    - p: 'Kentteki hasar:'
+    - ul:
+      - Elektrik altyapısı ağır hasarlı, birçok yerde jeneratör kullanılıyor, havalimanı onarılıyor.
+      - Ana güzergâhtaki binaların çoğu boş.
+      - İbadethaneler, okullar ve sağlık merkezleri de hedef alınmış.
+    - ul:
+      - Nüfusun yaklaşık %40’ı hâlâ acil insani yardıma muhtaç. İç savaş ve El Niño kaynaklı kuraklık ülkenin yaklaşık yarısını vurdu.
+      - Öncelikli ihtiyaçlar gıda ve temiz su. Sonraki adım, dönenlerin geçimini sağlayacağı iş imkânları (örneğin rakşa).
+    - h: Darfur
+      toc: Darfur
+      level: 1
+      id: bg-5
+    - ul:
+      - Darfur’un 5 eyaleti fiilen HDK kontrolünde.
+      - El-Faşir, 18 aylık kuşatmadan sonra Ekim 2025’te HDK’nın eline geçti. Fur, Masalit ve Zagava gruplarına yönelik katliamlar yaşandı.
+      - Nyala’da “Tesis” (Sudan Kurucu İttifakı) adıyla paralel bir hükümet kuruldu; ülke fiilen ikiye bölündü.
+      - HDK şiddeti nedeniyle on binlerce kişi öldü. Darfur’un 5 eyaletindeki ülke içinde yerinden edilmiş kişi sayısı 5.593.248.
+      - 'Degris hapishanesi: kapasitesi 4.500 kişi, ama yaklaşık 20.000 kişi tutuluyor. Açlık, işkence ve kolera nedeniyle çok sayıda ölüm bildiriliyor. Tutulanlar arasında yaklaşık 500 lise öğrencisi var.'
+    - p: 'Görüşülen yetkililerin iddiaları:'
+    - ul:
+      - Degris’te BAE menşeli bir organ ticareti şebekesi faaliyet gösteriyor.
+      - Nyala’da bir hava üssü kuruldu ve milislere dron eğitimi veriliyor.
+      - Bazı Körfez ülkeleri 17 ülkeden paralı asker getirdi.
+      - HDK bir dönem yaklaşık 120.000 militana ulaştı.
+      - Altın, tarım ürünleri ve hayvanlar Çad üzerinden Körfez’e taşınıyor.
+    - ul:
+      - Cibril İbrahim ve Minni Minnavi gibi Darfurlu liderler orduyla birlikte hareket ediyor.
+      - Savaşın kısa sürede bitmesi beklenmiyor; fiilî durumun yaklaşık 5 yıl sürebileceği tahmin ediliyor.
   - title: Sivillere Yönelik İhlaller ve Etkilenen Bölgeler
     toc: Sivillere yönelik ihlaller ve etkilenen bölgeler
     blocks:
@@ -678,6 +748,75 @@ en:
     - p: According to UN Human Rights Office figures cited by the Sudan INGO Forum in its statement of 24 November 2026, at least 2,230 civilians were killed between January and October 2026, more than 1,630 of them in drone strikes, and the real toll is likely to be higher. Drone attacks are also damaging infrastructure that civilians depend on to survive and are disrupting life-saving aid. On 19 November, several strikes were reported in the Al Mazad district of Nyala, South Darfur, a civilian area near humanitarian premises. On 22 November, drone strikes in Khartoum damaged a UN facility in a residential area while staff were inside. The Forum noted that this was its seventh alert on drone strikes this year.
     - p: The report documents a total of 16 types of violations and crimes. These include the forced displacement of civilians, starvation as a method of warfare, arbitrary detention and execution, use as human shields, looting of property, sexual slavery, rape as a weapon of war and other grave violations. The tables below set out in detail the human toll of the war on civilians.
     toc: Humanitarian situation in Sudan
+  - title: Background of the War and the Situation by Region
+    toc: Background of the war and the situation by region
+    blocks:
+    - h: Background of the War
+      toc: Background of the War
+      level: 1
+      id: bg-1
+    - p: The information in this section is compiled from İNSAMER’s December 2026 report “Humanitarian Crisis in Sudan” (Field Report 3), based on a field visit to Port Sudan and Khartoum in October 2026.
+    - ul:
+      - After the overthrow of Omar al-Bashir, a new military intervention took place on 25 October 2021. Burhan sidelined Prime Minister Hamdok’s civilian wing.
+      - The Janjaweed militias of Darfur became the Rapid Support Forces (RSF) in 2013. The RSF fought in Libya and Yemen on Sudan’s behalf.
+      - Burhan wanted Hemedti to come under the army’s chain of command; the Dagalo brothers resisted. The fighting began in April 2023.
+    - p: 'Two sociological fault lines:'
+    - ul:
+      - Between the urban Ja’aliyin Arabs (al-Bashir, Burhan) and the Bedouin Juhayna/Rizeigat (Hemedti).
+      - Between the Bedouin Arabs and indigenous Black groups such as the Fur, Masalit and Zaghawa.
+    - p: RSF violence against non-Arab tribes has displaced millions of people and changed the demography of the region.
+    - h: The War Economy
+      toc: The War Economy
+      level: 1
+      id: bg-2
+    - ul:
+      - 'Gold: Sudan is Africa’s 4th largest gold producer. Production was about 42 tonnes in 2022 and, despite the war, rose to 64 tonnes in 2024. Legal export revenue is $1.57 billion, and informal trade is far higher. The largest buyer is the UAE.'
+      - 'Gum arabic: Sudan is the world’s largest producer and exporter. An estimated 3,700 tonnes were looted in the first half of 2024. Gum smuggled from RSF areas to Chad is sold as “of Chadian origin”.'
+    - h: The Geopolitical Dimension
+      toc: The Geopolitical Dimension
+      level: 1
+      id: bg-3
+    - ul:
+      - On 15 April 2025 in Nairobi, the RSF and its allies declared a “Government of Peace and Unity”. Chad, Ethiopia and Kenya are alleged to have supported it.
+      - Colombian mercenaries are alleged to have been brought in through a London-registered company called “Zeuz Global”.
+      - Egypt supports the army. Saudi Arabia launched the Jeddah Process; the 7 ceasefires declared in the first two months did not hold.
+      - The US conducts diplomacy through the “Quad” (US, Egypt, Saudi Arabia, UAE) and has frozen some assets of both sides. The EU has funded secular groups such as Taqaddum.
+      - The army obtained weapons from Russia and Iran. Plans for a Russian naval base in Port Sudan resurfaced at the end of 2025. China launched a logistics-base initiative in Port Sudan in mid-2025.
+      - 'Türkiye: it sought to stay neutral and sent food, medicine and shelter materials to Port Sudan with its “goodness ships”. In 2024, Erdoğan offered to mediate between Sudan and the UAE.'
+    - h: Khartoum
+      toc: Khartoum
+      level: 1
+      id: bg-4
+    - ul:
+      - When the RSF took the city, 3.7 million people left Khartoum. More than 1 million people have now returned.
+    - p: 'Damage in the city:'
+    - ul:
+      - The electricity infrastructure is heavily damaged, generators are used in many places and the airport is being repaired.
+      - Most buildings along the main route are empty.
+      - Places of worship, schools and health centres were also targeted.
+    - ul:
+      - About 40% of the population still needs urgent humanitarian aid. The civil war and El Niño-related drought have hit about half of the country.
+      - The priority needs are food and clean water. The next step is job opportunities that allow returnees to earn a living (for example, a rickshaw).
+    - h: Darfur
+      toc: Darfur
+      level: 1
+      id: bg-5
+    - ul:
+      - The 5 states of Darfur are de facto under RSF control.
+      - El Fasher fell to the RSF in October 2025 after an 18-month siege. Massacres were committed against the Fur, Masalit and Zaghawa groups.
+      - A parallel government was formed in Nyala under the name “Tasis” (Sudan Founding Alliance); the country has been de facto split in two.
+      - Tens of thousands of people have been killed by RSF violence. The number of internally displaced people in Darfur’s 5 states is 5,593,248.
+      - 'Degris prison: its capacity is 4,500 people, but about 20,000 are held there. Many deaths from hunger, torture and cholera are reported. Those held include about 500 high-school students.'
+    - p: 'Claims made by the officials interviewed:'
+    - ul:
+      - An organ-trafficking network of UAE origin operates in Degris.
+      - An air base has been set up in Nyala, and the militias are being trained in drone use.
+      - Some Gulf countries have brought in mercenaries from 17 countries.
+      - At one point the RSF reached about 120,000 fighters.
+      - Gold, agricultural products and livestock are being moved to the Gulf via Chad.
+    - ul:
+      - Darfuri leaders such as Jibril Ibrahim and Minni Minnawi are acting together with the army.
+      - The war is not expected to end soon; the de facto situation is estimated to last about 5 years.
   - title: Violations against Civilians and Affected Areas
     blocks:
     - h: Violations against Civilians in North Kordofan State (as of August 2026)
@@ -1304,6 +1443,75 @@ ar:
     - p: ووفقًا لبيانات مكتب الأمم المتحدة لحقوق الإنسان التي أوردها منتدى المنظمات غير الحكومية الدولية في السودان في بيانه الصادر في 24 نوفمبر 2026، قُتل ما لا يقل عن 2,230 مدنيًا بين يناير وأكتوبر 2026، أكثر من 1,630 منهم في هجمات بالطائرات المسيّرة، ويُرجَّح أن تكون الحصيلة الفعلية أعلى. كما تُلحق هذه الهجمات الضرر بالبنية التحتية التي يعتمد عليها المدنيون للبقاء على قيد الحياة، وتعطّل المساعدات المنقذة للحياة. وفي 19 نوفمبر أفادت التقارير بتعرّض حي المزاد في مدينة نيالا بولاية جنوب دارفور، وهو منطقة مدنية قريبة من مقار إنسانية، لعدة ضربات، وفي 22 نوفمبر ألحقت ضربات بطائرات مسيّرة في الخرطوم أضرارًا بمقر تابع للأمم المتحدة في حي سكني أثناء وجود الموظفين بداخله. وأشار المنتدى إلى أن هذا هو تنبيهه السابع بشأن هجمات الطائرات المسيّرة خلال هذا العام.
     - p: ويشير التقرير إلى ما مجموعه 16 نوعًا من الانتهاكات والجرائم، من بينها التهجير القسري للمدنيين، والتجويع كأسلوب من أساليب الحرب، والاحتجاز التعسفي والإعدام، واستخدامهم دروعًا بشرية، ونهب ممتلكاتهم، والاستعباد الجنسي، والاغتصاب كسلاح حرب، وغيرها من الانتهاكات الجسيمة. وتعرض الجداول أدناه بالتفصيل الحصيلة الإنسانية للحرب على المدنيين.
     toc: الوضع الإنساني في السودان
+  - title: خلفية الحرب والوضع حسب المناطق
+    toc: خلفية الحرب والوضع حسب المناطق
+    blocks:
+    - h: خلفية الحرب
+      toc: خلفية الحرب
+      level: 1
+      id: bg-1
+    - p: جُمعت المعلومات الواردة في هذا القسم من تقرير «الأزمة الإنسانية في السودان» (التقرير الميداني 3) الصادر عن مركز İNSAMER في ديسمبر 2026، والمستند إلى زيارة ميدانية إلى بورتسودان والخرطوم في أكتوبر 2026.
+    - ul:
+      - بعد الإطاحة بعمر البشير، وقع تدخل عسكري جديد في 25 أكتوبر 2021، وأقصى البرهان الجناح المدني لرئيس الوزراء حمدوك.
+      - تحولت ميليشيات الجنجويد في دارفور عام 2013 إلى قوات الدعم السريع، التي قاتلت باسم السودان في ليبيا واليمن.
+      - أراد البرهان أن يخضع حميدتي للتسلسل القيادي للجيش، فقاوم الأخوان دقلو ذلك، واندلع القتال في أبريل 2023.
+    - p: 'خطان اجتماعيان للصراع:'
+    - ul:
+      - بين عرب الجعليين الحضر (البشير، البرهان) وعرب جهينة/الرزيقات البدو (حميدتي).
+      - بين العرب البدو والمجموعات الأفريقية الأصلية مثل الفور والمساليت والزغاوة.
+    - p: أدى عنف قوات الدعم السريع ضد القبائل غير العربية إلى تهجير الملايين وتغيير التركيبة السكانية للمنطقة.
+    - h: اقتصاد الحرب
+      toc: اقتصاد الحرب
+      level: 1
+      id: bg-2
+    - ul:
+      - 'الذهب: السودان رابع أكبر منتج للذهب في أفريقيا. بلغ الإنتاج نحو 42 طنًا عام 2022، وارتفع رغم الحرب إلى 64 طنًا عام 2024. تبلغ عائدات التصدير الرسمي 1.57 مليار دولار، بينما تفوقها التجارة غير الرسمية بكثير. وأكبر مشترٍ هو الإمارات.'
+      - 'الصمغ العربي: السودان أكبر منتج ومصدّر في العالم. ويُقدَّر أن نحو 3,700 طن نُهبت في النصف الأول من 2024. ويُهرَّب الصمغ من مناطق الدعم السريع إلى تشاد ويُباع على أنه «تشادي المنشأ».'
+    - h: البعد الجيوسياسي
+      toc: البعد الجيوسياسي
+      level: 1
+      id: bg-3
+    - ul:
+      - أعلنت قوات الدعم السريع وحلفاؤها في نيروبي يوم 15 أبريل 2025 تشكيل «حكومة السلام والوحدة»، ويُقال إن تشاد وإثيوبيا وكينيا قدمت لها الدعم.
+      - يُزعم أن مرتزقة كولومبيين جُلبوا عبر شركة تُدعى «Zeuz Global» مسجلة في لندن.
+      - تدعم مصر الجيش. وأطلقت السعودية منبر جدة، ولم تصمد الهدنات السبع التي أُعلنت في أول شهرين.
+      - تدير الولايات المتحدة الدبلوماسية عبر «المجموعة الرباعية» (الولايات المتحدة، مصر، السعودية، الإمارات)، وجمّدت بعض أصول الطرفين. ومول الاتحاد الأوروبي مجموعات علمانية مثل «تقدّم».
+      - حصل الجيش على أسلحة من روسيا وإيران. وعادت خطة إنشاء قاعدة بحرية روسية في بورتسودان إلى الواجهة أواخر 2025. وأطلقت الصين منتصف 2025 مبادرة لقاعدة لوجستية في بورتسودان.
+      - 'تركيا: سعت إلى البقاء على الحياد، وأرسلت عبر «سفن الخير» غذاءً ودواءً ومواد إيواء إلى بورتسودان. وفي 2024 عرض أردوغان الوساطة بين السودان والإمارات.'
+    - h: الخرطوم
+      toc: الخرطوم
+      level: 1
+      id: bg-4
+    - ul:
+      - عندما سيطرت قوات الدعم السريع على المدينة، غادر 3.7 مليون شخص الخرطوم. وقد عاد إليها الآن أكثر من مليون شخص.
+    - p: 'الأضرار في المدينة:'
+    - ul:
+      - البنية التحتية للكهرباء متضررة بشدة، وتُستخدم المولدات في أماكن كثيرة، ويجري ترميم المطار.
+      - معظم المباني على الطريق الرئيسي خالية.
+      - استُهدفت أيضًا دور العبادة والمدارس والمراكز الصحية.
+    - ul:
+      - لا يزال نحو 40% من السكان بحاجة إلى مساعدات إنسانية عاجلة. وقد ضربت الحرب والجفاف المرتبط بظاهرة النينيو نحو نصف البلاد.
+      - الاحتياجات ذات الأولوية هي الغذاء والمياه النظيفة. والخطوة التالية هي فرص عمل تمكّن العائدين من كسب رزقهم (مثل الركشة).
+    - h: دارفور
+      toc: دارفور
+      level: 1
+      id: bg-5
+    - ul:
+      - ولايات دارفور الخمس خاضعة فعليًا لسيطرة قوات الدعم السريع.
+      - سقطت الفاشر في يد قوات الدعم السريع في أكتوبر 2025 بعد حصار دام 18 شهرًا، ووقعت مجازر بحق مجموعات الفور والمساليت والزغاوة.
+      - تشكلت في نيالا حكومة موازية باسم «تأسيس» (تحالف تأسيس السودان)، وانقسمت البلاد فعليًا إلى قسمين.
+      - قُتل عشرات الآلاف بسبب عنف قوات الدعم السريع. ويبلغ عدد النازحين داخليًا في ولايات دارفور الخمس 5,593,248 شخصًا.
+      - 'سجن دقريس: طاقته الاستيعابية 4,500 شخص، لكن يُحتجز فيه نحو 20,000 شخص. وتُفيد التقارير بوقوع وفيات كثيرة بسبب الجوع والتعذيب والكوليرا. ومن بين المحتجزين نحو 500 طالب في المرحلة الثانوية.'
+    - p: 'ادعاءات المسؤولين الذين أُجريت معهم المقابلات:'
+    - ul:
+      - تنشط في دقريس شبكة للاتجار بالأعضاء مصدرها الإمارات.
+      - أُنشئت قاعدة جوية في نيالا، ويجري تدريب الميليشيات على استخدام الطائرات المسيّرة.
+      - جلبت بعض دول الخليج مرتزقة من 17 دولة.
+      - وصل عدد مقاتلي قوات الدعم السريع في فترة ما إلى نحو 120,000 مقاتل.
+      - يُنقل الذهب والمنتجات الزراعية والمواشي إلى الخليج عبر تشاد.
+    - ul:
+      - يتحرك قادة دارفوريون مثل جبريل إبراهيم ومني أركو مناوي إلى جانب الجيش.
+      - لا يُتوقع أن تنتهي الحرب قريبًا، ويُقدَّر أن يستمر الوضع الفعلي نحو 5 سنوات.
   - title: الانتهاكات ضد المدنيين والمناطق المتضررة
     blocks:
     - h: الانتهاكات ضد المدنيين في ولاية شمال كردفان (حتى أغسطس 2026)
