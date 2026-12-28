@@ -190,6 +190,9 @@ a.tag-line:hover { background: #fff; color: var(--brand); }
 .pcard.is-hidden { display: none; }
 .pcard-media, .ccard-media { position: relative; aspect-ratio: 16 / 10; background: linear-gradient(135deg, var(--dark), var(--brand)); display: flex; align-items: center; justify-content: center; color: #fff; overflow: hidden; }
 .pcard-media img { width: 100%; height: 100%; object-fit: cover; }
+.pcard-media.has-photo::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(10, 30, 60, .55) 0%, rgba(10, 30, 60, 0) 40%); pointer-events: none; }
+.pcard-media.has-photo .pcard-code-big, .pcard-media.has-photo .pcard-tag { z-index: 2; }
+.pcard-media.has-photo .pcard-code-big { opacity: .95; text-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
 .ccard-media.has-img { background: var(--bg) center / cover no-repeat; }
 .pcard-icon .icon, .ccard-icon .icon { width: 64px; height: 64px; stroke-width: 1.4; opacity: .9; }
 .pcard-code-big { position: absolute; top: 14px; inset-inline-start: 16px; font-family: var(--num); font-weight: 800; font-size: .9rem; letter-spacing: .08em; opacity: .7; }

@@ -745,6 +745,29 @@ def phone_change(html, changes):
     return html, n
 
 
+def card_images(html, EP):
+    """A photo on the project CARD instead of the blue box icon (content/extra-projects.yml, card_images: CODE: /img/...).
+    The code and the sector tag stay on the photo. Returns (html, n)."""
+    imgs = EP.get('card_images') or {}
+    n = 0
+
+    def fix(m):
+        nonlocal n
+        src = imgs.get(m.group(2))
+        if not src or not os.path.exists(os.path.join(ROOT, 'static', src.lstrip('/'))):   # no photo yet: the box icon stays
+            return m.group(0)
+        card = m.group(0)
+        title = re.search(r'<h3 class="bar-title">(.*?)</h3>', card, re.S)
+        alt = re.sub(r'<[^>]+>', '', title.group(1)).strip().replace('"', '&quot;') if title else ''
+        new = re.sub(r'<div class="pcard-media ?">\s*<span class="pcard-icon">.*?</span>',
+                     lambda k: f'<div class="pcard-media has-photo"><img src="{src}" alt="{alt}" loading="lazy">', card, count=1, flags=re.S)
+        if new != card:
+            n += 1
+        return new
+    html = re.sub(r'<a class="pcard"[^>]*\bhref="[^"]*/projects/(([A-Z]{3}-P\d+))/"[^>]*>.*?</a>', fix, html, flags=re.S)
+    return html, n
+
+
 def card_titles(html, lang, EP):
     """Short names on the project CARDS only (content/extra-projects.yml, card_titles:). Only the <h3> inside
     <a class="pcard" href=".../projects/CODE/"> changes; the project's own page keeps its full name. Returns (html, n)."""
@@ -1223,6 +1246,10 @@ def main():
             html, k = phone_change(html, S['phone_changes'])
             if k:
                 print(f'PHONE {rel}: {k} changed')
+        if EP.get('card_images') and 'class="pcard"' in html:   # photos on the project cards
+            html, k = card_images(html, EP)
+            if k:
+                print(f'CARD PHOTOS {rel}: {k}')
         if cl in langs and EP.get('card_titles') and 'class="pcard"' in html:   # short names on the project cards only
             html, k = card_titles(html, cl, EP)
             if k:

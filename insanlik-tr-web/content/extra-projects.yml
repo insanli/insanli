@@ -265,3 +265,7 @@ card_titles:
   tr: "Uzman Göz Ameliyatları ve Görme Koruyucu Bakımı"
 - code: EGY-P008
   tr: "Cerrahi Uzman Tıbbi Müdahale"
+
+# Photos on the project CARDS instead of the blue box icon (28 Dec 2026). Put the photo in static/img/projects/.
+card_images:
+  GAZ-P014: /img/projects/gaz-p014.jpg
