@@ -21,6 +21,7 @@
 # 23 Dec 2026, from "Intervention Price List – Gaza – EN – Updated": children’s jackets GAZ-I051/I052/I053 $23; new rows
 # GAZ-I084 mattress 7 cm $23, GAZ-I085 adult jacket $28, GAZ-I086 hat + wool scarf set $8, GAZ-I087 women’s thermal underwear set $11
 # (minimums chosen like the rows above them); food parcel: pasta 1.45, sugar 5.25, box + label 2.00; descriptions of I001-I003 and I029.
+# 28 Dec 2026: GAZ-I027 $900 (funding $900), GAZ-I028 $50 (funding $2,500), as requested.
 #   per = the unit ("Öğün" -> "Öğün başına", "per Meal", "لكل وجبة")   note = technical detail under the name
 
 rows:
@@ -48,8 +49,8 @@ rows:
 - {code: "GAZ-I023", price: "500", min: "10", funding: "5000", title: ["Cerrahi Müdahale Desteği", "Surgical Procedure Support", "دعم إجراء جراحي"], per: ["Vaka", "Case", "حالة"]}
 - {code: "GAZ-I024", price: "350", min: "20", funding: "7000", title: ["Hasta Tedavi Desteği", "Patient Treatment Support", "دعم علاج المرضى"], per: ["Vaka", "Case", "حالة"]}
 - {code: "GAZ-I026", price: "180", min: "20", funding: "3600", title: ["Katar Çadır", "Qatari Tent", "خيمة قطرية"], per: ["Çadır", "Tent", "خيمة"], note: ["4 × 6 m; Katar menşeli", "4 × 6 m; made in Qatar", "4 × 6 م؛ قطرية المنشأ"]}
-- {code: "GAZ-I027", price: "760", min: "1", funding: "760", title: ["Kubbe Tipi Barınma Çadırı", "Dome Shelter Tent", "خيمة إيواء قبة الشكل"], per: ["Çadır", "Tent", "خيمة"], note: ["Marka: Blue", "Brand: Blue", "العلامة التجارية: Blue"]}
-- {code: "GAZ-I028", price: "48", min: "50", funding: "2400", title: ["Plastik Branda", "Plastic Tarpaulin", "شادر بلاستيكي"], per: ["Branda", "Tarpaulin", "شادر"], note: ["4 × 6 m", "4 × 6 m", "4 × 6 م"]}
+- {code: "GAZ-I027", price: "900", min: "1", funding: "900", title: ["Kubbe Tipi Barınma Çadırı", "Dome Shelter Tent", "خيمة إيواء قبة الشكل"], per: ["Çadır", "Tent", "خيمة"], note: ["Marka: Blue", "Brand: Blue", "العلامة التجارية: Blue"]}
+- {code: "GAZ-I028", price: "50", min: "50", funding: "2500", title: ["Plastik Branda", "Plastic Tarpaulin", "شادر بلاستيكي"], per: ["Branda", "Tarpaulin", "شادر"], note: ["4 × 6 m", "4 × 6 m", "4 × 6 م"]}
 - {code: "GAZ-I029", price: "44", min: "150", funding: "6600", title: ["Yatak Şiltesi", "Sleeping Mattress", "فرشة نوم"], per: ["Şilte", "Mattress", "فرشة"], note: ["9 cm kalınlık – yoğunluk 28", "9 cm thick – density 28", "سماكة 9 سم – كثافة 28"]}
 - {code: "GAZ-I030", remove: true}   # Kışlık Battaniye (2 kg) – removed 4 Dec 2026
 - {code: "GAZ-I083", after: "GAZ-I029", price: "32", min: "150", funding: "4800", title: ["Battaniye (3 kg)", "Blanket (3 kg)", "حرام (3 كغ)"], per: ["Battaniye", "Blanket", "حرام"], note: ["2,2 × 1,8 m", "2.2 × 1.8 m", "2.2 × 1.8 م"]}
